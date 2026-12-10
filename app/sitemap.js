@@ -1,0 +1,2 @@
+import {products,pages} from '../lib/db.mjs';import {aliases} from '../lib/paths.mjs';
+export const dynamic='force-dynamic';export default function sitemap(){const ps=products();return [...new Set(['/', '/geschaft/','/kontakt/','/container-masse/','/informationen/',...ps.map(p=>'/product/'+p.slug+'/'),...ps.flatMap(p=>p.categories.map(c=>'/product-category/'+c.slug+'/')),...pages().map(p=>'/'+p.slug+'/').filter(s=>!aliases[s]&&!['/warenkorb/','/kasse/','/mein-konto/','/wunschliste/','/der-blog/'].includes(s))])].map(s=>({url:'https://hahncontainer.de'+s}))}

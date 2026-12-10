@@ -1,0 +1,1 @@
+import CommercePage from '../../components/CommercePage';export const dynamic='force-dynamic';export const metadata={title:'Gastkasse',alternates:{canonical:'/kasse/'}};export default async function Page({searchParams}){return <CommercePage mode="order" initial={await searchParams}/>}

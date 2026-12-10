@@ -1,0 +1,2579 @@
+{
+  "home": {
+    "hero": {
+      "name": "Hahn Container GmbH",
+      "title": "NEUE UND GEBRAUCHTE VERSANDCONTAINER IN DEUTSCHLAND KAUFEN",
+      "button": "Unsere Container zum Verkauf"
+    },
+    "titles": [
+      {
+        "title": "VERSANDKONTAINER-KATEGORIEN",
+        "after_title": "Durchsuchen Sie unsere Liste der verfügbaren Versandcontainer-Kategorien."
+      },
+      {
+        "title": "Kaufen Sie neue und gebrauchte Container in Deutschland.",
+        "subtitle": "Alle Ihre Containerbedürfnisse an einem Ort",
+        "after_title": "Innerhalb weniger Wochen bauen wir Ihre maßgeschneiderte Immobilie - funktional, architektonisch und perfekt auf Ihre Bedürfnisse zugeschnitten. Ob prestigeträchtige Modulbauweise oder effizient geplante Hallenlösung: Wir verbinden Qualität, Schnelligkeit und modernes Design zu einem stimmigen Gesamtkonzept."
+      },
+      {
+        "title": "Container zum Verkaufen",
+        "subtitle": "Containeranwendungen nach Branchen",
+        "after_title": "Der Versandcontainer, der ursprünglich für den weltweiten Transport entwickelt wurde, hat sich zu einer der vielseitigsten Erfindungen der Neuzeit entwickelt. Hier finden Sie einige der beliebtesten gekauften Container..."
+      },
+      {
+        "title": "Treffen Sie eine wirtschaftliche und nachhaltige Wahl: Kaufen Sie einen zuverlässigen, einsatzbereiten Gebrauchtcontainer.",
+        "after_title": "Wir kümmern uns nicht nur um unsere Kunden, sondern auch um den Planeten. Bei Hahn Container ist es unsere Hauptaufgabe, unseren Kunden eine reibungslose Containerbestellung zu ermöglichen. Dabei legen wir großen Wert auf Nachhaltigkeit. Deshalb haben wir folgende Nachhaltigkeitsprinzipien entwickelt, die wir gerne mit Ihnen teilen möchten. Im Folgenden finden Sie die Maßnahmen, die wir ergreifen, um sicherzustellen, dass Sie bekommen, was Sie suchen."
+      }
+    ],
+    "categories": [
+      {
+        "slug": "container-mit-offener-seite",
+        "name": "OFFENER SEITEN CONTAINER",
+        "picture": {
+          "id": 11303,
+          "src": "/media/11303.jpg",
+          "alt": "offener Seitencontainer kaufen"
+        }
+      },
+      {
+        "slug": "20ft-container",
+        "name": "20Fuß CONTAINER",
+        "picture": {
+          "id": 11292,
+          "src": "/media/11292.jpg",
+          "alt": "20ft container kaufen"
+        }
+      },
+      {
+        "slug": "10ft-container",
+        "name": "10Fuß Container",
+        "picture": {
+          "id": 11288,
+          "src": "/media/11288.jpg",
+          "alt": "10Fuß Container"
+        }
+      },
+      {
+        "slug": "40ft-container",
+        "name": "40Fuß CONTAINER",
+        "picture": {
+          "id": 11305,
+          "src": "/media/11305.jpg",
+          "alt": "40ft standard shipping container blue, kaufen"
+        }
+      },
+      {
+        "slug": "standard-schiffscontainer",
+        "name": "Gebraucht SEECONTAINER",
+        "picture": {
+          "id": 11324,
+          "src": "/media/11324.jpg",
+          "alt": "seecontainer kaufen"
+        }
+      }
+    ],
+    "finder": {
+      "label": "Finden Sie den richtigen Container!",
+      "title": "Seecontainer, Kühlcontainer oder Bürocontainer – finden Sie die optimale Lösung, schnell und deutschlandweit geliefert",
+      "body": "Suchen Sie die ideale Lagerlösung für Ihr Unternehmen oder Ihren Privatbedarf? Wir bieten Ihnen die perfekte Auswahl an Versandcontainern, Bürocontainern und Kühlcontainern aller Größen und Typen. Wir legen Wert auf transparente Preise und schnelle Lieferung. Suchen Sie einfach in der Suchleiste unten nach dem gewünschten Containertyp."
+    },
+    "banners": [
+      {
+        "title": "20FT SEECONTAINER",
+        "body": "Unsere 20-Fuß-Seecontainer",
+        "button": "Mehr anzeigen",
+        "href": "/product-category/20ft-container/",
+        "picture": {
+          "id": 11259,
+          "src": "/media/11259.jpg",
+          "alt": "Hahn Container jpeg - 5"
+        }
+      },
+      {
+        "title": "40FT SEECONTAINER",
+        "body": "Suchen Sie 40-Fuß-Seecontainer?",
+        "button": "Mehr anzeigen",
+        "href": "/product-category/40ft-container/",
+        "picture": {
+          "id": 11260,
+          "src": "/media/11260.jpg",
+          "alt": "Hahn Container jpeg - 67"
+        }
+      }
+    ],
+    "principles": [
+      {
+        "title": "1.Eine Lösung bereitstellen",
+        "body": "Lösungen für Logistikausrüstung bereitstellen, Werte schaffen."
+      },
+      {
+        "title": "2. Kontrolle der Qualität",
+        "body": "Doppelte Qualitätskontrolle durch die Fabrik und durch Dritte"
+      },
+      {
+        "title": "3. Ein Zertifikat bereitstellen",
+        "body": "Versandcontainer mit den Zertifikaten CCS, BV, LR, DNVGL bereitstellen."
+      }
+    ],
+    "sustainabilityPhoto": {
+      "id": 10788,
+      "src": "/media/10788.jpg",
+      "alt": "2"
+    }
+  },
+  "pages": {
+    "datenschutzrichtlinie": [
+      {
+        "kind": "row",
+        "children": [
+          {
+            "kind": "column",
+            "children": [
+              {
+                "kind": "group",
+                "children": [
+                  {
+                    "kind": "text",
+                    "html": "<h2>Datenschutzrichtlinie</h2>\nDer Schutz Ihrer Privatsphäre ist uns sehr wichtig. Deshalb haben wir diese Richtlinie erstellt, damit Sie verstehen, wie wir persönliche Informationen sammeln, verwenden, weitergeben, offenlegen und nutzen. Im Folgenden finden Sie die Grundzüge unserer Richtlinien zum Schutz der Privatsphäre.\n<ul>\n \t<li>Vor oder zum Zeitpunkt der Erhebung personenbezogener Daten werden wir die Gründe für die Erhebung der Daten ermitteln.</li>\n \t<li>Wir werden personenbezogene Daten nur zur Erfüllung der von uns angegebenen Zwecke und für andere kompatible Zwecke sammeln und verwenden, es sei denn, wir erhalten die Zustimmung der betroffenen Person oder es ist gesetzlich vorgeschrieben.</li>\n \t<li>Wir werden personenbezogene Daten nur so lange aufbewahren, wie es für die Erfüllung dieser Zwecke erforderlich ist.</li>\n \t<li>Wir werden personenbezogene Daten mit legalen und fairen Mitteln und gegebenenfalls mit dem Wissen oder der Zustimmung der betroffenen Person erheben.</li>\n \t<li>Personenbezogene Daten müssen für die Zwecke, für die sie verwendet werden, relevant und, soweit für diese Zwecke erforderlich, richtig, vollständig und auf dem neuesten Stand sein.</li>\n \t<li>Wir werden personenbezogene Daten durch angemessene Sicherheitsmaßnahmen vor Verlust oder Diebstahl sowie vor unbefugtem Zugriff, Offenlegung, Kopieren, Verwendung oder Änderung schützen.</li>\n \t<li>Wir werden unseren Kunden Informationen über unsere Richtlinien und Praktiken im Umgang mit persönlichen Informationen zur Verfügung stellen.</li>\n \t<li>Wir verpflichten uns, unsere Geschäfte in Übereinstimmung mit diesen Grundsätzen zu führen, um den Schutz und die Wahrung der Vertraulichkeit personenbezogener Daten zu gewährleisten.</li>\n</ul>"
+                  }
+                ]
+              },
+              {
+                "kind": "group",
+                "children": [
+                  {
+                    "kind": "text",
+                    "html": "<h4>ÄNDERUNGEN DER DATENSCHUTZRICHTLINIE UND PFLICHT, UNS ÜBER ÄNDERUNGEN ZU INFORMIEREN</h4>\nUnsere Datenschutzrichtlinie wird regelmäßig überarbeitet. Diese Version wurde zuletzt am 15.02.2024 aktualisiert. Im Falle von Änderungen an unserer Datenschutzrichtlinie beabsichtigen wir, alle angemessenen Schritte zu unternehmen, um sicherzustellen, dass Sie über diese Änderungen informiert werden, indem wir alle Änderungen für einen angemessenen Zeitraum sichtbar auf unserer Website veröffentlichen.\nEs ist wichtig, dass die personenbezogenen Daten, die wir über Sie gespeichert haben, korrekt und aktuell sind. Bitte informieren Sie uns, wenn sich Ihre persönlichen Daten im Laufe Ihrer Beziehung zu uns ändern.\n<h4>LINKS VON DRITTEN</h4>\nDiese Website kann Links zu Websites, Plug-ins und Anwendungen von Dritten enthalten. Wenn Sie auf diese Links klicken oder diese Verbindungen aktivieren, kann dies dazu führen, dass Dritte Daten über Sie sammeln oder weitergeben. Wir kontrollieren diese Websites von Drittanbietern nicht und sind nicht für deren Datenschutzerklärungen verantwortlich. Wenn Sie unsere Website verlassen, empfehlen wir Ihnen, die Datenschutzerklärung jeder von Ihnen besuchten Website zu lesen.\n<h3>2. Daten, die wir über Sie sammeln</h3>\nPersonenbezogene Daten oder personenbezogene Informationen bezeichnen alle Informationen über eine Person, anhand derer diese Person identifiziert werden kann. Dazu gehören nicht Daten, bei denen die Identität entfernt wurde (anonyme Daten).\nWir können verschiedene Arten von personenbezogenen Daten über Sie sammeln, verwenden, speichern und übertragen, die wir wie folgt zusammengefasst haben:\n<ul>\n \t<li>Zu den Identitätsdaten gehören Vorname, Nachname und Titel ;</li>\n \t<li>Zu den Kontaktdaten gehören die Rechnungsadresse, die Lieferadresse, die E-Mail-Adresse und die Telefonnummern ;</li>\n \t<li>Zu den Finanzdaten gehören Daten über Bankkonten und Zahlungskarten sowie Berichte über die Prüfung der Kreditwürdigkeit. Bitte beachten Sie, dass wir uns das Recht vorbehalten, eine Bonitätsprüfung durchzuführen, bevor wir uns bereit erklären, Ihnen unsere Produkte und Dienstleistungen zur Verfügung zu stellen.</li>\n \t<li>Transaktionsdaten umfassen Einzelheiten zu Zahlungen, die an Sie und von Ihnen geleistet wurden, sowie andere Einzelheiten zu den Produkten und Dienstleistungen, die Sie bei uns gekauft haben.</li>\n \t<li>Zu den technischen Daten gehören die Internetprotokoll-Adresse (IP-Adresse),"
+                  },
+                  {
+                    "kind": "text",
+                    "html": ".</li>\n \t<li>Zu den Profildaten gehören Ihr Benutzername und Ihr Passwort, die von Ihnen getätigten Einkäufe oder Bestellungen, Ihre Vorlieben, Ihre Kommentare und Ihre Antworten auf Umfragen.</li>\n \t<li>Nutzungsdaten umfassen Informationen darüber, wie Sie unsere Website, unsere Produkte und unsere Dienstleistungen nutzen.</li>\n \t<li>Zu den Marketing- und Kommunikationsdaten gehören Ihre Marketing- und Kommunikationspräferenzen.</li>\n \t<li>Wir erheben, verwenden und teilen auch aggregierte Daten, wie statistische oder demografische Daten, zu jedwedem Zweck. Aggregatdaten können von Ihren personenbezogenen Daten abgeleitet werden, gelten aber nicht als personenbezogene Daten im Sinne des Gesetzes, da diese Daten Ihre Identität weder direkt noch indirekt offenbaren. Beispielsweise können wir Ihre</li>\n \t<li>Nutzungsdaten, um den Prozentsatz der Nutzer zu berechnen, die auf eine bestimmte Funktion der Website zugreifen. Wenn wir jedoch zusammengefasste Daten mit Ihren personenbezogenen Daten kombinieren oder verknüpfen, so dass Sie direkt oder indirekt identifiziert werden können, behandeln wir die kombinierten Daten als personenbezogene Daten, die gemäß dieser Datenschutzrichtlinie verwendet werden.</li>\n</ul>\nWir sammeln keine besonderen Kategorien von personenbezogenen Daten über Sie (einschließlich Informationen über Ihre Rasse oder ethnische Zugehörigkeit, Ihre religiösen oder philosophischen Überzeugungen, Ihr Sexualleben, Ihre sexuelle Orientierung, Ihre politischen Meinungen, Ihre Mitgliedschaft in einer Gewerkschaft, Informationen über Ihre Gesundheit sowie genetische und biometrische Daten). Wir sammeln auch keine Informationen über strafrechtliche Verurteilungen und Straftaten.\n<h4>WENN SIE KEINE PERSONENBEZOGENEN DATEN BEREITSTELLEN</h4>\nWenn wir personenbezogene Daten gesetzlich oder vertraglich erheben müssen\nWenn wir aufgrund des Gesetzes oder eines mit Ihnen geschlossenen Vertrags personenbezogene Daten erheben müssen und Sie uns diese Daten nicht zur Verfügung stellen, wenn wir Sie dazu auffordern, sind wir möglicherweise nicht in der Lage, den Vertrag zu erfüllen, den wir mit Ihnen geschlossen haben oder zu schließen versuchen (z. B. um Ihnen Waren oder Dienstleistungen zu liefern). In diesem Fall kann es sein, dass wir ein Produkt oder eine Dienstleistung, die Sie mit uns vereinbart haben, stornieren müssen, aber wir werden Sie zu diesem Zeitpunkt darüber informieren.\nmit Ihnen haben und Sie uns diese Daten nicht zur Verfügung stellen, wenn wir Sie dazu auffordern, sind wir möglicherweise nicht in der Lage, den Vertrag zu erfüllen, den wir mit Ihnen geschlossen haben oder zu schließen versuchen (z. B. um Ihnen Waren oder Dienstleistungen zu liefern). In diesem Fall kann es sein, dass wir ein Produkt oder eine Dienstleistung, die Sie mit uns vereinbart haben, stornieren müssen, aber wir werden Sie zu diesem Zeitpunkt darüber informieren.\n<h3>3. Wie werden Ihre persönlichen Daten gesammelt?</h3>\nWir verwenden verschiedene Methoden, um Daten von Ihnen und über Sie zu sammeln, unter anderem durch :\n<ul>\n \t<li>Direkte Interaktionen. Sie können uns Ihre Identitäts-, Kontakt- und Finanzdaten mitteilen, indem Sie Formulare ausfüllen oder mit uns per Post, Telefon, E-Mail oder auf andere Weise korrespondieren. Dazu gehören auch personenbezogene Daten, die Sie bereitstellen, wenn Sie :</li>\n \t<li>die Inanspruchnahme unserer Produkte oder Dienstleistungen beantragen ;</li>\n \t<li>ein Konto auf unserer Website erstellen ;</li>\n \t<li>unsere Dienste oder Publikationen abonnieren ;</li>\n \t<li>verlangen, dass Ihnen Marketingkampagnen zugesandt werden; oder</li>\n \t<li>uns Ihre Kommentare mitteilen oder uns kontaktieren.</li>\n \t<li>Automatisierte Technologien oder Interaktionen. Wenn Sie mit unserer Website interagieren, erfassen wir automatisch technische Daten über Ihre Geräte, Ihre Aktionen und Surfgewohnheiten. Wir sammeln diese personenbezogenen Daten durch die Verwendung von Cookies und ähnlichen Tracking-Technologien, durch Dritte oder durch öffentlich zugängliche Quellen. Wir erhalten personenbezogene Daten über Sie von verschiedenen Dritten, wie nachfolgend beschrieben: technische und finanzielle Daten von Analyseanbietern wie Experian; und Identitäts- und Kontaktdaten von öffentlich zugänglichen Quellen wie dem in Großbritannien ansässigen Companies House.</li>\n</ul>\n<h3>4. Wie wir Ihre persönlichen Daten verwenden</h3>\nWir werden Ihre persönlichen Daten nur dann verwenden, wenn es uns gesetzlich erlaubt ist. Am häufigsten werden wir Ihre personenbezogenen Daten unter den folgenden Umständen verwenden:\n<ul>\n \t<li>Wenn wir einen Vertrag erfüllen müssen, den wir gerade abschließen wollen oder den wir mit Ihnen abgeschlossen haben ;</li>\n \t<li>wenn dies für unsere berechtigten Interessen (oder die eines Dritten) erforderlich ist und Ihre Interessen und Grundrechte diese Interessen nicht überwiegen; oder</li>\n \t<li>wenn wir einer gesetzlichen Verpflichtung nachkommen müssen.</li>\n</ul>\nIm Allgemeinen stützen wir uns nicht auf eine Einwilligung als Rechtsgrundlage für die Verarbeitung Ihrer personenbezogenen Daten, obwohl wir Ihre Einwilligung einholen, bevor wir Dritten Direktmarketingmitteilungen per E-Mail oder Textnachricht zusenden. Sie haben das Recht, Ihre Zustimmung zum Marketing jederzeit zu widerrufen, indem Sie sich mit uns in Verbindung setzen.\n<h4>DIE GRÜNDE, WARUM WIR IHRE PERSONENBEZOGENEN DATEN VERWENDEN WERDEN</h4>\nIm Folgenden finden Sie in tabellarischer Form eine Beschreibung aller Arten, wie wir Ihre personenbezogenen Daten verwenden wollen, sowie die Rechtsgrundlagen, auf die wir uns dabei stützen. Gegebenenfalls haben wir auch unsere legitimen Interessen benannt.\nBeachten Sie, dass wir Ihre personenbezogenen Daten für mehr als einen Rechtsgrund verarbeiten können, je nach dem spezifischen Zweck, für den wir Ihre Daten verwenden. Bitte kontaktieren Sie uns, wenn Sie Einzelheiten über den spezifischen Rechtsgrund benötigen, auf den wir uns bei der Verarbeitung Ihrer personenbezogenen Daten stützen, wenn in der nachstehenden Tabelle mehrere Gründe genannt wurden.\n<table>\n<thead>\n<tr>\n<th><strong>Zweck/Tätigkeit</strong></th>\n<th><strong>Datenarten</strong></th>\n<th><strong>Rechtsgrundlage der Verarbeitung, einschließlich berechtigtes Interesse</strong></th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Registrierung als neuer Kunde</td>\n<td>(a) Identität\n(b) Kontakt</td>\n<td>(a) Erfüllung eines Vertrags mit Ihnen</td>\n</tr>\n<tr>\n<td>Verarbeitung und Lieferung Ihrer Bestellung, einschließlich:\n(a) Verwaltung von Zahlungen, Gebühren und Abgaben\n(b) Einzug und Beitreibung offener Forderungen</td>\n<td>(a) Identität\n(b) Kontakt\n(c) Finanzdaten\n(d) Transaktionsdaten\n(e) Marketing und Kommunikation</td>\n<td>(a) Erfüllung eines Vertrags mit Ihnen\n(b) Erforderlich für unsere berechtigten Interessen (zur Beitreibung offener Forderungen)</td>\n</tr>\n<tr>\n<td>Verwaltung unserer Beziehung zu Ihnen, einschließlich:\n(a) Benachrichtigung über Änderungen unserer Nutzungsbedingungen oder Datenschutzrichtlinie\n(b) Aufforderung zur Abgabe eines Feedbacks oder zur Teilnahme an einer Umfrage</td>\n<td>(a) Identität\n(b) Kontakt\n(c) Profil\n(d) Marketing und Kommunikation</td>\n<td>(a) Erfüllung eines Vertrags mit Ihnen\n(b) Erforderlich zur Erfüllung einer rechtlichen Verpflichtung\n(c) Erforderlich für unsere berechtigten Interessen (um unsere Unterlagen aktuell zu halten und zu analysieren, wie Kunden unsere Produkte/Dienstleistungen nutzen)</td>\n</tr>\n<tr>\n<td>Teilnahme an einem Gewinnspiel, Wettbewerb oder einer Umfrage</td>\n<td>(a) Identität\n(b) Kontakt\n(c) Profil\n(d) Nutzungsdaten\n(e) Marketing und Kommunikation</td>\n<td>(a) Erfüllung eines Vertrags mit Ihnen\n(b) Erforderlich für unsere berechtigten Interessen (Analyse der Nutzung unserer Produkte/Dienstleistungen zur Weiterentwicklung und Unternehmenswachstum)</td>\n</tr>\n<tr>\n<td>Verwaltung und Schutz unseres Unternehmens und dieser Website (einschließlich Fehlerbehebung, Datenanalyse, Tests, Systemwartung, Support, Berichterstattung und Hosting von Daten)</td>\n<td>(a) Identität\n(b) Kontakt\n(c) Technische Daten</td>\n<td>(a) Erforderlich für unsere berechtigten Interessen (Unternehmensführung, Bereitstellung von IT- und administrativen Dienstleistungen, Netzwerksicherheit, Betrugsprävention, im Rahmen einer Unternehmensreorganisation oder Konzernumstrukturierung)\n(b) Erforderlich zur Erfüllung einer rechtlichen Verpflichtung</td>\n</tr>\n<tr>\n<td>Bereitstellung relevanter Website-Inhalte und Werbung sowie Messung der Wirksamkeit dieser Werbung</td>\n<td>(a) Identität\n(b) Kontakt\n(c) Profil\n(d) Nutzungsdaten\n(e) Marketing und Kommunikation\n(f) Technische Daten</td>\n<td>Erforderlich für unsere berechtigten Interessen (Analyse, wie Kunden unsere Produkte/Dienstleistungen nutzen, zur Entwicklung, zum Unternehmenswachstum und zur Verbesserung unserer Marketingstrategie)</td>\n</tr>\n<tr>\n<td>Nutzung von Datenanalysen zur Verbesserung unserer Website, Produkte/Dienstleistungen, unseres Marketings, unserer Kundenbeziehungen und -erfahrungen</td>\n<td>(a) Technische Daten\n(b) Nutzungsdaten</td>\n<td>Erforderlich für unsere berechtigten Interessen (Zielgruppendefinition, Aktualisierung und Relevanz der Website, Unternehmensentwicklung und Marketingstrategie)</td>\n</tr>\n<tr>\n<td>Vorschläge und Empfehlungen zu Waren oder Dienstleistungen, die für Sie von Interesse sein könnten</td>\n<td>(a) Identität\n(b) Kontakt\n(c) Technische Daten\n(d) Nutzungsdaten\n(e) Profil\n(f) Marketing und Kommunikation</td>\n<td>Erforderlich für unsere berechtigten Interessen (zur Entwicklung unserer Produkte/Dienstleistungen und zum Unternehmenswachstum)</td>\n</tr>\n</tbody>\n</table>\n<h4>VERMARKTUNG</h4>\nWir bemühen uns, Ihnen Wahlmöglichkeiten in Bezug auf bestimmte Verwendungszwecke Ihrer personenbezogenen Daten zu bieten, insbesondere im Bereich Marketing und Werbung.\n<h4>WERBEANGEBOTE</h4>\nWir können Ihre Identitäts-, Kontakt-, technischen, Nutzungs- und Profildaten verwenden, um uns ein Bild davon zu machen, was Sie unserer Meinung nach wollen oder brauchen oder was für Sie von Interesse sein könnte. Auf diese Weise entscheiden wir, welche Produkte, Dienstleistungen und Angebote für Sie relevant sein könnten (das nennen wir Marketing).\nSie erhalten Marketingmitteilungen von uns, wenn Sie Informationen von uns angefordert oder Waren oder Dienstleistungen gekauft haben und Sie sich nicht gegen den Erhalt solcher Mitteilungen entschieden haben.\n<h4>SORTIEREN</h4>\nSie können uns jederzeit auffordern, Ihnen keine Marketingnachrichten mehr zu senden, indem Sie den Opt-out-Links in jeder an Sie gesendeten Marketingnachricht folgen oder sich jederzeit mit uns in Verbindung setzen. Wenn Sie sich dafür entscheiden, diese Marketingnachrichten nicht mehr zu erhalten, gilt dies nicht für personenbezogene Daten, die uns als Ergebnis des Kaufs eines Produkts oder einer Dienstleistung, der Registrierung einer Garantie, der Erfahrung mit einem Produkt oder einer Dienstleistung oder anderer Transaktionen zur Verfügung gestellt werden.\n<h4>COOKIES</h4>\n<h4>ZIELÄNDERUNG</h4>\nWir werden Ihre personenbezogenen Daten nur für die Zwecke verwenden, für die wir sie erhoben haben, es sei denn, wir gehen vernünftigerweise davon aus, dass wir sie für einen anderen Zweck verwenden müssen und dass dieser Grund mit dem ursprünglichen Zweck vereinbar ist. Wenn Sie eine Erklärung darüber wünschen, wie die Verarbeitung für den neuen Zweck mit dem ursprünglichen Zweck vereinbar ist, wenden Sie sich bitte an uns.\nWenn wir Ihre personenbezogenen Daten für nicht verwandte Zwecke verwenden müssen, werden wir Sie darüber informieren und Ihnen die Rechtsgrundlage erläutern, die uns dies erlaubt.\nBitte beachten Sie, dass wir Ihre personenbezogenen Daten ohne Ihr Wissen oder ohne Ihre Zustimmung gemäß den oben genannten Regeln verarbeiten können, wenn dies gesetzlich vorgeschrieben oder zulässig ist.\n<h3>5. Offenlegung Ihrer persönlichen Daten</h3>\nWir beabsichtigen nicht, personenbezogene Daten ohne Ihre Zustimmung an Dritte weiterzugeben, die nicht verpflichtet sind, in unserem Namen zu handeln, es sei denn, eine solche Weitergabe ist gesetzlich vorgeschrieben.\nWir können Ihre personenbezogenen Daten an Dritte weitergeben, an die wir Teile unseres Geschäfts oder unserer Vermögenswerte zu den in der obigen Tabelle genannten Zwecken verkaufen, übertragen oder mit ihnen fusionieren. Wir können auch versuchen, andere Unternehmen zu erwerben oder mit ihnen zu fusionieren. Wenn es zu einer Änderung in unserem Unternehmen kommt, können die neuen Eigentümer Ihre personenbezogenen Daten auf die gleiche Weise verwenden, wie in dieser Datenschutzrichtlinie beschrieben. Wir verlangen von allen Dritten, dass sie die Sicherheit Ihrer personenbezogenen Daten respektieren und sie in Übereinstimmung mit dem Gesetz behandeln. Wir gestatten unseren Drittanbietern nicht, Ihre personenbezogenen Daten zu irgendeinem Zweck zu verwenden.\n<h3>6. Internationale Transfers</h3>\nWir übermitteln Ihre personenbezogenen Daten nicht außerhalb von Deutschland.\n<h3>7. Sicherheit der Daten</h3>\nWir haben angemessene Sicherheitsmaßnahmen ergriffen, um zu verhindern, dass Ihre personenbezogenen Daten versehentlich verloren gehen, unbefugt verwendet oder eingesehen, geändert oder offengelegt werden. Darüber hinaus beschränken wir den Zugriff auf Ihre personenbezogenen Daten auf Mitarbeiter, Vertreter und Auftragnehmer, die diese Daten kennen müssen. Sie werden Ihre personenbezogenen Daten nur auf unsere Anweisung hin verarbeiten und unterliegen einer Geheimhaltungspflicht. Wir haben Verfahren eingerichtet, um auf jeden Verdacht einer Verletzung personenbezogener Daten zu reagieren, und wir werden Sie und alle anwendbaren Regulierungsbehörden über eine Verletzung informieren, wenn wir gesetzlich dazu verpflichtet sind.\n<h3>8. Aufbewahrung der Daten</h3>\n<h4>WIE LANGE WERDEN SIE MEINE PERSÖNLICHEN DATEN VERWENDEN?</h4>\nWir werden Ihre personenbezogenen Daten nur so lange aufbewahren, wie es vernünftigerweise notwendig ist, um die Zwecke zu erfüllen, für die wir sie gesammelt haben, einschließlich der Erfüllung von gesetzlichen, regulatorischen, steuerlichen, buchhalterischen oder Berichterstattungsanforderungen. Wir können Ihre personenbezogenen Daten für einen längeren Zeitraum aufbewahren, wenn es zu einer Beschwerde kommt oder wenn wir vernünftigerweise davon ausgehen, dass in Bezug auf unsere Beziehung zu Ihnen die Aussicht auf einen Rechtsstreit besteht.\nBei der Bestimmung der angemessenen Aufbewahrungsfrist für personenbezogene Daten berücksichtigen wir die Menge, die Art und die Sensibilität der personenbezogenen Daten, das potenzielle Risiko eines Schadens aufgrund einer unbefugten Nutzung oder Offenlegung Ihrer personenbezogenen Daten, die Zwecke, für die wir Ihre personenbezogenen Daten verarbeiten, und die Möglichkeit, diese Zwecke mit anderen Mitteln zu erreichen, sowie die jeweils geltenden gesetzlichen, regulatorischen, steuerlichen, buchhalterischen oder sonstigen Anforderungen. Unter bestimmten Umständen können Sie uns bitten, Ihre Daten zu löschen: Weitere Informationen finden Sie weiter unten.\nUnter bestimmten Umständen anonymisieren wir Ihre personenbezogenen Daten (so dass sie nicht mehr mit Ihnen in Verbindung gebracht werden können) für Forschungs- oder Statistikzwecke; in diesem Fall können wir diese Informationen auf unbestimmte Zeit verwenden, ohne Sie davon in Kenntnis zu setzen.\n<h3>9. Ihre gesetzlichen Rechte</h3>\nUnter bestimmten Umständen haben Sie Rechte nach den Datenschutzgesetzen in Bezug auf Ihre persönlichen Daten:\n<ul>\n \t<li>Zugang zu Ihren personenbezogenen Daten beantragen (gemeinhin als &quot;Antrag auf Zugang der betroffenen Person&quot; bezeichnet). Dadurch können Sie eine Kopie der personenbezogenen Daten erhalten, die wir über Sie gespeichert haben, und überprüfen, ob wir sie rechtmäßig verarbeiten.</li>\n \t<li>Die Korrektur Ihrer persönlichen Daten beantragen. Dies gibt Ihnen die Möglichkeit, unvollständige oder unrichtige Daten, die wir über Sie gespeichert haben, korrigieren zu lassen, auch wenn wir möglicherweise die Richtigkeit der neuen Daten, die Sie uns zur Verfügung stellen, überprüfen müssen.</li>\n \t<li>Beantragen Sie die Löschung Ihrer personenbezogenen Daten. Dies gibt Ihnen das Recht, uns um die Löschung oder Entfernung Ihrer personenbezogenen Daten zu bitten, wenn es keinen triftigen Grund für die weitere Verarbeitung dieser Daten durch uns gibt. Sie haben auch das Recht, uns um die Löschung oder Entfernung Ihrer personenbezogenen Daten zu bitten, wenn Sie Ihr Recht auf Widerspruch gegen die Verarbeitung erfolgreich ausgeübt haben (siehe unten), wenn wir Ihre Daten möglicherweise unrechtmäßig verarbeitet haben oder wenn wir Ihre personenbezogenen Daten löschen müssen, um lokale Gesetze einzuhalten. Es kann jedoch sein, dass wir aus bestimmten rechtlichen Gründen, die Ihnen ggf. zum Zeitpunkt Ihrer Anfrage mitgeteilt werden, nicht immer in der Lage sind, Ihrer Bitte um Löschung nachzukommen.</li>\n \t<li>Sie können der Verarbeitung Ihrer personenbezogenen Daten widersprechen, wenn wir uns auf ein berechtigtes Interesse stützen und ein Element Ihrer besonderen Situation Sie dazu veranlasst, der Verarbeitung aus diesem Grund zu widersprechen, weil Sie der Ansicht sind, dass sie Ihre Grundrechte und -freiheiten beeinträchtigt. Sie haben auch das Recht, gegen die Verarbeitung Ihrer personenbezogenen Daten für Direktmarketingzwecke Widerspruch einzulegen. In einigen Fällen können wir nachweisen, dass wir zwingende legitime Gründe für die Verarbeitung Ihrer Daten haben, die Ihre Rechte und Freiheiten überwiegen.</li>\n \t<li>Die Einschränkung der Verarbeitung Ihrer personenbezogenen Daten beantragen. Dies ermöglicht es Ihnen, uns in den folgenden Fällen zu bitten, die Verarbeitung Ihrer personenbezogenen Daten zu unterbinden:</li>\n \t<li>Wenn Sie möchten, dass wir die Richtigkeit der Daten feststellen ;</li>\n \t<li>Wenn unsere Nutzung der Daten rechtswidrig ist, Sie aber nicht möchten, dass wir sie löschen ;</li>\n \t<li>Lorsque vous avez besoin que nous conservions les données même si nous n&#x27;en avons plus besoin, car vous avez besoin de ces données pour établir, exercer ou défendre des réclamations légales ;</li>\n \t<li>Sie haben der Verwendung Ihrer Daten widersprochen, aber wir müssen prüfen, ob wir zwingende legitime Gründe für die Verwendung Ihrer Daten haben.</li>\n \t<li>Die Übermittlung Ihrer personenbezogenen Daten an Sie selbst oder an einen Dritten verlangen. Wir stellen Ihnen oder einem von Ihnen gewählten Dritten Ihre personenbezogenen Daten in einem strukturierten, gängigen und maschinenlesbaren Format zur Verfügung. Dieses Recht gilt nur für automatisierte Informationen, denen Sie ursprünglich zugestimmt haben, dass wir sie verwenden, oder wenn wir diese Informationen verwendet haben, um einen Vertrag mit Ihnen zu erfüllen.</li>\n \t<li>Recht auf jederzeitigen Widerruf der Einwilligung, wenn wir uns bei der Verarbeitung Ihrer personenbezogenen Daten auf diese Einwilligung stützen. Dies hat jedoch keinen Einfluss auf die Rechtmäßigkeit jeglicher Verarbeitung, die vor dem Widerruf Ihrer Einwilligung stattgefunden hat. Wenn Sie Ihre Einwilligung widerrufen, sind wir möglicherweise nicht in der Lage, Ihnen bestimmte Produkte oder Dienstleistungen zur Verfügung zu stellen. Wir werden Sie darüber informieren, wenn dies zu dem Zeitpunkt der Fall ist, an dem Sie Ihre Einwilligung zurückziehen.</li>\n</ul>\nWenn Sie eines der oben genannten Rechte ausüben möchten, kontaktieren Sie uns bitte unter den in Abschnitt 1 oben angegebenen Kontaktdaten.\n<h4>ES WERDEN IN DER REGEL KEINE GEBÜHREN VERLANGT</h4>\nFür den Zugriff auf Ihre personenbezogenen Daten (oder die Ausübung eines der anderen Rechte) müssen Sie keine Gebühren zahlen. Wir können jedoch eine angemessene Gebühr erheben, wenn Ihr Antrag offensichtlich unbegründet ist, sich wiederholt oder übermäßig ist. Wir können uns unter diesen Umständen auch weigern, Ihrer Anfrage nachzukommen.\n<h4>WAS WIR VON IHNEN BRAUCHEN KÖNNTEN</h4>\nEs kann sein, dass wir Sie um bestimmte Informationen bitten müssen, damit wir Ihre Identität bestätigen und Ihr Recht auf Zugang zu Ihren personenbezogenen Daten (oder die Ausübung Ihrer anderen Rechte) gewährleisten können. Dies ist eine Sicherheitsmaßnahme, mit der sichergestellt werden soll, dass personenbezogene Daten nicht an eine Person weitergegeben werden, die nicht berechtigt ist, diese Daten zu erhalten. Wir können uns auch mit Ihnen in Verbindung setzen und Sie um weitere Informationen im Zusammenhang mit Ihrer Anfrage bitten, um unsere Antwort zu beschleunigen."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "row",
+        "children": [
+          {
+            "kind": "column",
+            "children": [
+              {
+                "kind": "callout",
+                "title": "Haben Sie eine Frage? Kontaktieren Sie unseren Spezialisten",
+                "children": [
+                  {
+                    "kind": "text",
+                    "html": "Bei Fragen oder Anliegen zu diesen Versandbedingungen kontaktieren Sie uns bitte:\n<ul>\n \t<li><strong>E-Mail</strong>: contact@hahncontainer.de</li>\n \t<li><strong>Telefon</strong>: +49 152 152 60636</li>\n \t<li><strong>Adresse</strong>: Tappenstr. 18, 38640 Goslar</li>\n</ul>\nÖffnungszeiten:\nMo – Do: 6:00-19:00 Uhr,\nFreitag: von 6 bis 18:00 Uhr,\nSamstag : 10h-15h,"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "uber-uns": [
+      {
+        "kind": "row",
+        "children": [
+          {
+            "kind": "column",
+            "span": 6,
+            "children": [
+              {
+                "kind": "title",
+                "title": "Über uns",
+                "after": "Wir legen Wert auf einen freundlichen, lokalen Service für unsere Kunden und bieten ihnen gleichzeitig Zugang zu Containern im In- und Ausland. Unser Ziel ist es, Ihnen Qualitätscontainer zu möglichst günstigen Preisen anzubieten. Was zeichnet Hahn Container aus? Wir pflegen langjährige Geschäftsbeziehungen zu den weltweit größten Reedereien und Leasinggesellschaften und haben dadurch Zugriff auf Lagerbestände weltweit! Die Kombination aus internationaler Reichweite, lokalem Service und einem bundesweiten Vertriebsnetz sorgt dafür, dass unsere Kunden immer wieder zu uns zurückkehren."
+              }
+            ]
+          },
+          {
+            "kind": "column",
+            "span": 3,
+            "children": [
+              {
+                "kind": "image",
+                "picture": {
+                  "id": 11314,
+                  "src": "/media/11314.jpg",
+                  "alt": "20ft-shipping-container-with-side-doors"
+                }
+              },
+              {
+                "kind": "image",
+                "picture": {
+                  "id": 10575,
+                  "src": "/media/10575.webp",
+                  "alt": "workshop container kaufen"
+                }
+              }
+            ]
+          },
+          {
+            "kind": "column",
+            "span": 3,
+            "children": [
+              {
+                "kind": "image",
+                "picture": {
+                  "id": 11155,
+                  "src": "/media/11155.jpg",
+                  "alt": "Schiffscontainer – 20-Fuß-Container zu verkaufen"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "row",
+        "children": [
+          {
+            "kind": "column",
+            "span": 6,
+            "children": [
+              {
+                "kind": "image",
+                "picture": {
+                  "id": 11070,
+                  "src": "/media/11070.jpg",
+                  "alt": "40FT high cube container mit offener seite RAL 5010 7"
+                }
+              }
+            ]
+          },
+          {
+            "kind": "column",
+            "span": 6,
+            "children": [
+              {
+                "kind": "title",
+                "title": "Unser Hauptziel ist es, den richtigen Container für Ihr Projekt zu bekommen."
+              },
+              {
+                "kind": "group",
+                "children": [
+                  {
+                    "kind": "text",
+                    "html": "Unser Geschäft umfasst hauptsächlich fünf Bereiche: Trockenfrachtcontainer, Kühlcontainer, Tankcontainer, modulare Container, Containerteile und Zubehör. Kurz gesagt: Wir liefern alle Arten von Containern und Teilen. Wir fertigen auch maßgeschneiderte Container.\nHahn Container hat über die Jahre stets höchste Integrität bewahrt, um langfristige Kundenbeziehungen aufzubauen und zu stärken – egal ob kleine oder große Unternehmen. Wir setzen alles daran, die Zufriedenheit unserer Kunden mit unseren Produkten und Dienstleistungen zu gewährleisten. Deshalb sind wir stolz darauf, als erstes und einziges Unternehmen eine 3-jährige Reparatur- oder Ersatzgarantie auf alle defekten, nicht wasserdichten Stahlcontainer anbieten zu können, egal ob neu oder gebraucht."
+                  }
+                ]
+              },
+              {
+                "kind": "rule"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "row",
+        "children": [
+          {
+            "kind": "column",
+            "span": 4,
+            "children": [
+              {
+                "kind": "info",
+                "title": "Containerumzug",
+                "children": [
+                  {
+                    "kind": "text",
+                    "html": "Vom Kauf bis zur Umsiedlung oder zum Umzug - wir kümmern uns darum."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "kind": "column",
+            "span": 4,
+            "children": [
+              {
+                "kind": "info",
+                "title": "Onsite- und Offsite-Änderungen",
+                "children": [
+                  {
+                    "kind": "text",
+                    "html": "Die Qualität der Verarbeitung und der Konstruktion garantiert eine lange Lebensdauer."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "kind": "column",
+            "span": 4,
+            "children": [
+              {
+                "kind": "info",
+                "title": "Wettbewerbsfähige und gleichwertige Preise",
+                "children": [
+                  {
+                    "kind": "text",
+                    "html": "Direkt kaufen und landesweit vergleichen. Wir richten uns nach den Preisen."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "row",
+        "children": [
+          {
+            "kind": "column",
+            "children": [
+              {
+                "kind": "callout",
+                "title": "Haben Sie eine Frage? Kontaktieren Sie unseren Spezialisten",
+                "children": [
+                  {
+                    "kind": "text",
+                    "html": "<h2>Bei Fragen oder Anliegen zu diesen Versandbedingungen kontaktieren Sie uns bitte:</h2>\n<ul>\n \t<li><strong>E-Mail</strong>: contact@hahncontainer.de</li>\n \t<li><strong>Telefon</strong>: +49 152 152 60636</li>\n \t<li><strong>Adresse</strong>: Tappenstr. 18, 38640 Goslar</li>\n</ul>\nÖffnungszeiten:\nMo – Do: 6:00-19:00 Uhr,\nFreitag: von 6 bis 18:00 Uhr,\nSamstag : 10h-15h,"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "kontaktieren-sie-uns": [
+      {
+        "kind": "row",
+        "children": [
+          {
+            "kind": "column",
+            "children": [
+              {
+                "kind": "group",
+                "children": [
+                  {
+                    "kind": "text",
+                    "html": "<h3><strong>KONTAKTIEREN SIE UNS</strong></h3>\nWir legen Wert auf optimale Kundenzufriedenheit. Kontaktieren Sie unseren kompetenten Kundenservice gerne über die oben genannten Kontaktdaten oder füllen Sie das untenstehende Kontaktformular aus. Ihr Feedback ist uns sehr wichtig. Wir antworten Ihnen innerhalb von 48 Stunden."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "row",
+        "children": [
+          {
+            "kind": "column",
+            "span": 6,
+            "children": [
+              {
+                "kind": "contact"
+              }
+            ]
+          },
+          {
+            "kind": "column",
+            "span": 6,
+            "children": [
+              {
+                "kind": "title",
+                "title": "HAHN CONTAINER",
+                "before": "BESTER PREIS",
+                "after": "Langlebig, vielseitig, robust, wirtschaftlich und langlebig: Dies sind nur einige der Eigenschaften, die Schiffscontainer in nahezu jeder Situation so attraktiv machen."
+              },
+              {
+                "kind": "row",
+                "children": [
+                  {
+                    "kind": "column",
+                    "children": [
+                      {
+                        "kind": "title",
+                        "title": "Goslar"
+                      },
+                      {
+                        "kind": "group",
+                        "children": [
+                          {
+                            "kind": "text",
+                            "html": "<h3><strong>Mo - Do:</strong> 6:00-19:00 Uhr, <strong>Freitag</strong>: von 6 bis 18:00 Uhr,</h3>\n<h3>Samstag : 10h-15h</h3>"
+                          }
+                        ]
+                      },
+                      {
+                        "kind": "group",
+                        "children": [
+                          {
+                            "kind": "text",
+                            "html": "Telefonnummer: +49 152 152 60636\nEmail Addresse: contact@hahncontainer.de\nAddresse: Tappenstr. 18, 38640 Goslar"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "row",
+        "children": [
+          {
+            "kind": "column",
+            "children": [
+              {
+                "kind": "group",
+                "children": [
+                  {
+                    "kind": "text",
+                    "html": "<strong>SCHNELLE LINKS</strong>\n<ul>\n \t<li><a href=\"/faqs/\">Häufig gestellte Frage</a> </li>\n \t<li><a href=\"/datenschutzrichtlinie/\">Datenschutzrichtlinie</a></li>\n \t<li><a href=\"/allgemeine-geschaftsbedingungen/\">Servicebedingungen </a></li>\n</ul>"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bedingungen-fur-die-nutzung": [
+      {
+        "kind": "row",
+        "children": [
+          {
+            "kind": "column",
+            "children": [
+              {
+                "kind": "group",
+                "children": [
+                  {
+                    "kind": "text",
+                    "html": "<h2>1. Standort und Kontakt</h2><p>Hahn Container GmbH, Tappenstr. 18, 38640 Goslar.</p><h2>2. Lizenz zur Nutzung</h2>\n<ol>\n \t<li>Es ist erlaubt, eine Kopie des Materials (Informationen oder Software) vorübergehend auf die Website von Hahn Container GmbH. herunterzuladen, nur zur vorübergehenden persönlichen und nicht-kommerziellen Betrachtung. Dies ist eine Lizenzgewährung und keine Titelübertragung, und im Rahmen dieser Lizenz dürfen Sie nicht :</li>\n \t<li>das Material verändern oder kopieren;</li>\n \t<li>das Material zu kommerziellen Zwecken oder zur öffentlichen Präsentation (kommerziell oder nicht kommerziell) zu verwenden; zu versuchen, die auf der Website von Container Technology, Inc. enthaltene Software zu dekompilieren oder umzukehren;</li>\n \t<li>Urheberrechtsvermerke oder andere Eigentumshinweise aus dem Material entfernen; oder</li>\n \t<li>das Material an eine andere Person zu übertragen oder das Material auf einem anderen Server zu &quot;spiegeln&quot;.</li>\n</ol>\nDiese Lizenz wird automatisch beendet, wenn Sie gegen eine dieser Beschränkungen verstoßen, und kann von Hahn Container GmbH. jederzeit gekündigt werden. Wenn Sie diese Materialien nicht mehr abrufen oder wenn diese Lizenz endet, müssen Sie alle heruntergeladenen Materialien in Ihrem Besitz vernichten, unabhängig davon, ob sie in elektronischer oder gedruckter Form vorliegen.\n<h2>3. Haftungsausschluss</h2>\n<ol>\n \t<li>Die Dokumente auf der Website von Hahn Container GmbH werden &quot;wie besehen&quot; bereitgestellt. Hahn Container GmbH. gibt keine Garantien, weder ausdrücklich noch stillschweigend. Sie lehnt hiermit alle anderen Garantien ab und verneint diese, einschließlich, aber nicht beschränkt auf stillschweigende Garantien oder Bedingungen der Marktgängigkeit, der Eignung für einen bestimmten Zweck oder der Nichtverletzung von geistigem Eigentum oder anderer Rechtsverletzungen. Darüber hinaus garantiert Container Technology, Inc. nicht und macht keine Aussagen über die Richtigkeit, die wahrscheinlichen Ergebnisse oder die Zuverlässigkeit der Nutzung des Materials auf ihrer Website oder in Bezug auf dieses Material oder eine andere mit dieser Website verlinkte Website.</li>\n</ol>\n<h2>4. Grenzwerte</h2>\n<ol>\n \t<li>In keinem Fall haften Hahn Container GmbH oder seine Lieferanten für Schäden (einschließlich, aber nicht beschränkt auf Schäden für Daten- oder Gewinnverlust oder Betriebsunterbrechung), die sich aus der Nutzung oder der Unmöglichkeit der Nutzung des Materials auf der Website von Hahn Container GmbH. ergeben, selbst wenn Hahn Container GmbH oder ein autorisierter Vertreter von Hahn Container GmbH mündlich oder schriftlich auf die Möglichkeit solcher Schäden hingewiesen wurde. Da in manchen Rechtsordnungen die Beschränkung stillschweigender Garantien oder die Beschränkung der Haftung für Folge- oder Zufallsschäden nicht zulässig ist, gelten diese Beschränkungen möglicherweise nicht für Sie.</li>\n</ol>\n<h2>5. Überarbeitungen und Errata</h2>\n<ol>\n \t<li>Die Materialien auf der Website von Hahn Container GmbH können technische, typografische oder fotografische Fehler enthalten. Hahn Container GmbH übernimmt keine Gewähr dafür, dass die Materialien auf ihrer Website richtig, vollständig oder aktuell sind. Hahn Container GmbH kann jederzeit und ohne Vorankündigung Änderungen an den Materialien auf ihrer Website vornehmen. Hahn Container GmbH verpflichtet sich jedoch nicht, das Material zu aktualisieren.</li>\n</ol>\n<h2>6. Links</h2>\n<ol>\n \t<li>Hahn Container GmbH hat nicht alle mit seiner Website verlinkten Websites geprüft und ist nicht für den Inhalt dieser Websites verantwortlich. Die Aufnahme eines Links bedeutet nicht, dass Hahn Container GmbH die Website billigt. Die Nutzung dieser Websites erfolgt auf eigenes Risiko des Nutzers.</li>\n</ol>\n<h2>7.Änderungen der Nutzungsbedingungen der Website</h2>\n<ol>\n \t<li>Hahn Container GmbH kann die Nutzungsbedingungen für seine Website jederzeit und ohne Vorankündigung überarbeiten. Durch die Nutzung dieser Website erklären Sie sich damit einverstanden, an die jeweils gültige Fassung dieser Nutzungsbedingungen gebunden zu sein.</li>\n</ol>\n<h2>8. Anwendbares Recht</h2>\n<ol>\n \t<li>Für alle Ansprüche im Zusammenhang mit der Hahn Container GmbH gilt deutsches Recht unter Ausschluss der Kollisionsnormen.</li>\n \t<li>Allgemeine Bedingungen, die für die Nutzung einer Website gelten.</li>\n</ol>"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "row",
+        "children": [
+          {
+            "kind": "column",
+            "children": [
+              {
+                "kind": "callout",
+                "title": "Haben Sie eine Frage? Kontaktieren Sie unseren Spezialisten",
+                "children": [
+                  {
+                    "kind": "text",
+                    "html": "Bei Fragen oder Anliegen zu diesen Versandbedingungen kontaktieren Sie uns bitte:\n<ul>\n \t<li><strong>E-Mail</strong>: contact@hahncontainer.de</li>\n \t<li><strong>Telefon</strong>: +49 152 152 60636</li>\n \t<li><strong>Adresse</strong>: Tappenstr. 18, 38640 Goslar</li>\n</ul>\nÖffnungszeiten:\nMo – Do: 6:00-19:00 Uhr,\nFreitag: von 6 bis 18:00 Uhr,\nSamstag : 10h-15h,"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "modifizierte-container": [
+      {
+        "kind": "row",
+        "children": [
+          {
+            "kind": "column",
+            "children": [
+              {
+                "kind": "group",
+                "children": [
+                  {
+                    "kind": "text",
+                    "html": "Es kann gut sein, dass unser aktuelles Containerangebot nicht genau Ihren Anforderungen entspricht. Deshalb ist Hahn Container GmbH auf Containermodifikationen spezialisiert, die stets auf die spezifischen Bedürfnisse jedes Kunden zugeschnitten sind.</p>\n<h2>Personalized Container</h2>\n<p>Durch die Modifizierung von Containern können wir Container herstellen, die genau der Anwendung entsprechen, die Ihnen vorschwebt. Unser Team stellt maßgeschneiderte Versandcontainer für alle möglichen Zwecke her, von einem Sicherheitskäfig bis hin zu einem Pop-up-Restaurant. Unsere Spezialisten modifizieren die Container nach Ihren Wünschen.</p>\n<h2>Häufige Änderungen an Containern</h2>\n<p>Hier sind einige Beispiele für die häufigsten Änderungen an Containern :</p>\n<ul>\n<li>Container mit seitlichen Öffnungen</li>\n<li>Container mit Seitentüren</li>\n<li>Container mit Fenstern oder Läden</li>\n<li>Container mit einer Tür an der Schmalseite</li>\n<li>Container mit Strom, Beleuchtung oder Heizung</li>\n<li>Isolierte Container</li>\n<li>Container mit personalisierten Farben und Signaturen</li>\n</ul>\n<p>Eine seitliche Öffnung in Ihrem Seecontainer ist eine willkommene Änderung, wenn Sie ihn als Lagereinheit verwenden. Eine seitliche Öffnung erleichtert es, sperrige Güter in den Container zu bringen. Ein isolierter Versandcontainer ist eine der am häufigsten gewünschten Modifikationen.</p>\n<p>Bei Hahn Container bauen wir Ihren Container zu einem isolierten Versandcontainer um, was für die zu lagernden Güter von Vorteil ist. Selbstverständlich ist ein isolierter Versandcontainer auch für Containerhäuser sinnvoll. Dies sind gängige Containerumbauten. Wir können den Container auch optisch an Ihren Markenstil anpassen, zum Beispiel durch Lackierung in Ihren Firmenfarben oder Anbringen eines (Firmen-)Logos an der Außenseite."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "row",
+        "children": [
+          {
+            "kind": "column",
+            "span": 4
+          },
+          {
+            "kind": "column",
+            "span": 4
+          },
+          {
+            "kind": "column",
+            "span": 4
+          }
+        ]
+      },
+      {
+        "kind": "row",
+        "children": [
+          {
+            "kind": "column",
+            "children": [
+              {
+                "kind": "group",
+                "children": [
+                  {
+                    "kind": "text",
+                    "html": "</p>\n<h2>Interessieren Sie sich für die Änderungen an Versandbehältern?</h2>\n<p>Änderungen an Versandcontainern sind immer das Ergebnis von Maßarbeit. Auf der Grundlage Ihrer Anforderungen macht sich unser Team von Technikern an die Arbeit, um einen Container mit den gewünschten Eigenschaften zu erstellen. Alle Mitarbeiter verfügen über die erforderlichen Qualifikationen und Zertifizierungen, um die Container so zu modifizieren, dass sie alle Wünsche unserer Kunden erfüllen. Sind Sie auf der Suche nach einem Versandcontainer für einen bestimmten Zweck oder nach einem maßgeschneiderten Container? Kontaktieren Sie uns, um die Möglichkeiten zu besprechen."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "row",
+        "children": [
+          {
+            "kind": "column",
+            "children": [
+              {
+                "kind": "button",
+                "title": "ANGEBOT ANFORDERN",
+                "href": "/angebotsanfrage/"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "burocontainer": [
+      {
+        "kind": "row",
+        "children": [
+          {
+            "kind": "column",
+            "children": [
+              {
+                "kind": "group",
+                "children": [
+                  {
+                    "kind": "text",
+                    "html": "</p>\n<h2>Hochwertige Bürocontainer für intelligentes Arbeiten ohne Kompromisse</h2>\n<p>Moderne Unternehmen verlassen sich auf flexible Raumlösungen. Unsere hochwertigen Bürocontainer vereinen Komfort, Funktionalität und Design in einem modularen Design. Ob ein elegantes Einzelbüro mit großen Fenstern, ein geräumiger Besprechungsraum für kreative Teams oder ein schallisoliertes Großraumbüro - unsere modularen Systeme passen sich Ihren individuellen Bedürfnissen an. Mit unseren mobilen Containerlösungen können Sie schnell und effizient produktive und komfortable Arbeitsumgebungen schaffen."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "row",
+        "children": [
+          {
+            "kind": "column",
+            "span": 3
+          },
+          {
+            "kind": "column",
+            "span": 3,
+            "children": [
+              {
+                "kind": "button",
+                "title": "Jetzt Angebot anfordern",
+                "href": "/angebotsanfrage/"
+              }
+            ]
+          },
+          {
+            "kind": "column",
+            "span": 3,
+            "children": [
+              {
+                "kind": "button",
+                "title": "Containermagazin",
+                "href": "/geschaft/"
+              }
+            ]
+          },
+          {
+            "kind": "column",
+            "span": 3
+          }
+        ]
+      },
+      {
+        "kind": "row",
+        "children": [
+          {
+            "kind": "column",
+            "span": 8
+          },
+          {
+            "kind": "column",
+            "span": 4,
+            "children": [
+              {
+                "kind": "title",
+                "title": "High-End-Bürocontainer"
+              },
+              {
+                "kind": "group",
+                "children": [
+                  {
+                    "kind": "text",
+                    "html": "Wir bieten Ihnen mobile Containergebäude – von der leicht zugänglichen Economy-Serie über die flexible Business-Serie bis hin zu hochwertigen Premium-Bürocontainern. Büro-, Verwaltungs- und Sozialgebäude aus vorgefertigten Modulen sind auf Ihre Bedürfnisse zugeschnitten und zukunftssicher. Die flexiblen Systemmodule sind jederzeit erweiterbar, sodass Hahn Container GmbH Ihnen ein nachhaltiges und effizientes Raumkonzept für Ihren Erfolg bietet.</p>\n<p>"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "row",
+        "children": [
+          {
+            "kind": "column",
+            "children": [
+              {
+                "kind": "group",
+                "children": [
+                  {
+                    "kind": "text",
+                    "html": "</p>\n<h2>Erstklassige Bürocontainer mit vielseitigen Ausstattungsoptionen</h2>\n<p>Unsere Bürocontainer bieten weit mehr als nur funktionalen Raum - sie sind flexibel anpassbar und bieten Ihnen eine Vielzahl von Ausstattungsoptionen, um Ihre Arbeitsumgebung nach Ihren Vorstellungen zu gestalten.</p>\n<p>"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "row",
+        "children": [
+          {
+            "kind": "column",
+            "children": [
+              {
+                "kind": "tabs",
+                "title": "Flexible Einsatzmöglichkeiten",
+                "children": [
+                  {
+                    "kind": "disclosure",
+                    "title": "Fassaden",
+                    "children": [
+                      {
+                        "kind": "gallery",
+                        "title": "Fassaden",
+                        "pictures": []
+                      },
+                      {
+                        "kind": "group",
+                        "children": [
+                          {
+                            "kind": "text",
+                            "html": "Mit der Wahl der richtigen Fassadengestaltung hinterlassen Sie bei Ihren Kunden, Geschäftspartnern, Lieferanten und Mitarbeitern einen bleibenden Eindruck. Robust oder modern - wählen Sie die Option, die zur Identität Ihres Unternehmens passt. Sie können zum Beispiel zwischen Trapezblech, Sandwichpaneelen oder Glattblech wählen. Diese zeichnen sich nicht nur durch ihre Struktur und Witterungsbeständigkeit aus, sondern sind auch in verschiedenen Qualitätsstufen erhältlich. Um Ihrem Bürogebäude einen zusätzlichen Wiedererkennungswert zu verleihen, haben Sie außerdem die Möglichkeit, zwischen verschiedenen Farbnuancen zu wählen.</p>\n<p>"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "disclosure",
+                    "title": "Bodenbeläge",
+                    "children": [
+                      {
+                        "kind": "gallery",
+                        "pictures": []
+                      },
+                      {
+                        "kind": "group",
+                        "children": [
+                          {
+                            "kind": "text",
+                            "html": "Ob schlicht und funktional oder elegant und luxuriös – die Wahl des Bodenbelags prägt die Atmosphäre Ihres Büros. Unterschiedliche Materialien bieten unterschiedliche Vorteile: von robusten und pflegeleichten Optionen für stark frequentierte Bereiche bis hin zu anspruchsvollen Böden, die Ihrer Arbeitsumgebung ein Gefühl von Exklusivität verleihen."
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "disclosure",
+                    "title": "Beleuchtung",
+                    "children": [
+                      {
+                        "kind": "gallery",
+                        "pictures": []
+                      },
+                      {
+                        "kind": "group",
+                        "children": [
+                          {
+                            "kind": "text",
+                            "html": "</p>\n<p>Gute Beleuchtung erweckt einen Raum zum Leben. Sie schafft eine angenehme Atmosphäre, in der sich Ihre Mitarbeiter wohlfühlen und kreativ sein können. Während natürliches Licht Energie spendet, sorgen Deckenleuchten für die nötige Wärme. Optionen wie integrierte Strahler oder quadratische Deckenpaneele mit Lichtfunktion sind nur einige der Möglichkeiten, den Raum optimal auszuleuchten und eine einladende Atmosphäre zu schaffen.</p>\n<p>"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "disclosure",
+                    "title": "Fenster",
+                    "children": [
+                      {
+                        "kind": "gallery",
+                        "pictures": []
+                      },
+                      {
+                        "kind": "group",
+                        "children": [
+                          {
+                            "kind": "text",
+                            "html": "</p>\n<p>In hellen Räumen fühlen sich Menschen besonders wohl – natürliches Licht wirkt sich positiv auf ihr Wohlbefinden und ihre Konzentrationsfähigkeit aus. Bürocontainerfenster spielen daher eine Schlüsselrolle bei der Inneneinrichtung. Sie sorgen nicht nur für optimale Beleuchtung, sondern erfüllen den Wohnraum mit Leben. Ob bodentiefe oder brüstungshohe Fenster, großzügige Panoramaflächen oder innovative Designs – die Auswahl ist vielfältig. Durch unterschiedliche Farben, Materialien und Formen lässt sich die gewünschte Atmosphäre für Ihre Büroräume schaffen.</p>\n<p>"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "disclosure",
+                    "title": "Raumaufteilung",
+                    "children": [
+                      {
+                        "kind": "gallery",
+                        "pictures": []
+                      },
+                      {
+                        "kind": "group",
+                        "children": [
+                          {
+                            "kind": "text",
+                            "html": "Mit unseren intelligenten Grundrissen schaffen wir smarte Arbeitsumgebungen, die Produktivität und Kreativität fördern. Ob offene Arbeitsbereiche oder Einzelbüros – durchdachte Lösungen schaffen Raum für vielfältige Arbeitsmodelle. Schallschutzwände sorgen für Ruhe in Einzel- und Großraumbüros, während großzügige, offene Räume den Dialog und die Zusammenarbeit fördern.</p>\n<p>"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "disclosure",
+                    "title": "Flexible Einsatzmöglichkeiten",
+                    "children": [
+                      {
+                        "kind": "group",
+                        "children": [
+                          {
+                            "kind": "text",
+                            "html": "</p>\n<p>Unsere Bürocontainer bieten eine flexible Raumlösung, die je nach Bedarf in Größen von 7 bis 2.000 m² umgesetzt werden kann. Durch die modulare Bauweise lassen sich mehrere Einheiten miteinander verbinden, sodass Sie die Fläche ganz nach Bedarf erweitern können. Ob für kleine Teams oder große Büroflächen, die Container lassen sich flexibel an Ihre Bedürfnisse anpassen. Ob temporäres Baustellenbüro oder modernes Verwaltungsgebäude, unsere Bürocontainer bieten Ihnen maximale Freiheit bei der Planung und Umsetzung Ihrer neuen Arbeitsumgebung.</p>\n<p>"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "row",
+        "children": [
+          {
+            "kind": "column",
+            "children": [
+              {
+                "kind": "group",
+                "children": [
+                  {
+                    "kind": "text",
+                    "html": "</p>\n<h2>Hochwertige Bürocontainer: Die Vorteile auf einen Blick</h2>\n<p>Unsere hochwertigen Bürocontainer bieten nicht nur eine hervorragende Qualität, sondern auch eine Fülle weiterer Vorteile, die Ihrem Unternehmen helfen, effizient zu arbeiten. Hier sind die wichtigsten Gründe, warum unsere Bürocontainer die ideale Lösung für moderne Arbeitsumgebungen sind.</p>\n<h3>Geschwindigkeit</h3>\n<p>Die kurzfristige Verfügbarkeit und der einfache Aufbau unserer Bürocontainer ermöglichen es Ihnen, in kürzester Zeit produktive Arbeitsbereiche zu schaffen. Sie müssen keine langen Bauzeiten einplanen; Sie können sofort mit der Arbeit beginnen. Unsere Container sind schlüsselfertig und einsatzbereit - und das alles zu einem festen Termin.</p>\n<h3>Flexibilität der Ausstattung</h3>\n<p>Ob für kurzfristige Projekte, temporäre Büros oder eine langfristige Lösung - Sie können die Module je nach Bedarf umgestalten und erweitern. Mit einer Vielzahl von Konfigurationsoptionen, wie verschiedenen Fassaden, Bodenbelägen und Fenstergrößen, bieten Ihnen unsere Bürocontainer maximale Flexibilität und eine individuelle Arbeitsumgebung.</p>\n<h3>Rentabilität</h3>\n<p>Unsere Bürocontainer bieten Ihnen eine kostengünstige Alternative zu herkömmlichen Bürogebäuden, ohne Kompromisse bei der Qualität einzugehen. Durch die modulare Bauweise sparen Sie nicht nur bei den Baukosten, sondern auch bei den Betriebskosten. Denn Containerlösungen sind in der Regel energieeffizienter und wartungsärmer.</p>\n<h3>Skalierbarkeit</h3>\n<p>Unsere Bürocontainer basieren auf einem modularen Bausystem, das jederzeit erweitert werden kann. Wenn Ihr Unternehmen wächst und zusätzliche Arbeitsplätze oder Platz benötigt, können Sie ganz einfach weitere Module hinzufügen. Die Integration zusätzlicher Bürocontainer in Ihre bestehende Struktur ist einfach und direkt, so dass Sie Ihren Büroraum jederzeit erweitern können, ohne den laufenden Betrieb zu stören.</p>\n<p>"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "grundlegender-container": [
+      {
+        "kind": "row",
+        "children": [
+          {
+            "kind": "column",
+            "children": [
+              {
+                "kind": "group",
+                "children": [
+                  {
+                    "kind": "text",
+                    "html": "</p>\n<h2>Basic Container kaufen: Kompakt, robust und immer einsatzbereit</h2>\n<p>Unsere Basiscontainer sind die schnelle Lösung für alle, die kurzfristig zusätzlichen Platz benötigen. Ob als Büro, Umkleideraum auf einer Baustelle, Verkaufsraum oder für Verwaltungsaufgaben - diese flexiblen modularen Strukturen können in kürzester Zeit aufgebaut werden und bieten Ihnen genau den neuen Raum, den Sie brauchen.</p>\n<p>Sie sind ideal für eine vorübergehende Nutzung und bieten eine zuverlässige und kostengünstige Alternative zu herkömmlichen Gebäuden. Wenn Sie sich für den Kauf eines Containers entscheiden, profitieren Sie von seiner Vielseitigkeit und schaffen in kürzester Zeit eine Lebens- und Arbeitsumgebung, die Ihren Bedürfnissen entspricht."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "row",
+        "children": [
+          {
+            "kind": "column",
+            "span": 3
+          },
+          {
+            "kind": "column",
+            "span": 3,
+            "children": [
+              {
+                "kind": "button",
+                "title": "Containerlager",
+                "href": "/geschaft/"
+              }
+            ]
+          },
+          {
+            "kind": "column",
+            "span": 3
+          }
+        ]
+      },
+      {
+        "kind": "row",
+        "children": [
+          {
+            "kind": "column",
+            "span": 8
+          },
+          {
+            "kind": "column",
+            "span": 4,
+            "children": [
+              {
+                "kind": "title",
+                "title": "Weitere Grundlagen zu Versandcontainern"
+              },
+              {
+                "kind": "group",
+                "children": [
+                  {
+                    "kind": "text",
+                    "html": "</p>\n<p>In Kombination mit einer breiten Palette an Optionen sind sie die ideale Lösung für Büros, Forschung, Verkauf, Verwaltung oder Wohnräume. Sie lassen sich leicht miteinander vernetzen, jederzeit umstellen und sind im Handumdrehen einsatzbereit.</p>\n<p>"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "row",
+        "children": [
+          {
+            "kind": "column",
+            "span": 4
+          },
+          {
+            "kind": "column",
+            "span": 4
+          },
+          {
+            "kind": "column",
+            "span": 4
+          }
+        ]
+      },
+      {
+        "kind": "row",
+        "children": [
+          {
+            "kind": "column",
+            "children": [
+              {
+                "kind": "group",
+                "children": [
+                  {
+                    "kind": "text",
+                    "html": "</p>\n<h2>Einen Basiscontainer kaufen und von Vorteilen profitieren</h2>\n<p>Unsere Basiscontainer vereinen Funktionalität und Qualität. Lassen Sie sich von uns von ihrer Besonderheit überzeugen :</p>\n<h3>Individualität</h3>\n<p>Gestalten Sie nach Ihren eigenen Vorstellungen.</p>\n<h3>Höchste Qualität</h3>\n<p>Robuste Materialien und präzise Fertigung.</p>\n<h3>Komplettes Paket</h3>\n<p>Beratung und Planung aus einer Hand.</p>\n<h3>Eine vielseitige Auswahl</h3>\n<p>Behälter für verschiedene Anwendungen.</p>\n<h3>Schutz von Investitionen</h3>\n<p>Festpreis ohne versteckte Zusatzkosten.</p>\n<h3>Skalierbarkeit</h3>\n<p>Modular an wechselnde Bedürfnisse anpassbar.</p>\n<h4>Rascher Baufortschritt</h4>\n<p>Schnelle Umsetzung mit einem festen Umzugsdatum.</p>\n<h3>Erweiterungsfähige Zonen</h3>\n<p>Modulare Lösungen bis zu 2.000 m².</p>\n<p>"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "row",
+        "children": [
+          {
+            "kind": "column",
+            "children": [
+              {
+                "kind": "group",
+                "children": [
+                  {
+                    "kind": "text",
+                    "html": "</p>\n<h2>Unsere Container für verschiedene Anwendungen : Individuelle Anpassung</h2>\n<p>Basiscontainer bieten eine flexible Lösung für eine Vielzahl von Anwendungen. Dank ihres modularen Aufbaus können sie miteinander kombiniert oder zweistöckig gebaut werden. Sie sind schnell einsatzbereit und können optimal an Ihre speziellen Bedürfnisse angepasst werden.</p>\n<h3>Temporäre Büros für Verwaltungsaufgaben</h3>\n<p>Für Verwaltungsaufgaben sind Bürocontainer eine praktische Alternative zu festen Gebäuden. Sie können schnell aufgebaut und je nach Bedarf einfach umgestellt werden. Vor allem in dynamischen Umgebungen wie Baustellen oder Großveranstaltungen ermöglichen sie eine schnelle Reaktion und bieten einen voll funktionsfähigen Arbeitsplatz.</p>\n<h3>Suchcontainer</h3>\n<p>Forschungscontainer werden oft in abgelegeneren Regionen oder für zeitlich begrenzte wissenschaftliche Projekte eingesetzt. Sie bieten eine kontrollierte Umgebung für Labore, technische Geräte oder Messstationen. Ihre robuste Bauweise und die Möglichkeit, sie mit speziellen Einrichtungen auszustatten, machen sie zu einer bewährten Lösung für mobile Forschungsteams.</p>\n<h3>Lagercontainer</h3>\n<p>In Lagercontainern können Materialien, Werkzeuge oder Waren sicher aufbewahrt werden. Sie sind abschließbar und können flexibel an verschiedenen Orten eingesetzt werden. Vor allem in der Baubranche, im Einzelhandel oder in der Landwirtschaft sind sie eine praktische Lösung, um kurz- oder langfristig neue Lagerkapazitäten zu schaffen.</p>\n<h3>Wohncontainer</h3>\n<p>Containerhäuser bieten vorübergehende Wohnmöglichkeiten, sei es auf Baustellen, bei humanitären Einsätzen oder als Übergangslösung bei großen Renovierungsprojekten. Sie können mit Sanitäranlagen und Heizung ausgestattet werden, was auch auf kleinem Raum für Komfort sorgt.</p>\n<h3>Basiscontainer als Umkleideraum</h3>\n<p>Unsere Basiscontainer werden häufig als Umkleideräume für Bauarbeiter und Handwerker verwendet, die im Freien arbeiten. Sie bieten Schutz vor den Elementen und ermöglichen die sichere Aufbewahrung von Kleidung und persönlichen Gegenständen. Dank ihrer Mobilität können sie flexibel auf verschiedenen Baustellen eingesetzt werden. Außerdem können sie bei Bedarf mit Sitzgelegenheiten, Schließfächern, Heizung und Klimaanlage ausgestattet werden."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "see-und-lagercontainer": [
+      {
+        "kind": "row",
+        "children": [
+          {
+            "kind": "column",
+            "children": [
+              {
+                "kind": "group",
+                "children": [
+                  {
+                    "kind": "text",
+                    "html": "</p>\n<h2>Lager- und Seecontainer</h2>\n<p>Mit unseren flexiblen Lager- und Versandcontainern können Sie schnell und einfach einen mobilen Lagerraum schaffen, der genau auf Ihre Bedürfnisse zugeschnitten ist. Unsere Container bestechen durch ihre Robustheit, höchste Sicherheit und vielfältige Einsatzmöglichkeiten - ob als Lagerraum, Transportlösung oder temporärer Raum auf Baustellen und in Unternehmen. Hochwertige Materialien, eine langlebige Konstruktion und modulare Erweiterungsmöglichkeiten sorgen für absolute Zuverlässigkeit im täglichen Gebrauch. Ideal für Industrie-, Handels- und Logistikunternehmen, die eine effiziente, sichere und flexible Lagerung ihrer Waren anstreben."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "row",
+        "children": [
+          {
+            "kind": "column",
+            "span": 8,
+            "children": [
+              {
+                "kind": "image",
+                "picture": {
+                  "id": 9822,
+                  "src": "/media/9822.jpg",
+                  "alt": "Rear-left-45°"
+                }
+              }
+            ]
+          },
+          {
+            "kind": "column",
+            "span": 4,
+            "children": [
+              {
+                "kind": "title",
+                "title": "Seecontainer und Lagercontainer"
+              },
+              {
+                "kind": "group",
+                "children": [
+                  {
+                    "kind": "text",
+                    "html": "Hahn Container GmbH sind in verschiedenen Größen erhältlich und gelten als besonders robust und sicher. Mit Diebstahlsicherungen oder zusätzlichen Elektroanschlüssen lassen sich die Raumlösungen an jeden Einsatzzweck anpassen."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "row",
+        "children": [
+          {
+            "kind": "column",
+            "span": 3
+          },
+          {
+            "kind": "column",
+            "span": 3
+          },
+          {
+            "kind": "column",
+            "span": 3,
+            "children": [
+              {
+                "kind": "image",
+                "picture": {
+                  "id": 9922,
+                  "src": "/media/9922.jpg",
+                  "alt": "Rear-left-45° (1)"
+                }
+              }
+            ]
+          },
+          {
+            "kind": "column",
+            "span": 3
+          }
+        ]
+      },
+      {
+        "kind": "row",
+        "children": [
+          {
+            "kind": "column",
+            "children": [
+              {
+                "kind": "group",
+                "children": [
+                  {
+                    "kind": "text",
+                    "html": "</p>\n<h3>Rentabilität</h3>\n<h3>Schnelle Lieferung</h3>\n<p>Unsere Systemmodule überzeugen durch flexible Einsatzmöglichkeiten und kurzfristige Verfügbarkeit. Größen von 7 bis 2.000 m² ermöglichen eine vielseitige Nutzung und vielfältige Gestaltungsmöglichkeiten. Die Flächen lassen sich individuell an Ihre persönlichen Wünsche und Anforderungen anpassen und sind sofort einsatzbereit. Ob Langzeit-, Mittelzeit- oder Kurzzeitmiete – Grundriss, Außengestaltung und Energieeffizienz werden individuell an Ihre Bedürfnisse angepasst."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "row",
+        "children": [
+          {
+            "kind": "column",
+            "children": [
+              {
+                "kind": "group",
+                "children": [
+                  {
+                    "kind": "text",
+                    "html": "</p>\n<h2>Unsere<br>\nREFERENZEN</h2>\n<p>"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "row",
+        "children": [
+          {
+            "kind": "column",
+            "span": 6,
+            "children": [
+              {
+                "kind": "tabs",
+                "children": [
+                  {
+                    "kind": "disclosure",
+                    "title": "Section 1"
+                  },
+                  {
+                    "kind": "disclosure",
+                    "title": "Section 2"
+                  },
+                  {
+                    "kind": "disclosure",
+                    "title": "Section"
+                  },
+                  {
+                    "kind": "disclosure",
+                    "title": "Section"
+                  },
+                  {
+                    "kind": "disclosure",
+                    "title": "Section"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "kind": "column",
+            "span": 6,
+            "children": [
+              {
+                "kind": "tabs",
+                "children": [
+                  {
+                    "kind": "disclosure",
+                    "title": "Section 1",
+                    "children": [
+                      {
+                        "kind": "group",
+                        "children": [
+                          {
+                            "kind": "text",
+                            "html": "Schlüsselfertige Haustür</p>\n<p>Aus funktionalen Gründen wurden einige technische Sicherheitsvorrichtungen eingebaut. Die helle Fassade verleiht dem Pförtnerhaus dennoch ein einladendes Aussehen."
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "disclosure",
+                    "title": "Section 2",
+                    "children": [
+                      {
+                        "kind": "group",
+                        "children": [
+                          {
+                            "kind": "text",
+                            "html": "</p>\n<h4>Bürokomplex BRH</h4>\n<p>Hochwertiges Interiro-Design und eine geräumige Terrasse sorgen für eine motivierende Arbeitsatmosphäre.</p>\n<p>722 2021 6<br>\nmsq.      Jahr Wochen der Bauzeit."
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "disclosure",
+                    "title": "Section",
+                    "children": [
+                      {
+                        "kind": "group",
+                        "children": [
+                          {
+                            "kind": "text",
+                            "html": "</p>\n<h4>Stadtladen</h4>\n<p>Mit seiner eleganten Holzfassade und den großen Fenstern wirkt der Laden sehr einladend. Das mobile Verkaufsmodul kann jederzeit umgestellt werden, was eine maximale Flexibilität in Bezug auf lokale Faktoren ermöglicht.</p>\n<p>18 2021 0<br>\nmsq. Jahr Bauwochen."
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "disclosure",
+                    "title": "Section",
+                    "children": [
+                      {
+                        "kind": "group",
+                        "children": [
+                          {
+                            "kind": "text",
+                            "html": "</p>\n<h4>Voller Schreibtisch HE</h4>\n<p>Das H-förmige Gebäude bietet Platz für viele helle Arbeitsplätze. Der große Hof lädt Mitarbeiter und Kunden zum Verweilen ein.</p>\n<p>3,000 2020 10</p>\n<p>msq. année semaines de construction."
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "disclosure",
+                    "title": "Section",
+                    "children": [
+                      {
+                        "kind": "group",
+                        "children": [
+                          {
+                            "kind": "text",
+                            "html": "</p>\n<h4>Büro- und Forschungskomplex FH</h4>\n<p>Das temporäre Forschungszentrum ist in mehrere kleine Gruppen und Einzelbüros unterteilt. Die Büros konnten für die Umstrukturierung des Projekts leicht verkleinert oder vergrößert werden.</p>\n<p>1,600 2020 8</p>\n<p>msq.                                Année Temps de construction."
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "row",
+        "children": [
+          {
+            "kind": "column",
+            "children": [
+              {
+                "kind": "callout",
+                "title": "Haben Sie eine Frage? Kontaktieren Sie unseren Spezialisten",
+                "children": [
+                  {
+                    "kind": "text",
+                    "html": "</p>\n<h2>Bei Fragen oder Anliegen zu diesen Versandbedingungen kontaktieren Sie uns bitte:</h2>\n<ul>\n<li><strong>E-Mail</strong>: contact@hahncontainer.de</li>\n<li><strong>Telefon</strong>: +49 152 152 60636</li>\n<li><strong>Adresse</strong>: Tappenstr. 18, 38640 Goslar</li>\n</ul>\n<p>"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "reparaturen-und-wartung": [
+      {
+        "kind": "row",
+        "children": [
+          {
+            "kind": "column",
+            "children": [
+              {
+                "kind": "group",
+                "children": [
+                  {
+                    "kind": "text",
+                    "html": "</p>\n<h2>Reparatur und Wartung von Kühlcontainern</h2>\n<p>"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "row",
+        "children": [
+          {
+            "kind": "column",
+            "children": [
+              {
+                "kind": "group",
+                "children": [
+                  {
+                    "kind": "text",
+                    "html": "Hahn Container GmbH bietet Ihnen umfassende Serviceleistungen rund um die Reparatur und Wartung Ihrer Kühlcontainer. Hochqualifizierte Kältetechniker beheben Defekte und führen fachgerechte Inspektionen Ihrer Kühlcontainer durch.</p>\n<p>Unser Hauptsitz befindet sich im Lager Oudalle, wir bieten unsere Kühlcontainer-Reparaturen jedoch in ganz Deutschland und Europa an. Ersatzteile können sogar weltweit versendet werden."
+                  }
+                ]
+              },
+              {
+                "kind": "banner",
+                "title": "Reparatur- und Wartungsservice für Ihre Kältemaschinen",
+                "children": [
+                  {
+                    "kind": "text",
+                    "html": "Wir prüfen, ob Ihre Kühlcontainer ordnungsgemäß funktionieren. Kontaktieren Sie uns und nutzen Sie den Reefer-Service."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "kind": "column",
+            "children": [
+              {
+                "kind": "callout",
+                "children": [
+                  {
+                    "kind": "text",
+                    "html": "</p>\n<h3>Warum sollten Sie Ihre Kühlcontainer regelmäßig überprüfen lassen?</h3>\n<p>Die regelmäßige Wartung und Inspektion Ihrer Gefrierbehälter ist wichtig, um Ausfälle zu verhindern und einen reibungslosen Betrieb zu gewährleisten.</p>\n<p>Das Versagen eines voll beladenen Containers oder unerwünschte Temperaturschwankungen, die zur Beschädigung und schließlich zur Zerstörung empfindlicher Waren führen können, lassen sich durch fachkundige Wartung vermeiden.</p>\n<p>Die Hersteller empfehlen eine jährliche Inspektion der Kühlcontainer, um sicherzustellen, dass sie einwandfrei funktionieren."
+                  }
+                ]
+              },
+              {
+                "kind": "group",
+                "children": [
+                  {
+                    "kind": "text",
+                    "html": "</p>\n<h2>Reparieren Sie Ihre Kühlcontainer</h2>\nDie Reparatur eines Kühlcontainers kann durch einen Ausfall der Einheit oder z. B. durch einen defekten Kompressor erklärt werden.Wenn es offensichtliche Ausfälle gibt oder ein Alarm mit einem Fehlercode ausgelöst wird, muss Ihr Kühlcontainer möglicherweise repariert werden. Unser Team wird nach der Ursache des Problems suchen und die Reparaturarbeiten schnell und fachgerecht durchführen.\n<p>Reparatur von Kompressoren und Kühlaggregaten</p>\n<p>Wir reparieren Ihre alten Kompressoren und Kühlaggregate, unabhängig von der Marke.<br>\nFalls nötig, tauschen wir die Einheiten in unserem Lager im Hafen oder auf dem Gelände des Kunden aus.</p>\n<h3>Auswechseln der Kühleinheit</h3>\n<p>Wenn Ihre Kühleinheit nicht mehr oder nur mit hohen Kosten repariert werden kann, ist es sinnvoll, sie zu ersetzen.</p>\n<p>Vor allem, wenn Ihr Kühlgerät ansonsten in gutem Zustand ist, lohnt es sich, es durch ein neues zu ersetzen. In einem speziellen Verfahren ersetzen wir Ihr altes Kühlgerät durch ein vollständig überholtes und voll funktionsfähiges Gerät.</p>\n<p>Nous faisons appel à des marques réputées telles que Carrier, Mitsubishi, Daikin et Thermo King. Nous nous chargeons de l&#x27;élimination de l&#x27;ancien appareil."
+                  }
+                ]
+              },
+              {
+                "kind": "button",
+                "title": "Anfrage senden",
+                "href": "/kontaktieren-sie-uns/"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "row",
+        "children": [
+          {
+            "kind": "column",
+            "children": [
+              {
+                "kind": "callout",
+                "title": "Haben Sie eine Frage? Kontaktieren Sie unseren Spezialisten",
+                "children": [
+                  {
+                    "kind": "text",
+                    "html": "</p>\n<h2>Bei Fragen oder Anliegen zu diesen Versandbedingungen kontaktieren Sie uns bitte:</h2>\n<ul>\n<li><strong>E-Mail</strong>: contact@hahncontainer.de</li>\n<li><strong>Telefon</strong>: +49 152 152 60636</li>\n<li><strong>Adresse</strong>: Tappenstr. 18, 38640 Goslar</li>\n</ul>\n<p>"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "richtlinien-fur-ruckerstattungen-und-rucksendungen": [
+      {
+        "kind": "row",
+        "children": [
+          {
+            "kind": "column",
+            "children": [
+              {
+                "kind": "group",
+                "children": [
+                  {
+                    "kind": "text",
+                    "html": "<h2>Rückgabe- und Rückerstattungsbedingungen</h2>\n<h3>Allgemeines</h3>\n<p>Bei den von uns gelieferten Containern handelt es sich um <strong>Industrieprodukte</strong>. Alle Container werden <strong>vor dem Versand geprüft</strong> und in dem vertraglich vereinbarten Zustand ausgeliefert. Aufgrund der Größe, des Gewichts und des logistischen Aufwands gelten für Container <strong>besondere Rückgabe- und Reklamationsbedingungen</strong>.</p>\n<hr>\n<h3>Prüfungspflicht bei Lieferung</h3>\n<p>Der Käufer ist verpflichtet, den Container <strong>unverzüglich bei Lieferung und während des Abladens</strong> zu prüfen.</p>\n<p>Die Prüfung umfasst insbesondere:</p>\n<ul>\n \t<li>\n<p>sichtbare Schäden,</p>\n</li>\n \t<li>\n<p>strukturelle Mängel,</p>\n</li>\n \t<li>\n<p>Türen, Verriegelungen und Boden,</p>\n</li>\n \t<li>\n<p>Übereinstimmung mit dem vereinbarten Zustand.</p>\n</li>\n</ul>\n<p><strong>Offensichtliche Mängel oder Transportschäden sind sofort zu melden.</strong></p>\n<hr>\n<h3>Ablehnung der Lieferung</h3>\n<p>Wird <strong>bei der Lieferung oder während des Abladens</strong> ein Schaden oder Mangel festgestellt, <strong>muss der Container nicht angenommen werden</strong>.</p>\n<p>Der Käufer lehnt die Lieferung in diesem Fall einfach ab.<br>Eine Annahme oder Nutzung des Containers ist nicht erforderlich.</p>\n<p>Nach einer <strong>berechtigten Ablehnung</strong> kann der Käufer wählen zwischen:</p>\n<ul>\n \t<li>\n<p><strong>Rückerstattung des Kaufpreises</strong>, oder</p>\n</li>\n \t<li>\n<p><strong>Lieferung eines Ersatzcontainers</strong>, vorbehaltlich Verfügbarkeit.</p>\n</li>\n</ul>\n<p>In diesem Fall übernehmen wir die <strong>Kosten für die Rückführung des Containers</strong> sowie – bei Wahl eines Ersatzcontainers – die <strong>Kosten für die erneute Lieferung</strong>.</p>\n<p>Voraussetzung ist, dass:</p>\n<ul>\n \t<li>\n<p>die Ablehnung <strong>unmittelbar bei Lieferung erfolgt</strong>, und</p>\n</li>\n \t<li>\n<p>der Container <strong>nicht abgeladen, genutzt oder versetzt</strong> wurde.</p>\n</li>\n</ul>\n<hr>\n<h3>Annahme der Lieferung</h3>\n<p>Wird der Container <strong>abgeladen und angenommen</strong>, gilt die Lieferung als ordnungsgemäß erfolgt.</p>\n<p><strong>Nach Annahme der Lieferung sind Rückgabe, Umtausch und Rückerstattung ausgeschlossen.</strong></p>\n<p>Dies gilt für:</p>\n<ul>\n \t<li>\n<p>neue und gebrauchte Container,</p>\n</li>\n \t<li>\n<p>Standard-, Lager- und Sondercontainer,</p>\n</li>\n \t<li>\n<p>Container mit ausdrücklich vereinbartem Zustand.</p>\n</li>\n</ul>\n<hr>\n<h3>Container mit technischer Ausstattung (z. B. Kühlcontainer)</h3>\n<p>Bei Containern mit technischer oder elektrischer Ausstattung können Funktionsstörungen auftreten, die bei Lieferung nicht sofort erkennbar sind.</p>\n<p>Für diese Container gilt:</p>\n<ul>\n \t<li>\n<p>eine <strong>Gewährleistung auf die Funktion der technischen Komponenten</strong>,</p>\n</li>\n \t<li>\n<p>bei berechtigten Mängeln erfolgt nach unserer Wahl <strong>Reparatur oder Ersatz</strong>,</p>\n</li>\n \t<li>\n<p>ein Anspruch auf Rückerstattung besteht nicht automatisch.</p>\n</li>\n</ul>\n<p>Ausgenommen sind Schäden, die entstehen durch:</p>\n<ul>\n \t<li>\n<p>unsachgemäße Nutzung,</p>\n</li>\n \t<li>\n<p>falsche Stromversorgung,</p>\n</li>\n \t<li>\n<p>äußere Einwirkungen oder Eingriffe Dritter.</p>\n</li>\n</ul>\n<hr>\n<h3>Rücksendungen</h3>\n<p>Eigenständige Rücksendungen durch den Käufer sind <strong>nicht zulässig</strong>.<br>Rückführungen, Abholungen oder Ersatzlieferungen werden ausschließlich durch uns organisiert.</p>\n<hr>\n<h3>Mängelanzeige &amp; Kontakt</h3>\n<p>Mängel sind unverzüglich anzuzeigen:</p>\n<p>Hahn Container <br>Address: Tappenstr. 18, 38640 Goslar<br>Telefon: +49 152 152 60636<br>E-Mail: <a href=\"/\">contact@hahncontainer.de</a></p>\n<hr>\n<h3>Schlussbestimmung</h3>\n<p>Mit der Annahme der Lieferung bestätigt der Käufer, dass:</p>\n<ul>\n \t<li>\n<p>der Container geprüft wurde,</p>\n</li>\n \t<li>\n<p>keine offensichtlichen Mängel vorliegen,</p>\n</li>\n \t<li>\n<p>die Lieferung vertragsgemäß erfolgt ist.</p>\n</li>\n</ul>\n<p>Die Annahme der Lieferung gilt als <strong>endgültige Genehmigung des Containers</strong>.</p>"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "row",
+        "children": [
+          {
+            "kind": "column"
+          }
+        ]
+      },
+      {
+        "kind": "row",
+        "children": [
+          {
+            "kind": "column",
+            "span": 6,
+            "children": [
+              {
+                "kind": "title",
+                "title": "SENDEN SIE UNS EINE E-MAIL"
+              },
+              {
+                "kind": "contact"
+              }
+            ]
+          },
+          {
+            "kind": "column",
+            "span": 6,
+            "children": [
+              {
+                "kind": "title",
+                "title": "Kontaktieren Sie uns für weitere Informationen zur Rückgabe."
+              },
+              {
+                "kind": "row",
+                "children": [
+                  {
+                    "kind": "column",
+                    "span": 6,
+                    "children": [
+                      {
+                        "kind": "info",
+                        "children": [
+                          {
+                            "kind": "text",
+                            "html": "<strong>Phone:</strong> 0049 152 152 60636\n<strong>Email:</strong> contact@hahncontainer.de"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "column",
+                    "span": 6,
+                    "children": [
+                      {
+                        "kind": "info",
+                        "children": [
+                          {
+                            "kind": "text",
+                            "html": "<strong>Address:</strong> Ballindamm 27, 20095 Hamburg"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "rule"
+              },
+              {
+                "kind": "group",
+                "children": [
+                  {
+                    "kind": "text",
+                    "html": "Haben Sie Fragen dazu, wie wir Ihrem Unternehmen helfen können?\nSenden Sie uns eine E-Mail, und wir melden uns in Kürze bei Ihnen."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "allgemeine-geschaftsbedingungen": [
+      {
+        "kind": "row",
+        "children": [
+          {
+            "kind": "column",
+            "children": [
+              {
+                "kind": "group",
+                "children": [
+                  {
+                    "kind": "text",
+                    "html": "<h2>Geltungsbereich</h2>\nDiese Allgemeinen Geschäftsbedingungen (AGB) gelten für alle Verträge zwischen\r\nHahn Container, Ballindamm 27, 20095 Hamburg\r\nund ihren Kunden über den Verkauf von neuen und gebrauchten Containern, einschließlich Lieferung und optionaler Leistungen.\r\nMit der Aufgabe einer Bestellung erklärt sich der Kunde mit diesen Bedingungen einverstanden."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "row",
+        "children": [
+          {
+            "kind": "column",
+            "children": [
+              {
+                "kind": "group",
+                "children": [
+                  {
+                    "kind": "text",
+                    "html": "<p><b>Allgemeine Geschäftsbedingungen – Hahn Container</b><b></b></p>\n<hr>\n<h3><b>1. Vertragsschluss</b></h3>\n<p>Alle Angebote auf unserer Website oder per E-Mail sind freibleibend und unverbindlich.</p>\n<p>Ein verbindlicher Kaufvertrag kommt erst durch unsere schriftliche Auftragsbestätigung oder durch die Auslieferung der Ware zustande.</p>\n<p>Änderungen oder Sonderwünsche bedürfen der schriftlichen Zustimmung der Hahn Container GmbH.</p>\n<hr>\n<h3><b>2. Preise &amp; Zahlung</b></h3>\n<p>Alle Preise verstehen sich in Euro (€) und enthalten – sofern nicht anders angegeben – die gesetzliche Mehrwertsteuer (derzeit 19 %).</p>\n<p>Die Lieferkosten variieren je nach Bestellmenge und Lieferadresse innerhalb Deutschlands.</p>\n<p>Die Zahlung erfolgt ausschließlich im Voraus (100 %) per Banküberweisung.</p>\n<p>Eine Lieferung erfolgt erst nach vollständigem Zahlungseingang.</p>\n<hr>\n<h3><b>3. Lieferung &amp; Versand</b></h3>\n<p>Die Lieferung erfolgt an die vom Kunden angegebene Adresse innerhalb Deutschlands.</p>\n<p><b>Lieferzeit:</b> in der Regel 7–14 Werktage nach Zahlungseingang.</p>\n<p>Die Entladung per Kran oder Gabelstapler ist im Lieferpreis enthalten.</p>\n<p>Der Kunde muss sicherstellen, dass die Lieferadresse ebenerdig befahrbar ist und ausreichend Platz zum Entladen vorhanden ist.</p>\n<p>Bei Annahmeverweigerung oder gescheiterter Anlieferung behalten wir uns vor, Rücktransport- und Wiedereinlagerungskosten zu berechnen.</p>\n<hr>\n<h3><b>4. Eigentumsvorbehalt</b></h3>\n<p>Die gelieferte Ware bleibt bis zur vollständigen Bezahlung Eigentum der Hahn Container GmbH.</p>\n<p>Bei Zahlungsverzug behalten wir uns das Recht vor, die Ware auf Kosten des Käufers zurückzufordern.</p>\n<hr>\n<h3><b>5. Widerrufsrecht &amp; Rückgabe</b></h3>\n<p>Privatkunden (Verbraucher) haben ein gesetzliches Widerrufsrecht von 30 Tagen.</p>\n<p>Zusätzlich bieten wir ein freiwilliges 30-tägiges Rückgaberecht für <b>neue Container</b> (siehe unsere <b>Rückgabe- &amp; Erstattungsrichtlinien</b>).</p>\n<p><b>Gebrauchte Container</b> sind vom Rückgaberecht ausgeschlossen, es sei denn, es liegt ein nachweisbarer Mangel vor.</p>\n<p>Rücksendungen müssen vorab mit uns abgestimmt werden. Wir organisieren die Abholung – die Rücksendekosten trägt der Käufer (außer bei Mängeln).</p>\n<hr>\n<h3><b>6. Gewährleistung &amp; Garantie</b></h3>\n<p>Es gelten die gesetzlichen Gewährleistungsrechte für Verbraucher.</p>\n<p>Zusätzlich bieten wir:</p>\n<ul>\n \t<li>\n<p>24 Monate Garantie auf <b>neue Container</b><b></b></p>\n</li>\n \t<li>\n<p>90 Tage Garantie auf <b>geprüfte gebrauchte Container</b><b></b></p>\n<p>(Details siehe unsere <b>Garantiebedingungen</b>.)</p>\n</li>\n</ul>\n<p>Mängel müssen unmittelbar nach Erhalt schriftlich gemeldet werden.</p>\n<p>Schäden durch unsachgemäße Verwendung oder eigenmächtige Änderungen sind von der Garantie ausgeschlossen.</p>\n<hr>\n<h3><b>7. Haftung</b></h3>\n<p>Wir haften nur bei <b>Vorsatz oder grober Fahrlässigkeit</b>.</p>\n<p>Bei leichter Fahrlässigkeit haften wir nur für die Verletzung wesentlicher Vertragspflichten.</p>\n<p>Eine Haftung für entgangenen Gewinn, Produktionsausfall oder indirekte Schäden ist ausgeschlossen.</p>\n<hr>\n<h3><b>8. Datenschutz</b></h3>\n<p>Es gilt unsere <b>Datenschutzerklärung</b>.</p>\n<p>Kundendaten werden ausschließlich zur Vertragsabwicklung verwendet und nicht an Dritte weitergegeben – es sei denn, dies ist zur Lieferung erforderlich oder gesetzlich vorgeschrieben.</p>\n<hr>\n<h3><b>9. Urheberrecht &amp; geistiges Eigentum</b></h3>\n<p>Alle Inhalte dieser Website (Texte, Bilder, Logos, Dokumente) sind urheberrechtlich geschützt.</p>\n<p>Jegliche Nutzung ohne ausdrückliche schriftliche Genehmigung ist untersagt. Einzelheiten siehe <b>Geistiges Eigentum</b>.</p>\n<hr>\n<h3><b>10. Schlussbestimmungen</b></h3>\n<p>Es gilt deutsches Recht unter Ausschluss des UN-Kaufrechts.</p>\n<p>Gerichtsstand ist Mönchengladbach, sofern der Kunde Kaufmann im Sinne des HGB ist.</p>\n<p>Sollten einzelne Bestimmungen dieser AGB ganz oder teilweise unwirksam sein, bleibt die Wirksamkeit der übrigen Regelungen unberührt.</p>"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "row",
+        "children": [
+          {
+            "kind": "column",
+            "children": [
+              {
+                "kind": "callout",
+                "title": "Haben Sie eine Frage? Kontaktieren Sie unseren Spezialisten",
+                "children": [
+                  {
+                    "kind": "text",
+                    "html": "Bei Fragen oder Anliegen zu diesen Versandbedingungen kontaktieren Sie uns bitte:\n<ul>\n \t<li><strong>E-Mail</strong>: contact@hahncontainer.de</li>\n \t<li><strong>Telefon</strong>: +49 152 152 60636</li>\n \t<li><strong>Adresse</strong>: Tappenstr. 18, 38640 Goslar</li>\n</ul>\nÖffnungszeiten:\nMo – Do: 6:00-19:00 Uhr,\nFreitag: von 6 bis 18:00 Uhr,\nSamstag : 10h-15h,"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "garantiebedingungen": [
+      {
+        "kind": "row",
+        "children": [
+          {
+            "kind": "column",
+            "children": [
+              {
+                "kind": "title",
+                "title": "Garantieübersicht",
+                "after": "Wir von der Hahn Container GmbH stehen für geprüfte Qualität und langlebige Produkte. Daher erhalten Sie auf alle von uns verkauften Container eine produktspezifische Garantie, die je nach Containertyp und Zustand variiert."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "row",
+        "children": [
+          {
+            "kind": "column",
+            "span": 6,
+            "children": [
+              {
+                "kind": "group",
+                "children": [
+                  {
+                    "kind": "text",
+                    "html": "<h3><b>1. Garantie für neue Container (Einweg oder fabrikneu)</b></h3>\n<p><b>Garantiezeitraum:</b> 24 Monate ab Lieferdatum</p>\n<p><b>Abgedeckt:</b><b></b></p>\n<ul>\n \t<li>Struktur (Rahmen, Wände, Dach, Boden, Türen)</li>\n \t<li>Wind- und Wasserdichtigkeit</li>\n \t<li>Kühlaggregate bei Kühlcontainern (Kompressor, Steuerung)</li>\n</ul>\n<p><b>Nicht abgedeckt:</b><b></b></p>\n<ul>\n \t<li>Schäden durch unsachgemäßen Gebrauch</li>\n \t<li>Lackschäden, Beulen, Kratzer durch Dritte oder Standortbedingungen</li>\n \t<li>Normale Abnutzung</li>\n \t<li>Schäden durch höhere Gewalt (z. B. Sturm, Feuer, Hagel)</li>\n</ul>"
+                  }
+                ]
+              },
+              {
+                "kind": "group",
+                "children": [
+                  {
+                    "kind": "text",
+                    "html": "<h3><b>2. Garantie für gebrauchte Container</b></h3>\n<p><b>Garantiezeitraum:</b> 90 Tage ab Lieferdatum</p>\n<p><b>Abgedeckt:</b><b></b></p>\n<ul>\n \t<li>Grundstruktur</li>\n \t<li>Wind- und Wasserdichtigkeit</li>\n \t<li>Funktion der Türen, Verriegelungen und Dichtungen</li>\n</ul>\n<p><b>Nicht abgedeckt:</b><b></b></p>\n<ul>\n \t<li>Optische Mängel (Rost, Lack, Beulen)</li>\n \t<li>Schäden nach Übergabe</li>\n \t<li>Ausfälle durch nicht genehmigte Umbauten oder Fremdnutzung</li>\n</ul>"
+                  }
+                ]
+              },
+              {
+                "kind": "group",
+                "children": [
+                  {
+                    "kind": "text",
+                    "html": "<h3><b>3. Garantie für Kühlaggregate</b></h3>\n<p><b>Nur für neue oder neuwertige Kühlcontainer</b><b></b></p>\n<p><b>Garantiezeitraum:</b> Bis zu 12 Monate auf das Aggregat</p>\n<p><b>Voraussetzung:</b> Betrieb laut Herstellervorgaben mit regelmäßiger Wartung</p>\n<p><b>Nicht abgedeckt:</b><b></b></p>\n<ul>\n \t<li>Ausfälle durch falsche Stromversorgung oder Überlastung</li>\n \t<li>Schäden durch fehlende Wartung, Frost oder Umbauten</li>\n</ul>"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "kind": "column",
+            "span": 6,
+            "children": [
+              {
+                "kind": "group",
+                "children": [
+                  {
+                    "kind": "text",
+                    "html": "<h3><b>4. So machen Sie einen Garantieanspruch geltend</b></h3>\n<p>Kontaktieren Sie uns per E-Mail oder Telefon mit folgenden Angaben:</p>\n<ul>\n \t<li>Bestell- oder Rechnungsnummer</li>\n \t<li>Beschreibung des Problems (ggf. mit Fotos/Videos)</li>\n \t<li>Datum des Auftretens</li>\n</ul>\n<p><b>Wir prüfen den Fall und entscheiden:</b><b></b></p>\n<ul>\n \t<li>Reparatur vor Ort</li>\n \t<li>Austausch der Ware</li>\n \t<li>Teilweise Rückerstattung</li>\n</ul>\n<p><b>Umsetzung:</b><b></b></p>\n<ul>\n \t<li>Reparatur durch unser Technikerteam oder Partner</li>\n \t<li>Ersatzteile oder Austausch werden schnellstmöglich geliefert</li>\n \t<li>Bei irreparablen Mängeln: Gutschrift oder Rücknahme nach Absprache</li>\n</ul>"
+                  }
+                ]
+              },
+              {
+                "kind": "group",
+                "children": [
+                  {
+                    "kind": "text",
+                    "html": "<h3><b>5.  Ausschlüsse (nicht von der Garantie abgedeckt)</b></h3>\n<ul>\n \t<li>Schäden durch falsche Lagerung, Transport oder Handling</li>\n \t<li>Selbstverschuldete Mängel (z. B. falscher Anschluss von Kühlaggregaten)</li>\n \t<li>Umbauten ohne schriftliche Zustimmung</li>\n \t<li>Verunreinigungen (z. B. bei Lagerung von Lebensmitteln oder Chemikalien)</li>\n \t<li>Schäden durch Witterung, Brand, Einbruch oder Vandalismus</li>\n</ul>"
+                  }
+                ]
+              },
+              {
+                "kind": "group",
+                "children": [
+                  {
+                    "kind": "text",
+                    "html": "<h3><b>6. Ihre Vorteile mit unserer Garantie</b></h3>\n<ul>\n \t<li>Klare Laufzeiten: 24 Monate (neu), 90 Tage (gebraucht)</li>\n \t<li>Geprüfte Qualität bei Lieferung</li>\n \t<li>Schneller Service &amp; zuverlässige Unterstützung</li>\n \t<li>Ersatzteile &amp; Reparaturen aus einer Hand</li>\n \t<li>Persönlicher Support – kein Callcenter</li>\n</ul>"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "row",
+        "children": [
+          {
+            "kind": "column"
+          }
+        ]
+      },
+      {
+        "kind": "row",
+        "children": [
+          {
+            "kind": "column",
+            "children": [
+              {
+                "kind": "callout",
+                "title": "Haben Sie eine Frage? Kontaktieren Sie unseren Spezialisten",
+                "children": [
+                  {
+                    "kind": "text",
+                    "html": "Bei Fragen oder Anliegen zu diesen Versandbedingungen kontaktieren Sie uns bitte:\n<ul>\n \t<li><strong>E-Mail</strong>: contact@hahncontainer.de</li>\n \t<li><strong>Telefon</strong>: +49 152 152 60636</li>\n \t<li><strong>Adresse</strong>: Tappenstr. 18, 38640 Goslar</li>\n</ul>\nÖffnungszeiten:\nMo – Do: 6:00-19:00 Uhr,\nFreitag: von 6 bis 18:00 Uhr,\nSamstag : 10h-15h,"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "geistiges-eigentum-und-urheberrechte": [
+      {
+        "kind": "row",
+        "children": [
+          {
+            "kind": "column",
+            "span": 8,
+            "tone": "light",
+            "children": [
+              {
+                "kind": "row",
+                "children": [
+                  {
+                    "kind": "column",
+                    "children": [
+                      {
+                        "kind": "title",
+                        "title": "Handel mit Containern für geistiges Eigentum"
+                      },
+                      {
+                        "kind": "group",
+                        "children": [
+                          {
+                            "kind": "text",
+                            "html": "Alle Inhalte, Bilder und Marken der Hahn Container GmbH sind urheberrechtlich geschützt. Unerlaubte Verwendung ist untersagt und wird strafrechtlich verfolgt."
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "row",
+        "children": [
+          {
+            "kind": "column",
+            "children": [
+              {
+                "kind": "group",
+                "children": [
+                  {
+                    "kind": "text",
+                    "html": "<h3><b>1. Allgemeiner Schutz des geistigen Eigentums</b></h3>\n<p>Alle Inhalte dieser Website – einschließlich Texte, Bilder, Grafiken, Videos, Logos, Produktbeschreibungen und herunterladbare Dokumente – sind Eigentum der <b>Hahn Container GmbH</b>, sofern nicht ausdrücklich anders angegeben.</p>\n<p>Diese Inhalte sind durch <b>deutsches und internationales Urheber-, Marken- und Wettbewerbsrecht</b> geschützt.</p>\n<h3><b>2. Geschützte Inhalte im Detail</b></h3>\n<p>Die folgenden Elemente sind ausdrücklich urheberrechtlich geschützt:</p>\n<ul>\n \t<li>Firmenlogo und Wortmarke „Hahn Container GmbH“</li>\n \t<li>Website-Design, Aufbau und Struktur</li>\n \t<li>Produktbeschreibungen und technische Texte</li>\n \t<li>Fotos von Containern, Zubehör oder Auslieferungen (sofern von uns erstellt)</li>\n \t<li>Icons, Farbschemata und Designelemente</li>\n \t<li>Technische Dokumente, Datenblätter, AGB und Richtlinien</li>\n</ul>\n<hr>\n<h3><b>3. Verbot der unbefugten Nutzung</b></h3>\n<p>Die Nutzung, Vervielfältigung, Verbreitung oder Veränderung unserer Inhalte ist <b>ohne vorherige schriftliche Zustimmung</b> der Hahn Container GmbH <b>nicht gestattet</b>.</p>\n<p>Dazu zählen unter anderem:</p>\n<ul>\n \t<li>Kopieren von Produkttexten für andere Websites oder Verkaufsplattformen</li>\n \t<li>Herunterladen und gewerbliche Nutzung unserer Bilder</li>\n \t<li>Einbindung unserer Inhalte auf externen Websites oder Social-Media-Plattformen</li>\n \t<li>Nutzung des Hahn Container Logos durch Dritte</li>\n</ul>\n<hr>\n<h3><b>4. Lizenzanfragen &amp; Genehmigungen</b></h3>\n<p>Wenn Sie Inhalte der Hahn Container GmbH nutzen möchten – etwa für Medien, Wissenschaft oder Partnerschaften – stellen Sie bitte im Vorfeld eine schriftliche Anfrage an:</p>\n<p><b>E-Mail:</b> contact@hahncontainer.de</p>\n<p>Bitte geben Sie dabei Folgendes an:</p>\n<ul>\n \t<li><b>Verwendungszweck</b><b></b></li>\n \t<li><b>Plattform</b> oder Medium</li>\n \t<li><b>Art und Umfang</b> der geplanten Nutzung</li>\n</ul>\n<p>Wir prüfen jede Anfrage individuell und erteilen bei Zustimmung eine schriftliche Nutzungslizenz.</p>\n<hr>\n<h3><b>5. Rechtliche Folgen bei Verstößen</b></h3>\n<p>Unbefugte Nutzung urheberrechtlich geschützter Inhalte stellt einen Gesetzesverstoß dar und kann zivil- oder strafrechtlich verfolgt werden.</p>\n<p>Hahn Container GmbH behält sich vor:</p>\n<ul>\n \t<li><b>Unterlassungs- und Schadensersatzansprüche</b> geltend zu machen</li>\n \t<li>Die <b>Entfernung</b> betroffener Inhalte rechtlich durchzusetzen</li>\n \t<li><b>Abmahnungen</b> bei wiederholter Verletzung zu versenden</li>\n \t<li><b>IP-Adressen</b> zum Nachweis von Zugriffen zu protokollieren</li>\n</ul>\n<hr>\n<h3><b>6. Fair Use &amp; Zusammenarbeit</b></h3>\n<p>Wir begrüßen faire Kooperationen und transparente Verlinkungen.</p>\n<p>Zitate mit <b>korrekter Quellenangabe</b> sind erlaubt, sofern keine kommerzielle Nutzung erfolgt und der Inhalt nicht verfälscht wird.</p>"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "row",
+        "children": [
+          {
+            "kind": "column",
+            "children": [
+              {
+                "kind": "callout",
+                "title": "Haben Sie eine Frage? Kontaktieren Sie unseren Spezialisten",
+                "children": [
+                  {
+                    "kind": "text",
+                    "html": "Bei Fragen oder Anliegen zu diesen Versandbedingungen kontaktieren Sie uns bitte:\n<ul>\n \t<li><strong>E-Mail</strong>: contact@hahncontainer.de</li>\n \t<li><strong>Telefon</strong>: +49 152 152 60636</li>\n \t<li><strong>Adresse</strong>: Tappenstr. 18, 38640 Goslar</li>\n</ul>\nÖffnungszeiten:\nMo – Do: 6:00-19:00 Uhr,\nFreitag: von 6 bis 18:00 Uhr,\nSamstag : 10h-15h,"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "sicherheitspolitik": [
+      {
+        "kind": "row",
+        "children": [
+          {
+            "kind": "column",
+            "span": 8,
+            "tone": "light",
+            "children": [
+              {
+                "kind": "row",
+                "children": [
+                  {
+                    "kind": "column",
+                    "children": [
+                      {
+                        "kind": "title",
+                        "title": "Containerhandel und Sicherheitsrichtlinien"
+                      },
+                      {
+                        "kind": "group",
+                        "children": [
+                          {
+                            "kind": "text",
+                            "html": "<p>Der Schutz Ihrer Daten, Zahlungen und Kommunikation hat für uns höchste Priorität.<b></b></p>\n<p>Bei Hahn Container GmbH setzen wir auf moderne Sicherheitsmaßnahmen wie SSL-Verschlüsselung, Zugriffskontrollen und Systemintegrität, um Ihre Informationen jederzeit zuverlässig zu schützen.</p>"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "row",
+        "children": [
+          {
+            "kind": "column",
+            "children": [
+              {
+                "kind": "group",
+                "children": [
+                  {
+                    "kind": "text",
+                    "html": "<p><b>1. Ihre Sicherheit hat höchste Priorität</b><b></b></p>\n<p>Bei Hahn Container GmbH steht der Schutz Ihrer Daten und Transaktionen an erster Stelle. Wir sorgen dafür, dass alle Informationen vertraulich, sicher und jederzeit verfügbar bleiben – geschützt vor unbefugtem Zugriff, Missbrauch oder Verlust.</p>\n<hr>\n<p><b>2. Technische Sicherheitsmaßnahmen</b><b></b></p>\n<ul>\n \t<li><b>SSL-Verschlüsselung\n</b><b></b>Unsere gesamte Website ist mit modernster TLS-Verschlüsselung (HTTPS) gesichert – vom ersten Klick bis zum Abschluss Ihrer Bestellung.</li>\n \t<li><b>Firewall &amp; Server-Schutz\n</b><b></b>Unsere IT-Infrastruktur ist durch Firewalls, IP-Filter und automatische Sicherheitschecks vor Cyberangriffen geschützt.</li>\n \t<li><b>Datenspeicherung in der EU\n</b><b></b>Ihre Daten werden ausschließlich auf sicheren Servern in Deutschland oder der EU gespeichert – DSGVO-konform und physisch abgesichert.</li>\n \t<li><b>Zugriffsmanagement\n</b><b></b>Nur autorisierte Mitarbeiter mit entsprechenden Berechtigungen erhalten Zugang zu Ihren Daten – durch ein sicheres Rollen- und Passwortsystem.</li>\n</ul>\n<hr>\n<p><b>3. Schutz Ihrer Kommunikation &amp; Bestellungen</b><b></b></p>\n<ul>\n \t<li><b>E-Mail-Sicherheit\n</b><b></b>Alle E-Mails an <i>contact@hahncontainer.de</i> werden automatisch auf Spam, Viren und Phishing geprüft.</li>\n \t<li><b>WhatsApp-Kommunikation\n</b><b></b>Anfragen über WhatsApp (+48 519 354 786) laufen über Ende-zu-Ende-verschlüsselte Verbindungen – ideal für mobile Kommunikation.</li>\n \t<li><b>Sichere Formulare\n</b><b></b>Unsere Kontaktformulare sind gegen Bot-Spam, SQL-Injection und Cross-Site-Scripting geschützt.</li>\n \t<li><b>Datensicherung\n</b><b></b>Kundendaten werden regelmäßig gesichert, um sie vor Verlust oder unbefugtem Zugriff zu schützen.</li>\n</ul>\n<hr>\n<p><b>4. Zahlungssicherheit</b><b></b></p>\n<ul>\n \t<li><b>Zahlung per Überweisung\n</b><b></b>Derzeit akzeptieren wir ausschließlich SEPA-Überweisungen auf unsere offiziellen Geschäftskonten – ohne externe Zahlungsdienste oder Kartenrisiken.</li>\n \t<li><b>Verschlüsselte Zahlungsdaten\n</b><b></b>Bankverbindungen und Steuerdaten werden verschlüsselt gespeichert und nicht an Dritte weitergegeben.</li>\n \t<li><b>Geplante Zahlungsanbieter\n</b><b></b>Wir arbeiten an der Integration sicherer Zahlungsanbieter (z. B. Stripe, Klarna) mit 3D-Secure-Technologie.</li>\n</ul>\n<hr>\n<p><b>5. Umgang mit Sicherheitsvorfällen</b><b></b></p>\n<ul>\n \t<li>Bei Verdacht auf Datenmissbrauch oder unbefugten Zugriff greifen unsere Notfallpläne sofort.</li>\n \t<li>Betroffene Kunden werden unverzüglich informiert.</li>\n \t<li>Regelmäßige Sicherheitsprüfungen und Schwachstellenanalysen sorgen für aktuelle Schutzmaßnahmen.</li>\n</ul>\n<hr>\n<p><b>6. Ständige Weiterentwicklung</b><b></b></p>\n<ul>\n \t<li>Unsere Sicherheitsmaßnahmen werden kontinuierlich verbessert.</li>\n \t<li>Sicherheitsupdates werden regelmäßig auf Website-, Server- und Anwendungsebene durchgeführt, um neuen Bedrohungen stets einen Schritt voraus zu sein.</li>\n</ul>"
+                  }
+                ]
+              },
+              {
+                "kind": "banner",
+                "title": "Verdacht auf ein Sicherheitsproblem?",
+                "children": [
+                  {
+                    "kind": "text",
+                    "html": "<h2>Wenn Sie Informationen zu einer Sicherheitslücke oder einem Sicherheitsvorfall haben, kontaktieren Sie uns bitte umgehend:</h2>"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "row",
+        "children": [
+          {
+            "kind": "column",
+            "children": [
+              {
+                "kind": "callout",
+                "title": "Haben Sie eine Frage? Kontaktieren Sie unseren Spezialisten",
+                "children": [
+                  {
+                    "kind": "text",
+                    "html": "Bei Fragen oder Anliegen zu diesen Versandbedingungen kontaktieren Sie uns bitte:\n<ul>\n \t<li><strong>📧 E-Mail</strong>: <a href=\"mailto:contact@hahncontainer.de\">contact@hahncontainer.de</a></li>\n \t<li><strong>📱Telefon</strong>: +49 152 152 60636</li>\n \t<li><strong>📍Adresse</strong>: Tappenstr. 18, 38640 Goslar</li>\n</ul>\nÖffnungszeiten:\nMo – Do: 6:00-19:00 Uhr,\nFreitag: von 6 bis 18:00 Uhr,\nSamstag : 10h-15h,"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "mehrwertsteuer-und-abgaben": [
+      {
+        "kind": "row",
+        "children": [
+          {
+            "kind": "column",
+            "span": 8,
+            "tone": "light",
+            "children": [
+              {
+                "kind": "row",
+                "children": [
+                  {
+                    "kind": "column",
+                    "children": [
+                      {
+                        "kind": "title",
+                        "title": "Mehrwertsteuerrichtlinien"
+                      },
+                      {
+                        "kind": "group",
+                        "children": [
+                          {
+                            "kind": "text",
+                            "html": "<p>Produktpreise sind Nettopreise zuzüglich 19 % Mehrwertsteuer und werden transparent ausgewiesen. Die Hahn Container GmbH sorgt für eine klare Preisstruktur und stellt jedem Kunden eine detaillierte Rechnung mit allen steuerlichen Angaben zur Verfügung.</p>"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "row",
+        "children": [
+          {
+            "kind": "column",
+            "children": [
+              {
+                "kind": "group",
+                "children": [
+                  {
+                    "kind": "text",
+                    "html": "<h3><b>Steuerinformationen &amp; Umsatzsteuerregelungen bei Hahn Container GmbH</b></h3>\n<p><b>1. Umsatzsteuerpflicht</b><b></b></p>\n<p>Die Hahn Container GmbH mit Sitz in Goslar ist umsatzsteuerpflichtig gemäß § 1 UStG.</p>\n<p>Unsere Unternehmensdaten:</p>\n<ul>\n \t<li><strong>Amtsgericht Braunschweig, HRB 206214</strong></li>\n \t<li><strong>EU-ID: DEP1103.HRB206214 </strong></li>\n \t<li><strong>Umsatzsteuer-ID: DE 302416471</strong></li>\n</ul>\n<p>Auf alle Verkäufe wird die gesetzlich vorgeschriebene Mehrwertsteuer in Höhe von <b>19 %</b> erhoben.</p>\n<hr>\n<p><b>2. Preisangaben &amp; Steuertransparenz</b><b></b></p>\n<ul>\n \t<li>Alle auf unserer Website genannten Preise verstehen sich <b>netto zuzüglich 19 % MwSt.</b>, sofern nicht anders angegeben.</li>\n \t<li>In unseren Angeboten und Rechnungen wird die Mehrwertsteuer <b>separat ausgewiesen</b>, um volle Transparenz zu gewährleisten.</li>\n \t<li>Geschäftskunden mit gültiger Steuernummer können die MwSt. im Rahmen des <b>Vorsteuerabzugs</b> geltend machen.</li>\n</ul>\n<hr>\n<p><b>3. Rechnungen &amp; Steuerdokumente</b><b></b></p>\n<p>Nach jedem Kauf erhalten Sie eine <b>rechtskonforme Rechnung</b>, die folgende Informationen enthält:</p>\n<ul>\n \t<li>Namen &amp; Adressen von Käufer und Verkäufer</li>\n \t<li>Netto- &amp; Bruttobeträge</li>\n \t<li>Umsatzsteuerbetrag</li>\n \t<li>Zahlungsart &amp; Transaktionsdatum</li>\n \t<li>Umsatzsteuer-ID (sofern angegeben)</li>\n</ul>\n<p>Die Rechnung wird Ihnen <b>per E-Mail als PDF</b> zugesendet. Auf Wunsch erhalten Sie eine <b>Papierkopie per Post</b>.</p>\n<hr>\n<p><b>4. Steuerfreie innergemeinschaftliche Lieferung (EU)</b><b></b></p>\n<p>Unter bestimmten Bedingungen können EU-Unternehmen <b>steuerfrei</b> bei uns einkaufen:</p>\n<ul>\n \t<li>Der Käufer hat eine <b>gültige Umsatzsteuer-ID</b><b></b></li>\n \t<li>Die Ware wird <b>physisch ins EU-Ausland geliefert</b><b></b></li>\n \t<li>Der Käufer befindet sich außerhalb Deutschlands</li>\n</ul>\n<p><b>Hinweis:</b> Bitte setzen Sie sich <b>vor der Bestellung</b> mit uns in Verbindung, damit wir die Voraussetzungen prüfen und die steuerfreie Lieferung korrekt dokumentieren können.</p>\n<hr>\n<p><b>5. Steuerfreie Exporte außerhalb der EU</b><b></b></p>\n<p>Für Kunden außerhalb der EU (z. B. Schweiz, Großbritannien, Norwegen) kann die Lieferung <b>ohne MwSt.</b> erfolgen, wenn:</p>\n<ul>\n \t<li>Der Export durch <b>Hahn Container GmbH selbst</b> durchgeführt wird</li>\n</ul>\n<b>oder</b>\n<ul>\n \t<li>Der Kunde eine <b>gültige Ausfuhrbescheinigung</b> vorlegt</li>\n</ul>\n<p>Benötigte Nachweise:</p>\n<ul>\n \t<li>Offizielle <b>Ausfuhranmeldung</b><b></b></li>\n \t<li>Frachtpapiere mit <b>Zollstempel</b> oder Bestätigung der <b>Zollabfertigung</b></li>\n</ul>\n<hr>\n<p><b>6. Häufig gestellte Fragen (FAQ)</b><b></b></p>\n<p><b>Sind die Preise auf Ihrer Website inklusive Mehrwertsteuer?</b><b></b></p>\n<p>Die Produktpreise verstehen sich <b>netto zuzüglich 19 % MwSt.</b>, sofern nicht anders vermerkt.</p>\n<p><b>Bekomme ich eine Rechnung mit ausgewiesener MwSt.?</b><b></b></p>\n<p>Ja, selbstverständlich. Jede Rechnung enthält alle gesetzlich vorgeschriebenen Angaben – perfekt für Ihre Buchhaltung.</p>\n<p><b>Kann ich als EU-Unternehmen steuerfrei einkaufen?</b><b></b></p>\n<p>Ja, mit gültiger Umsatzsteuer-ID und Lieferung ins EU-Ausland erhalten Sie eine <b>Nettorechnung ohne MwSt.</b>.</p>\n<p><b>Wie funktioniert die steuerfreie Lieferung außerhalb der EU?</b><b></b></p>\n<p>Bitte kontaktieren Sie uns im Voraus. Wir benötigen entsprechende Ausfuhrdokumente, bevor wir steuerfrei liefern können.</p>"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "row",
+        "children": [
+          {
+            "kind": "column",
+            "children": [
+              {
+                "kind": "banner",
+                "title": "Sie haben Fragen zur Mehrwertsteuer? Kontaktieren Sie uns gerne.",
+                "children": [
+                  {
+                    "kind": "text",
+                    "html": "<h3>Wenn Sie Fragen zu unseren Steuerregelungen oder zur richtigen Rechnungsstellung haben, steht Ihnen unser Team gerne zur Verfügung.</h3>"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "row",
+        "children": [
+          {
+            "kind": "column",
+            "children": [
+              {
+                "kind": "callout",
+                "title": "Haben Sie eine Frage? Kontaktieren Sie unseren Spezialisten",
+                "children": [
+                  {
+                    "kind": "text",
+                    "html": "Bei Fragen oder Anliegen zu diesen Versandbedingungen kontaktieren Sie uns bitte:\n<ul>\n \t<li><strong>E-Mail</strong>: contact@hahncontainer.de</li>\n \t<li><strong>Telefon</strong>: +49 152 152 60636</li>\n \t<li><strong>Adresse</strong>: Tappenstr. 18, 38640 Goslar</li>\n</ul>\nÖffnungszeiten:\nMo – Do: 6:00-19:00 Uhr,\nFreitag: von 6 bis 18:00 Uhr,\nSamstag : 10h-15h,"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "zahlungsbedingungen": [
+      {
+        "kind": "row",
+        "children": [
+          {
+            "kind": "column",
+            "span": 8,
+            "tone": "light",
+            "children": [
+              {
+                "kind": "row",
+                "children": [
+                  {
+                    "kind": "column",
+                    "children": [
+                      {
+                        "kind": "title",
+                        "title": "Akzeptierte Zahlungsbedingungen"
+                      },
+                      {
+                        "kind": "group",
+                        "children": [
+                          {
+                            "kind": "text",
+                            "html": "Die Hahn Container GmbH akzeptiert sichere Zahlungen per Banküberweisung (Vorkasse) oder B2B-Rechnung. Kaufen Sie jetzt Container mit transparenten Zahlungsbedingungen."
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "row",
+        "children": [
+          {
+            "kind": "column",
+            "children": [
+              {
+                "kind": "group",
+                "children": [
+                  {
+                    "kind": "text",
+                    "html": "<h3><b>Zahlungsbedingungen bei Hahn Container GmbH</b></h3>\n<h4><b>1. Sichere und transparente Zahlungsarten</b></h4>\n<p>Bei Hahn Container GmbH legen wir großen Wert auf eine einfache, transparente und sichere Zahlungsabwicklung – ohne versteckte Kosten oder externe Vermittler.</p>\n<p><b> Banküberweisung (Vorkasse)</b><b></b></p>\n<p>Aktuell akzeptieren wir ausschließlich Zahlungen per SEPA-Banküberweisung auf unser Geschäftskonto.</p>\n<p><b>So funktioniert es:</b><b></b></p>\n<ul>\n \t<li>Nach Ihrer Bestellung erhalten Sie ein schriftliches Angebot oder eine Proforma-Rechnung.</li>\n \t<li>Die Zahlung ist sofort und ohne Abzug fällig.</li>\n \t<li>Nach Zahlungseingang wird Ihr Container zur Lieferung freigegeben.</li>\n \t<li>Unsere Bankverbindung erhalten Sie vertraulich mit dem Angebot.</li>\n</ul>\n<p><b>Wichtig:</b> Zahlungen sind ausschließlich auf das offiziell mitgeteilte Geschäftskonto möglich. Bei Fragen stehen wir Ihnen jederzeit gern zur Verfügung.</p>\n<hr>\n<h4><b>2. Kauf auf Rechnung (nur für Geschäftskunden)</b></h4>\n<p>Für Unternehmen, Institutionen und Behörden bieten wir unter bestimmten Voraussetzungen den Kauf auf Rechnung an.</p>\n<p><b>Voraussetzungen:</b><b></b></p>\n<ul>\n \t<li>Nachweis einer gültigen Gewerbeanmeldung</li>\n \t<li>Positive Bonitätsprüfung</li>\n \t<li>Vorherige Freigabe durch unseren Vertrieb</li>\n</ul>\n<p><b>Zahlungsziel:</b> 7 Tage netto ab Rechnungsdatum</p>\n<p>Bitte sprechen Sie uns vor Ihrer Bestellung an, wenn Sie diese Option nutzen möchten.</p>\n<hr>\n<h4><b>3. Zahlungsabwicklung &amp; Rechnungserhalt</b></h4>\n<ul>\n \t<li>Nach Bestellung erhalten Sie ein Angebot mit allen Zahlungsinformationen.</li>\n \t<li>Nach Zahlungseingang senden wir Ihnen die Originalrechnung per E-Mail zu.</li>\n \t<li>Erst dann erfolgt die Auslieferung Ihrer Bestellung.</li>\n \t<li>Auf Wunsch stellen wir Ihnen die Rechnung auch als gestempeltes PDF mit Unterschrift zur Verfügung – ideal für Ihre Buchhaltung.</li>\n</ul>\n<hr>\n<h4><b>4. Datenschutz &amp; Zahlungssicherheit</b></h4>\n<ul>\n \t<li>Es kommen keine Drittanbieter-Zahlungssysteme zum Einsatz – Ihre Daten bleiben bei Ihnen.</li>\n \t<li>Zahlungen erfolgen ausschließlich auf das gesicherte Firmenkonto von Hahn Container GmbH.</li>\n \t<li>Alle Zahlungsdaten werden vertraulich und DSGVO-konform behandelt.</li>\n</ul>"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "row",
+        "children": [
+          {
+            "kind": "column",
+            "children": [
+              {
+                "kind": "callout",
+                "title": "Haben Sie eine Frage? Kontaktieren Sie unseren Spezialisten",
+                "children": [
+                  {
+                    "kind": "text",
+                    "html": "Bei Fragen oder Anliegen zu diesen Versandbedingungen kontaktieren Sie uns bitte:\n<ul>\n \t<li><strong>E-Mail</strong>: contact@hahncontainer.de</li>\n \t<li><strong>Telefon</strong>: +49 152 152 60636</li>\n \t<li><strong>Adresse</strong>: Tappenstr. 18, 38640 Goslar</li>\n</ul>\nÖffnungszeiten:\nMo – Do: 6:00-19:00 Uhr,\nFreitag: von 6 bis 18:00 Uhr,\nSamstag : 10h-15h,"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "kind": "row",
+        "children": [
+          {
+            "kind": "column",
+            "span": 6,
+            "children": [
+              {
+                "kind": "title",
+                "title": "Häufig gestellte Fragen zum Versand."
+              },
+              {
+                "kind": "accordion",
+                "children": [
+                  {
+                    "kind": "disclosure",
+                    "title": "Wann kann ich mit der Lieferung meines Containers rechnen?",
+                    "children": [
+                      {
+                        "kind": "text",
+                        "html": "Da wir in unseren Lagern über einen großen Bestand an Versandcontainern aller Art verfügen, können wir Ihre Bestellung in der Regel sofort nach Eingang bearbeiten und den Versand in der Regel innerhalb weniger Tage planen. Ausnahmen bilden modifizierte Container, da diese nach Kundenwunsch individuell angefertigt werden und es zu Produktionsverzögerungen kommen kann."
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "disclosure",
+                    "title": "Wie erfolgt die Containerlieferung?",
+                    "children": [
+                      {
+                        "kind": "text",
+                        "html": "Versandcontainer werden per LKW geliefert. Die Art des Lieferwagens hängt von der Größe des Containers und dem Lieferziel ab. Die meisten Versandcontainer werden auf Kippanhängern geliefert. Diese Anhänger können den Container selbstständig in Position bringen und an den gewünschten Ort kippen. Klicken Sie hier für weitere Informationen zur <a href=\"/versandbedingungen/\">Lieferung</a>."
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "disclosure",
+                    "title": "Sind Boden- oder Standortvorbereitungen erforderlich?",
+                    "children": [
+                      {
+                        "kind": "text",
+                        "html": "Wir bitten Sie, vor der Übernahme Ihres Lagercontainers Folgendes zu beachten:\n– Türbeladungsrichtung\n– Bodenvorbereitung\n– Zugang zum Gelände\n– Gerade Durchfahrtshöhe"
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "disclosure",
+                    "title": "Welche Zahlungsarten werden akzeptiert?",
+                    "children": [
+                      {
+                        "kind": "text",
+                        "html": "Wir akzeptieren Zahlungen per Banküberweisung vor der Lieferung."
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "disclosure",
+                    "title": "Welche Arten von Containern bieten Sie an?",
+                    "children": [
+                      {
+                        "kind": "text",
+                        "html": "<p>Wir bieten neue und gebrauchte Container an, darunter:</p>\n<p>– Standard-Seecontainer (10ft, 20ft, 40ft)</p>\n<p>– High-Cube-Container</p>\n<p>– Kühlcontainer (Reefer)</p>\n<p>– Spezialcontainer mit Seitentüren, Rolltoren oder Fenstern</p>"
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "disclosure",
+                    "title": "Wie lange dauert die Lieferung?",
+                    "children": [
+                      {
+                        "kind": "text",
+                        "html": "<p>Die Standardlieferzeit beträgt 5–8 Werktage nach Zahlungseingang. Expresslieferungen sind auf Anfrage möglich.</p>"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "kind": "column",
+            "span": 6,
+            "children": [
+              {
+                "kind": "title",
+                "title": "Fragen zu Zahlungen."
+              },
+              {
+                "kind": "accordion",
+                "children": [
+                  {
+                    "kind": "disclosure",
+                    "title": "Wann wird die Zahlung von meinem Bankkonto abgebucht?",
+                    "children": [
+                      {
+                        "kind": "text",
+                        "html": "<p>Wir arbeiten ausschließlich auf <b>Vorkasse-Basis (100 %)</b>. Nachdem Sie Ihre Bestellung bestätigt haben, erhalten Sie ein offizielles Angebot oder eine Proforma-Rechnung mit unseren Bankdaten.</p>\n<p>Die Zahlung erfolgt <b>durch Sie per SEPA-Überweisung</b> – der Betrag wird somit <b>von Ihrer Bank bei Ausführung der Überweisung</b> abgebucht.</p>\n<p>Die Auslieferung erfolgt <b>erst nach vollständigem Zahlungseingang</b> auf unserem Geschäftskonto.</p>"
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "disclosure",
+                    "title": "Was soll ich tun, wenn ich einen beschädigten oder falschen Container erhalte?",
+                    "children": [
+                      {
+                        "kind": "text",
+                        "html": "<p>Bitte kontaktieren Sie uns <b>innerhalb von 24 Stunden nach Lieferung</b>, falls der gelieferte Container beschädigt oder nicht korrekt ist.</p>\n<p>Senden Sie uns dazu:</p>\n<p>– Ihre Bestellnummer</p>\n<p>– <b>Fotos oder Videos</b>, die den Mangel deutlich zeigen</p>\n<p>Unser Team prüft den Fall und organisiert je nach Situation:</p>\n<p>– eine Reparatur</p>\n<p>– einen Austausch</p>\n<p>– oder eine Teilrückerstattung</p>\n<p>Wir behandeln alle Reklamationen schnell, fair und lösungsorientiert.</p>"
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "disclosure",
+                    "title": "Kann ich meine Bestellung ändern oder stornieren?",
+                    "children": [
+                      {
+                        "kind": "text",
+                        "html": "<p>Änderungen oder Stornierungen sind <b>möglich, solange der Container noch nicht versendet wurde</b>.</p>\n<p>Bitte kontaktieren Sie uns hierzu <b>so schnell wie möglich per E-Mail oder Telefon</b> und geben Sie Ihre Bestell- oder Rechnungsnummer an.</p>\n<p>Sobald der Container unser Lager verlassen hat oder bereits geliefert wurde, sind Änderungen oder Stornierungen nicht mehr möglich. In Einzelfällen kann eine Wiedereinlagerungs- oder Transportgebühr anfallen.</p>"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "row",
+        "children": [
+          {
+            "kind": "column",
+            "children": [
+              {
+                "kind": "callout",
+                "title": "Haben Sie eine Frage? Kontaktieren Sie unseren Spezialisten",
+                "children": [
+                  {
+                    "kind": "text",
+                    "html": "Bei Fragen oder Anliegen zu diesen Versandbedingungen kontaktieren Sie uns bitte:\n<ul>\n \t<li><strong>E-Mail</strong>: contact@hahncontainer.de</li>\n \t<li><strong>Telefon</strong>: +49 152 152 60636</li>\n \t<li><strong>Adresse</strong>: Tappenstr. 18, 38640 Goslar</li>\n</ul>\nÖffnungszeiten:\nMo – Do: 6:00-19:00 Uhr,\nFreitag: von 6 bis 18:00 Uhr,\nSamstag : 10h-15h,"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "versandbedingungen": [
+      {
+        "kind": "row",
+        "children": [
+          {
+            "kind": "column",
+            "span": 4,
+            "children": [
+              {
+                "kind": "title",
+                "title": "Bundesweite Lieferung."
+              },
+              {
+                "kind": "group",
+                "children": [
+                  {
+                    "kind": "text",
+                    "html": "Die Hahn Container ist deutschlandweit tätig. Unser Ziel ist es, einen reibungslosen und transparenten Versandprozess zu Ihrer Zufriedenheit zu gewährleisten. Nachfolgend finden Sie die Details unseres Versandprozesses."
+                  }
+                ]
+              },
+              {
+                "kind": "button",
+                "title": "Kontakt",
+                "href": "/kontaktieren-sie-uns/"
+              }
+            ]
+          },
+          {
+            "kind": "column",
+            "span": 8,
+            "children": [
+              {
+                "kind": "row",
+                "children": [
+                  {
+                    "kind": "column",
+                    "span": 6,
+                    "children": [
+                      {
+                        "kind": "info",
+                        "title": "Versandkosten",
+                        "children": [
+                          {
+                            "kind": "text",
+                            "html": "Wir bieten eine Versandpauschale von 370 € netto für ganz Deutschland an."
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "column",
+                    "span": 6,
+                    "children": [
+                      {
+                        "kind": "info",
+                        "title": "Versandbereich"
+                      },
+                      {
+                        "kind": "group",
+                        "children": [
+                          {
+                            "kind": "text",
+                            "html": "<ul>\n \t<li><strong>Liefergebiet:</strong> Derzeit versenden wir hauptsächlich innerhalb Deutschlands. Wir bauen unsere Partnerschaften in Deutschland kontinuierlich aus. Unsere Versandkostenpauschale gilt nicht für Lieferungen in Länder außerhalb Deutschlands.</li>\n \t<li>Wir liefern in alle großen Städte wie Berlin, Hamburg, Frankfurt, Köln, Düsseldorf, München, Leipzig, Dresden, Hannover, Nürnberg und Stuttgart – und viele weitere.</li>\n</ul>\n<p>Auch abgelegene oder schwer zugängliche Orte können nach vorheriger Absprache beliefert werden.</p>"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "column",
+                    "span": 6,
+                    "children": [
+                      {
+                        "kind": "info",
+                        "title": "Bearbeitungszeit der Bestellung",
+                        "children": [
+                          {
+                            "kind": "text",
+                            "html": "<ul>\n \t<li>Bearbeitungszeit: Bestellungen werden montags bis freitags innerhalb von 2–4 Werktagen bearbeitet.</li>\n \t<li>Frist: Bestellungen, die vor 15:00 Uhr (GMT+01:00) mitteleuropäischer Standardzeit (Berlin) eingehen, werden von unseren Spezialisten bearbeitet. Bestellungen, die nach diesem Zeitpunkt eingehen, werden innerhalb der nächsten 2 bis 4 Werktage bearbeitet, wobei die Kundeninformationen entsprechend der Komplexität unserer Versandbehälterprodukte erfasst werden.</li>\n \t<li>Keine Versandtage: An Wochenenden und Feiertagen werden keine Bestellungen bearbeitet.</li>\n</ul>"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "column",
+                    "span": 6,
+                    "children": [
+                      {
+                        "kind": "info",
+                        "title": "Lieferbedingungen & Anfragen"
+                      },
+                      {
+                        "kind": "group",
+                        "children": [
+                          {
+                            "kind": "text",
+                            "html": "<ul>\n \t<li>\n<p>Die Entladung erfolgt direkt vor Ort mithilfe eines Krans oder Gabelstaplers. Voraussetzung: fester und ebener Untergrund für sicheres Abstellen.</p>\n</li>\n \t<li>\n<p>Nicht möglich ist die Lieferung an Orte mit Höhenbeschränkungen, engen Zufahrten oder fehlendem Abstellplatz – bitte stimmen Sie solche Fälle im Vorfeld mit uns ab.</p>\n</li>\n \t<li>\n<p>Bei besonderen Gegebenheiten (z. B. Inselzustellung) kann ein Aufpreis anfallen – wir informieren Sie rechtzeitig darüber.</p>\n</li>\n</ul>"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "column",
+                    "span": 6,
+                    "children": [
+                      {
+                        "kind": "info",
+                        "title": "Rückgaben"
+                      },
+                      {
+                        "kind": "group",
+                        "children": [
+                          {
+                            "kind": "text",
+                            "html": "Rückgaberichtlinien: Ausführliche Anweisungen zur Rückgabe finden Sie in unseren <strong><a href=\"/richtlinien-fur-ruckerstattungen-und-rucksendungen/\">Rückgaberichtlinien</a>.</strong>"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "row",
+        "children": [
+          {
+            "kind": "column",
+            "children": [
+              {
+                "kind": "group",
+                "children": [
+                  {
+                    "kind": "text",
+                    "html": "<ul>\n \t<li>\n<p><b>Reguläre Lieferzeit</b>: 5 bis 8 Werktage nach Auftragsbestätigung</p>\n</li>\n \t<li>\n<p><b>Expresslieferung</b>: Auf Anfrage möglich (abhängig von Lagerbestand und Lieferstrecke)</p>\n</li>\n \t<li>\n<p><b>Terminabstimmung</b>: Nach dem Kauf erhalten Sie einen individuellen Liefertermin</p>\n</li>\n \t<li>\n<p><b>Entladung inklusive</b>: Die Lieferung erfolgt per Kran oder Gabelstapler, je nach örtlichen Gegebenheiten</p>\n</li>\n</ul>"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "row",
+        "children": [
+          {
+            "kind": "column",
+            "children": [
+              {
+                "kind": "callout",
+                "title": "Kontakt.",
+                "children": [
+                  {
+                    "kind": "text",
+                    "html": "Bei Fragen oder Anliegen zu diesen Versandbedingungen kontaktieren Sie uns bitte:\n<ul>\n \t<li><strong>E-Mail</strong>: contact@hahncontainer.de</li>\n \t<li><strong>Telefon</strong>: +49 152 152 60636</li>\n \t<li><strong>Adresse</strong>: Tappenstr. 18, 38640 Goslar</li>\n</ul>\nÖffnungszeiten:\nMo – Do: 6:00-19:00 Uhr,\nFreitag: von 6 bis 18:00 Uhr,\nSamstag : 10h-15h,"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "vielen-dank-fur-ihre-anfrage": [
+      {
+        "kind": "row",
+        "children": [
+          {
+            "kind": "column",
+            "children": [
+              {
+                "kind": "title",
+                "title": "Wir melden uns in Kürze bei Ihnen."
+              },
+              {
+                "kind": "group",
+                "children": [
+                  {
+                    "kind": "text",
+                    "html": "Wir beantworten hier gerne alle Ihre Fragen zu unserem Online-Angebot. Montag bis Freitag von <strong>9:00 bis 21:00 Uhr</strong>."
+                  }
+                ]
+              },
+              {
+                "kind": "button",
+                "title": "GESCHÄFT BESUCHEN",
+                "span": 12,
+                "href": "/geschaft/"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "impressum": [
+      {
+        "kind": "group",
+        "children": [
+          {
+            "kind": "row",
+            "children": [
+              {
+                "kind": "column",
+                "span": 6,
+                "children": [
+                  {
+                    "kind": "title",
+                    "title": "NWO Hahn Container"
+                  },
+                  {
+                    "kind": "group",
+                    "children": [
+                      {
+                        "kind": "text",
+                        "html": "Address: Tappenstr. 18, 38640 Goslar, Deutschland\nTelephone: 0049 152 152 60636\nE-Mail: contact@hahncontainer.de\nGeschäftsführer: Georg Neubert\nEingetragen beim: Amtsgericht Braunschweig\nHandelsregisternummer: HRB206214\nUST-ID: DE 302416471\nEUID: DEP1103.HRB206214"
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "group",
+                    "children": [
+                      {
+                        "kind": "text",
+                        "html": "Der Schutz Ihrer personenbezogenen Daten ist uns wichtig. Wir verarbeiten Ihre Daten ausschließlich in Übereinstimmung mit den gesetzlichen Bestimmungen der Datenschutz-Grundverordnung (DSGVO) und des Bundesdatenschutzgesetzes (BDSG)."
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "row",
+                    "children": [
+                      {
+                        "kind": "column",
+                        "span": 6
+                      },
+                      {
+                        "kind": "column",
+                        "span": 6,
+                        "children": [
+                          {
+                            "kind": "group",
+                            "children": [
+                              {
+                                "kind": "text",
+                                "html": "<em>Georg Neubert</em>"
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "column",
+                "span": 6,
+                "children": [
+                  {
+                    "kind": "image",
+                    "picture": {
+                      "id": 10005,
+                      "src": "/media/10005.webp",
+                      "alt": "jpg100-t3-scale100 (2)"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "product-shipping": [
+      {
+        "kind": "row",
+        "children": [
+          {
+            "kind": "column",
+            "span": 6
+          },
+          {
+            "kind": "column",
+            "span": 6,
+            "children": [
+              {
+                "kind": "title",
+                "title": "Hahn Container Versandpolitik"
+              },
+              {
+                "kind": "group",
+                "children": [
+                  {
+                    "kind": "text",
+                    "html": "Bei Hahn Container legen wir Wert auf eine effiziente und zuverlässige Lieferung Ihrer Versandcontainer. Bitte lesen Sie unsere Versandrichtlinien, um die wichtigsten Details und Fristen Ihrer Bestellung zu erfahren."
+                  }
+                ]
+              },
+              {
+                "kind": "title",
+                "title": "Bearbeitungszeit"
+              },
+              {
+                "kind": "group",
+                "children": [
+                  {
+                    "kind": "text",
+                    "html": "<p>Ab dem Zeitpunkt Ihrer Bestellbestätigung benötigen wir je nach Art der Bestellung eine Bearbeitungszeit von <strong>2–4 Werktagen</strong>, um Ihren Container für den Versand vorzubereiten. Während dieser Zeit stellen wir sicher, dass der ausgewählte Container die erforderlichen Inspektionen und Vorbereitungen durchläuft, um unseren Qualitätsstandards zu entsprechen.</p>\n<p><strong>Lieferzeit:</strong></p>\n<p>Die Lieferzeit  also der Zeitraum von der Fertigstellung bis zur Auslieferung – beträgt in der Regel 5–8 Werktage.  </p>\n<p><b>Wichtige Informationen:</b><b></b></p>\n<ul>\n \t<li>\n<p><b>Auftragsbestätigung:</b> Nach Abschluss Ihrer Bestellung erhalten Sie eine Bestätigungs-E-Mail. Bitte überprüfen Sie diese sorgfältig und wenden Sie sich umgehend an unseren Kundenservice, wenn Sie Unstimmigkeiten feststellen.</p>\n</li>\n \t<li>\n<p><b>Sendungsverfolgung:</b> Sobald Ihr Container bearbeitet und versandt wurde, erhalten Sie per E-Mail eine Sendungsverfolgungsnummer. Damit können Sie den Versandstatus verfolgen und die Ankunft besser planen.</p>\n</li>\n \t<li>\n<p><b>Versandziele:</b>Wir liefern an Kunden in <em><strong>Deutschland</strong></em>. Bei besonderen Versandwünschen oder Fragen zu internationalen Lieferungen wenden Sie sich bitte an unseren Kundenservice.</p>\n</li>\n \t<li>\n<p><b>Gesamtdauer:</b> Die Gesamtlieferzeit setzt sich aus der Bearbeitungszeit und der Versandzeit zusammen. Bitte berücksichtigen Sie dies bei Ihrer Planung.</p>\n</li>\n \t<li>\n<p><b>Lieferstatus:</b> Während des gesamten Versandprozesses informieren wir Sie regelmäßig über den aktuellen Status Ihrer Bestellung. Unser Ziel ist es, Ihnen maximale Transparenz und Planungssicherheit zu bieten.</p>\n</li>\n \t<li>\n<p><b>Wareneingang:</b> Bitte überprüfen Sie Ihren Container bei Lieferung unverzüglich auf Beschädigungen oder Unstimmigkeiten. Dokumentieren Sie alle festgestellten Mängel und wenden Sie sich umgehend an unseren Kundendienst.\n</p>\n</li>\n \t<li>\n<p><b>Zusätzliche Kosten:</b> Alle zusätzlichen Kosten für Versand, Zoll oder Sonderlieferungen werden Ihnen im Voraus transparent mitgeteilt.</p>\n</li>\n</ul>"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "products": {
+    "10420": {
+      "tabs": [
+        {
+          "title": "10ft HC",
+          "html": "<p><strong>10 Fuß Seecontainer High Cube in Dunkelgrau RAL 7016 – kompakter ISO-Container mit erhöhter Innenhöhe für Lagerung und Gewerbe, wind- und wasserdicht, hochwertig verarbeitet.</strong></p>\r\n<p>Der <strong>10 Fuß Seecontainer High Cube in Dunkelgrau (RAL 7016)</strong> ist eine besonders platzsparende und zugleich funktionale Containerlösung für professionelle und private Anwender, die auf begrenzter Stellfläche <strong>zusätzliche Innenhöhe, robuste Bauweise und eine moderne Optik</strong> benötigen. Durch die High-Cube-Ausführung bietet dieser Container mehr vertikalen Nutzraum und eignet sich ideal für Lagerzwecke, technische Anwendungen oder den Einsatz auf Baustellen und Betriebsgeländen, bei denen ein kompakter, aber leistungsfähiger Container gefragt ist.</p>\r\n<p>Die Zielgruppe dieses Produkts sind <strong>B2B-Kunden sowie anspruchsvolle private Käufer</strong> wie Handwerksbetriebe, Bauunternehmen, Industrie- und Gewerbebetriebe, Facility-Manager, Kommunen und Grundstücksbesitzer. Typische Suchanfragen dieser Zielgruppe lauten unter anderem <em>„10 Fuß High Cube Container kaufen“</em>, <em>„10ft Seecontainer High Cube RAL 7016“</em>, <em>„kleiner Seecontainer mit extra Höhe“</em> oder <em>„10 Fuß Container dunkelgrau“</em>. Diese Käufer suchen gezielt nach klaren technischen Daten, zuverlässiger Qualität und einem Container, der sofort einsatzbereit ist.</p>\r\n<hr>\r\n<h3>High Cube Ausführung – kompakt mit zusätzlicher Innenhöhe</h3>\r\n<p>Der 10 Fuß Seecontainer in High-Cube-Bauweise bietet eine erhöhte Innenhöhe, die den Innenraum deutlich flexibler nutzbar macht. Diese zusätzliche Höhe erleichtert die Lagerung von höheren Gütern, den Einsatz von Regalsystemen oder die Unterbringung technischer Ausstattung. In Kundenbewertungen zu High-Cube-Containern wird häufig hervorgehoben, dass der zusätzliche Raum im Alltag einen spürbaren praktischen Vorteil bietet, insbesondere bei begrenzter Grundfläche.</p>\r\n<p>Gerade für urbane Standorte, kleine Baustellen oder Betriebshöfe ist der 10-Fuß-Container eine beliebte Lösung, da er wenig Platz beansprucht und dennoch vielseitig nutzbar ist.</p>\r\n<hr>\r\n<h3>Konstruktion und Materialqualität</h3>\r\n<p>Der Container besteht aus widerstandsfähigem <strong>COR-TEN Stahl</strong>, der speziell für den maritimen Einsatz entwickelt wurde. Die gewellten Stahlwände und das stabile Dach sorgen für hohe strukturelle Festigkeit und Langlebigkeit. Der Container ist für den dauerhaften Einsatz im Außenbereich geeignet und widersteht Witterungseinflüssen wie Regen, Wind und Temperaturschwankungen zuverlässig.</p>\r\n<p>Der <strong>Marine-Sperrholzboden</strong> ist belastbar, eben und für den täglichen Einsatz ausgelegt. Er eignet sich für Werkzeuge, Maschinen, Materiallager oder Paletten. In Erfahrungsberichten wird der Boden häufig als stabil, rutschfest und langlebig beschrieben.</p>\r\n<hr>\r\n<h3>Türen, Zugang und Sicherheit</h3>\r\n<p>Der 10 Fuß High Cube Seecontainer ist mit <strong>Doppelflügeltüren an der Stirnseite</strong> ausgestattet. Diese lassen sich vollständig öffnen und ermöglichen ein komfortables Be- und Entladen. Die Türen verfügen über stabile Verriegelungsstangen, robuste Scharniere und intakte Dichtungen, die zur <strong>Wind- und Wasserdichtigkeit</strong> des Containers beitragen.</p>\r\n<p>Für zusätzliche Sicherheit kann der Container mit handelsüblichen Vorhängeschlössern oder optionalen Sicherungssystemen ergänzt werden. Käufer schätzen insbesondere die solide Türmechanik und den sicheren Verschluss, der den Inhalt zuverlässig schützt.</p>\r\n<hr>\r\n<h3>Farbe Dunkelgrau RAL 7016 – modern und unauffällig</h3>\r\n<p>Die Lackierung in <strong>Dunkelgrau RAL 7016 (Anthrazitgrau)</strong> verleiht dem Container ein modernes, sachliches Erscheinungsbild. Diese Farbe ist im gewerblichen und industriellen Umfeld besonders beliebt, da sie unauffällig wirkt und Verschmutzungen oder Gebrauchsspuren weniger sichtbar sind. In Kundenrückmeldungen wird die Farbe häufig als pflegeleicht und optisch ansprechend beschrieben, insbesondere für Standorte mit Publikumsverkehr oder in urbaner Umgebung.</p>\r\n<hr>\r\n<h3>Typische Einsatzbereiche</h3>\r\n<p>Der 10 Fuß Seecontainer High Cube in RAL 7016 wird häufig eingesetzt für:</p>\r\n<ul>\r\n \t<li>\r\n<p>Lagerung von Werkzeugen und Materialien</p>\r\n</li>\r\n \t<li>\r\n<p>Baustellen- und Projektlager</p>\r\n</li>\r\n \t<li>\r\n<p>Gewerbliche und industrielle Lagerflächen</p>\r\n</li>\r\n \t<li>\r\n<p>Technik- und Serviceräume</p>\r\n</li>\r\n \t<li>\r\n<p>Facility-Management und Hausverwaltungen</p>\r\n</li>\r\n \t<li>\r\n<p>Kommunale Einrichtungen und Bauhöfe</p>\r\n</li>\r\n \t<li>\r\n<p>Private Grundstücke mit begrenztem Platzangebot</p>\r\n</li>\r\n</ul>\r\n<p>Durch seine kompakten Abmessungen lässt sich der Container flexibel aufstellen und bei Bedarf versetzen.</p>"
+        }
+      ],
+      "reviews": []
+    },
+    "10711": {
+      "tabs": [
+        {
+          "title": "10ft hc",
+          "html": "<p><strong>10 Fuß Container High Cube RAL 9010 Reines Weiß, one trip – neuer ISO-Seecontainer mit erhöhter Innenhöhe, sauberer Optik, wind- und wasserdicht, sofort einsatzbereit.</strong></p>\r\n<p>Der <strong>10 Fuß Container High Cube in RAL 9010 Reines Weiß (one trip)</strong> ist eine hochwertige, neuwertige Containerlösung für Anwender, die auf <strong>kompakter Stellfläche maximale Nutzbarkeit, zusätzliche Innenhöhe und einen besonders gepflegten Zustand</strong> benötigen. Als <strong>One-Trip-Container</strong> wurde dieser Container nur einmal im internationalen Transport eingesetzt und befindet sich daher in einem nahezu neuwertigen Zustand. Er eignet sich ideal für alle Anwendungen, bei denen neben Funktionalität auch <strong>Optik, Sauberkeit und Langlebigkeit</strong> eine wichtige Rolle spielen.</p>\r\n<p>Die Zielgruppe dieses Produkts sind <strong>gewerbliche Kunden und anspruchsvolle private Käufer</strong> wie Handwerksbetriebe, Bauunternehmen, Industrie- und Gewerbebetriebe, Facility-Manager, Architekten, Kommunen sowie private Grundstücksbesitzer. Typische Suchanfragen dieser Zielgruppe sind <em>„10 Fuß High Cube Container neu kaufen“</em>, <em>„10ft Container High Cube one trip weiß“</em>, <em>„10 Fuß Seecontainer RAL 9010“</em> oder <em>„kleiner Container mit extra Höhe neu“</em>. Käufer suchen gezielt nach klaren technischen Daten, einem neuwertigen Zustand und einem Container, der sofort eingesetzt werden kann.</p>\r\n<hr>\r\n<h3>Zustand: one trip – nahezu neuwertig</h3>\r\n<p>Dieser 10 Fuß High Cube Container ist als <strong>one trip</strong> klassifiziert. Das bedeutet, er wurde ausschließlich einmal für den Warentransport genutzt und zeigt <strong>keine oder nur minimale Gebrauchsspuren</strong>. Kundenbewertungen zu One-Trip-Containern heben besonders hervor:</p>\r\n<ul>\r\n \t<li>\r\n<p>sehr <strong>saubere Innenräume</strong></p>\r\n</li>\r\n \t<li>\r\n<p>kaum sichtbare äußere Gebrauchsspuren</p>\r\n</li>\r\n \t<li>\r\n<p>ein insgesamt <strong>neuwertiger Gesamteindruck</strong></p>\r\n</li>\r\n \t<li>\r\n<p>ideale Basis für sichtbare Aufstellorte oder Umnutzungen</p>\r\n</li>\r\n</ul>\r\n<p>Der Container ist technisch einwandfrei, vollständig funktional und eignet sich für langfristige Nutzung.</p>\r\n<hr>\r\n<h3>High Cube Ausführung – mehr Innenhöhe auf kleiner Grundfläche</h3>\r\n<p>Die <strong>High-Cube-Bauweise</strong> bietet eine erhöhte Innenhöhe, wodurch der Innenraum effizienter genutzt werden kann. Diese zusätzliche Höhe ist besonders vorteilhaft für:</p>\r\n<ul>\r\n \t<li>\r\n<p>Regalsysteme</p>\r\n</li>\r\n \t<li>\r\n<p>höhere Maschinen oder Geräte</p>\r\n</li>\r\n \t<li>\r\n<p>technische Installationen</p>\r\n</li>\r\n \t<li>\r\n<p>strukturierte Lagerhaltung</p>\r\n</li>\r\n</ul>\r\n<p>Gerade bei einem kompakten 10-Fuß-Container wird die zusätzliche Höhe in der Praxis als deutlicher Mehrwert wahrgenommen, da sie neue Nutzungsmöglichkeiten eröffnet, ohne mehr Stellfläche zu beanspruchen.</p>\r\n<hr>\r\n<h3>Konstruktion und Material</h3>\r\n<p>Der Container besteht aus hochwertigem <strong>COR-TEN Stahl</strong>, der für seine hohe Widerstandsfähigkeit gegenüber Witterungseinflüssen bekannt ist. Wände und Dach sind aus gewelltem Stahl gefertigt und sorgen für hohe Stabilität und Langlebigkeit. Der Container ist für den dauerhaften Einsatz im Außenbereich konzipiert.</p>\r\n<p>Der <strong>Marine-Sperrholzboden</strong> ist neu bzw. nahezu neuwertig, eben, belastbar und für Paletten, Werkzeuge, Maschinen oder Materialien geeignet. In Rückmeldungen zu One-Trip-Containern wird der Boden häufig als besonders sauber und geruchsneutral beschrieben.</p>\r\n<hr>\r\n<h3>Türen, Zugang und Sicherheit</h3>\r\n<p>Ausgestattet ist der Container mit <strong>Doppelflügeltüren an der Stirnseite</strong>, die sich vollständig öffnen lassen. Die Türen verfügen über stabile Verriegelungsstangen, hochwertige Scharniere und intakte Gummidichtungen. Dadurch ist der Container <strong>wind- und wasserdicht</strong> und schützt den Inhalt zuverlässig vor äußeren Einflüssen.</p>\r\n<p>Für zusätzliche Sicherheit kann der Container problemlos mit Vorhängeschlössern oder weiteren Sicherungssystemen ausgestattet werden.</p>\r\n<hr>\r\n<h3>Farbe RAL 9010 Reines Weiß – modern und vielseitig</h3>\r\n<p>Die Lackierung in <strong>RAL 9010 Reines Weiß</strong> verleiht dem Container eine besonders <strong>helle, saubere und moderne Optik</strong>. Diese Farbe wird häufig gewählt für:</p>\r\n<ul>\r\n \t<li>\r\n<p>sichtbare Standorte</p>\r\n</li>\r\n \t<li>\r\n<p>urbane Umgebungen</p>\r\n</li>\r\n \t<li>\r\n<p>gewerbliche Anlagen mit Kundenkontakt</p>\r\n</li>\r\n \t<li>\r\n<p>technische oder administrative Anwendungen</p>\r\n</li>\r\n</ul>\r\n<p>Kunden schätzen Weiß insbesondere wegen der <strong>freundlichen Wirkung</strong>, der guten Kombinierbarkeit mit anderen Gebäuden und der Eignung für Beschriftungen oder Branding.</p>"
+        }
+      ],
+      "reviews": []
+    },
+    "11156": {
+      "tabs": [
+        {
+          "title": "20ft",
+          "html": "<p><strong>Gebrauchter 20 Fuß Standard Seecontainer, blau (IICL5) – hochwertiger ISO-Container für Lagerung und Transport, wind- und wasserdicht, frachttauglich und sofort einsatzbereit.</strong></p>\r\n<p>Der <strong>gebrauchte 20 Fuß Standard Seecontainer in Blau (IICL5)</strong> ist eine besonders gefragte Lösung für Käufer, die einen <strong>qualitätsgeprüften, frachttauglichen Container</strong> für Lager- und Transportzwecke suchen. Die <strong>IICL5-Klassifizierung</strong> steht für einen überdurchschnittlich guten Zustand gebrauchter Seecontainer und signalisiert, dass dieser Container strenge technische Anforderungen erfüllt. Er eignet sich ideal für professionelle Anwendungen, bei denen Zuverlässigkeit, Dichtheit und strukturelle Qualität entscheidend sind.</p>\r\n<p>Diese Ausführung richtet sich an <strong>B2B-Kunden und anspruchsvolle private Käufer</strong>, darunter Bau- und Handwerksbetriebe, Logistikunternehmen, Industrie- und Gewerbebetriebe, landwirtschaftliche Betriebe sowie Kommunen. Typische Suchanfragen dieser Zielgruppe lauten unter anderem <em>„20 Fuß Seecontainer gebraucht IICL5 kaufen“</em>, <em>„gebrauchter 20ft Container blau“</em>, <em>„Standard Seecontainer 20 Fuß frachttauglich“</em> oder <em>„ISO Container 20 Fuß gebraucht“</em>.</p>\r\n<hr>\r\n<h3>Zustand: gebraucht, IICL5-klassifiziert</h3>\r\n<p>Der Container ist <strong>gebraucht</strong>, befindet sich jedoch in einem <strong>technisch sehr guten Zustand</strong>. Die IICL5-Einstufung bedeutet, dass der Container nach anerkannten Industriestandards bewertet wurde und für den weiteren Einsatz im Transport- oder Lagerbereich geeignet ist. Gebrauchsspuren wie leichte Kratzer, Lackabrieb oder kleinere optische Unregelmäßigkeiten können vorhanden sein und sind bei gebrauchten Seecontainern üblich. Diese haben keinen Einfluss auf Funktion oder Stabilität.</p>\r\n<p>Aus Erfahrungsberichten und Kundenrückmeldungen zu IICL5-Containern wird besonders hervorgehoben:</p>\r\n<ul>\r\n \t<li>\r\n<p>zuverlässige <strong>Wind- und Wasserdichtigkeit</strong></p>\r\n</li>\r\n \t<li>\r\n<p>gut schließende Türen mit intakten Dichtungen</p>\r\n</li>\r\n \t<li>\r\n<p>solider Gesamteindruck trotz Gebrauchsstatus</p>\r\n</li>\r\n \t<li>\r\n<p>hohe Alltagstauglichkeit für Lager und Logistik</p>\r\n</li>\r\n</ul>\r\n<hr>\r\n<h3>Konstruktion und Materialqualität</h3>\r\n<p>Der 20 Fuß Standard Seecontainer besteht aus robustem <strong>COR-TEN Stahl</strong>, der speziell für den maritimen Einsatz entwickelt wurde. Die gewellten Stahlwände und das stabile Dach sorgen für eine hohe strukturelle Festigkeit und lange Lebensdauer. Der Container ist für den dauerhaften Einsatz im Außenbereich geeignet.</p>\r\n<p>Der <strong>Marine-Sperrholzboden</strong> ist durchgehend, belastbar und für schwere Güter ausgelegt. Er eignet sich für Paletten, Maschinen, Werkzeuge oder andere Lagergüter und wird in der Praxis häufig als zuverlässig und langlebig beschrieben.</p>\r\n<hr>\r\n<h3>Türen, Zugang und Sicherheit</h3>\r\n<p>Der Container verfügt über <strong>Doppelflügeltüren an der Stirnseite</strong>, die ein komfortables Be- und Entladen ermöglichen. Die Türen lassen sich vollständig öffnen und sind mit stabilen Verriegelungsstangen und Scharnieren ausgestattet. Die Türdichtungen sind intakt und unterstützen die Wind- und Wasserdichtigkeit des Containers.</p>\r\n<p>Für zusätzliche Sicherheit kann der Container mit handelsüblichen Vorhängeschlössern oder optionalen Sicherungssystemen ergänzt werden.</p>\r\n<hr>\r\n<h3>Farbe Blau – klassisch und praxisbewährt</h3>\r\n<p>Die blaue Lackierung ist eine <strong>klassische und weit verbreitete Containerfarbe</strong>, die sich im Industrie- und Gewerbebereich bewährt hat. Sie wirkt sachlich, professionell und eignet sich für Baustellen, Betriebshöfe und Lagerflächen. Leichte Farbunterschiede oder Nachlackierungen sind bei gebrauchten Containern normal und unterstreichen den industriellen Charakter.</p>"
+        }
+      ],
+      "reviews": []
+    },
+    "11166": {
+      "tabs": [
+        {
+          "title": "20ft high cube",
+          "html": "<p><strong>Gebrauchter 20 Fuß High Cube Seecontainer, blau – ISO-Container mit extra Innenhöhe für Lagerung und Transport, wind- und wasserdicht, sofort verfügbar.</strong></p>\r\n<p>Der <strong>gebrauchte 20 Fuß High Cube Seecontainer in Blau</strong> ist eine bewährte und wirtschaftliche Lösung für alle, die einen <strong>robusten, genormten Container mit erhöhter Innenhöhe</strong> suchen. Diese Ausführung eignet sich besonders für Anwendungen, bei denen mehr vertikaler Stauraum benötigt wird, ohne auf die standardisierte Grundfläche eines 20-Fuß-Containers zu verzichten. Der Container wird häufig für <strong>Lagerung, Logistik, Gewerbe, Baustellen und industrielle Anwendungen</strong> eingesetzt und erfüllt die grundlegenden Anforderungen an Stabilität, Dichtheit und Alltagstauglichkeit.</p>\r\n<p>Die Zielgruppe dieses Produkts sind <strong>B2B-Kunden und erfahrene private Käufer</strong> wie Bau- und Handwerksbetriebe, Industrie- und Logistikunternehmen, landwirtschaftliche Betriebe, Kommunen sowie Selbstständige, die gezielt nach einem <strong>gebrauchten 20 Fuß High Cube Seecontainer kaufen</strong> möchten. Typische Suchanfragen lauten beispielsweise <em>„20 Fuß High Cube Container gebraucht blau“</em>, <em>„High Cube Seecontainer 20ft gebraucht“</em>, <em>„ISO High Cube Container Lagerung“</em> oder <em>„gebrauchter Seecontainer mit extra Höhe“</em>.</p>\r\n<hr>\r\n<h3>Zustand: gebraucht, funktional und einsatzbereit</h3>\r\n<p>Als gebrauchter Seecontainer weist dieser 20 Fuß High Cube Container <strong>übliche Gebrauchsspuren</strong> aus dem internationalen Güterverkehr auf. Dazu zählen Kratzer, Lackabnutzungen, kleinere Dellen oder ausgebesserte Stellen. Diese optischen Merkmale sind charakteristisch für gebrauchte Container und beeinträchtigen weder die Funktion noch die strukturelle Stabilität.</p>\r\n<p>Aus Rückmeldungen und Bewertungen zu gebrauchten High Cube Containern werden besonders häufig folgende Punkte hervorgehoben:</p>\r\n<ul>\r\n \t<li>\r\n<p>zuverlässige <strong>Wind- und Wasserdichtigkeit</strong></p>\r\n</li>\r\n \t<li>\r\n<p>solide Stahlkonstruktion mit hoher Lebensdauer</p>\r\n</li>\r\n \t<li>\r\n<p>gut schließende Türen mit intakten Dichtungen</p>\r\n</li>\r\n \t<li>\r\n<p>praktische zusätzliche Innenhöhe für Lager und Regale</p>\r\n</li>\r\n</ul>\r\n<p>Der Container eignet sich für den dauerhaften Einsatz im Außenbereich und schützt eingelagerte Güter zuverlässig vor Witterungseinflüssen.</p>\r\n<hr>\r\n<h3>Konstruktion und Materialien</h3>\r\n<p>Der 20 Fuß High Cube Seecontainer besteht aus widerstandsfähigem <strong>COR-TEN Stahl</strong>, der speziell für den maritimen Einsatz entwickelt wurde. Die gewellten Stahlwände und das stabile Dach sorgen für hohe strukturelle Festigkeit und Belastbarkeit. Die Bauweise ist auf langfristige Nutzung unter wechselnden Wetterbedingungen ausgelegt.</p>\r\n<p>Der <strong>Marine-Sperrholzboden</strong> ist durchgehend, eben und für hohe Punktlasten geeignet. Er wird häufig für Paletten, Maschinen, Werkzeuge oder sperrige Güter genutzt und gilt als langlebig und belastbar.</p>\r\n<hr>\r\n<h3>High Cube Ausführung – zusätzliche Innenhöhe</h3>\r\n<p>Ein wesentliches Merkmal dieses Containers ist die <strong>High Cube Bauhöhe</strong>. Die erhöhte Innenhöhe erleichtert die Lagerung von höheren Gütern, den Einsatz von Regalsystemen oder das Stapeln von Waren. Dadurch eignet sich der Container besonders für Anwender, die den verfügbaren Raum effizient nutzen möchten.</p>\r\n<p>Die zusätzliche Höhe wird in der Praxis häufig als klarer Vorteil beschrieben, insbesondere bei:</p>\r\n<ul>\r\n \t<li>\r\n<p>gewerblicher Lagerhaltung</p>\r\n</li>\r\n \t<li>\r\n<p>Baustellenlogistik</p>\r\n</li>\r\n \t<li>\r\n<p>Zwischenlagerung von sperrigen Materialien</p>\r\n</li>\r\n \t<li>\r\n<p>Umnutzung als Arbeits- oder Technikraum</p>\r\n</li>\r\n</ul>\r\n<hr>\r\n<h3>Türen, Zugang und Sicherheit</h3>\r\n<p>Der Container ist mit <strong>Doppelflügeltüren an der Stirnseite</strong> ausgestattet. Diese lassen sich vollständig öffnen und ermöglichen ein komfortables Be- und Entladen. Die Türen verfügen über stabile Verriegelungsstangen und robuste Scharniere. Die Türdichtungen sind intakt und unterstützen die Wind- und Wasserdichtigkeit des Containers.</p>\r\n<p>Für zusätzliche Sicherheit kann der Container mit handelsüblichen Vorhängeschlössern oder optionalen Sicherungssystemen ausgestattet werden.</p>\r\n<hr>\r\n<h3>Farbe Blau – bewährt im gewerblichen Einsatz</h3>\r\n<p>Die blaue Lackierung ist eine <strong>klassische Containerfarbe</strong>, die im Industrie- und Logistikumfeld weit verbreitet ist. Sie wirkt sachlich und professionell und eignet sich für Baustellen, Betriebshöfe und Lagerflächen. Farbunterschiede, Nachlackierungen oder Patina sind bei gebrauchten Containern üblich und stellen keinen Qualitätsmangel dar.</p>"
+        }
+      ],
+      "reviews": []
+    },
+    "11183": {
+      "tabs": [
+        {
+          "title": "40ft",
+          "html": "<p><strong>40 Fuß Seecontainer Kobaltblau, neu (One-Trip) – neuwertiger ISO-Container für Lagerung, Transport und Gewerbe, wind- und wasserdicht, sofort einsatzbereit.</strong></p>\r\n<p>Der <strong>40 Fuß Seecontainer in Kobaltblau, neu</strong> ist eine hochwertige Lösung für alle, die einen <strong>großvolumigen, sauberen und langlebigen ISO-Container</strong> benötigen. Als <strong>neuer One-Trip-Container</strong> wurde er nur einmal im internationalen Warenverkehr eingesetzt und befindet sich daher in einem nahezu neuwertigen Zustand. Diese Ausführung wird besonders häufig gewählt, wenn neben Funktionalität auch <strong>Optik, Zuverlässigkeit und langfristige Nutzbarkeit</strong> entscheidend sind.</p>\r\n<p>Die Zielgruppe dieses Produkts sind <strong>B2B-Kunden und qualitätsorientierte private Käufer</strong> wie Bau- und Handwerksbetriebe, Industrie- und Logistikunternehmen, Großhandel, Landwirtschaft, Kommunen, Projektentwickler sowie Selbstständige mit hohem Platzbedarf. Typische Suchanfragen sind <em>„40 Fuß Seecontainer neu kaufen“</em>, <em>„40ft Container neu kobaltblau“</em>, <em>„ISO Seecontainer 40 Fuß neu“</em> oder <em>„40 Fuß Container für Lagerung“</em>. Käufer erwarten klare technische Daten, einen neuwertigen Zustand und sofortige Einsatzbereitschaft.</p>\r\n<hr>\r\n<h3>Zustand: neu / One-Trip – sauber und hochwertig</h3>\r\n<p>Dieser 40-Fuß-Container ist <strong>neu (One-Trip)</strong> und weist keine nennenswerten Gebrauchsspuren auf. Leichte Transportmarkierungen können vorkommen und gelten als üblich. In Kundenbewertungen zu neuen Containern werden besonders hervorgehoben:</p>\r\n<ul>\r\n \t<li>\r\n<p><strong>sehr sauberer Innenraum</strong> ohne Gerüche</p>\r\n</li>\r\n \t<li>\r\n<p>gepflegte Außenflächen</p>\r\n</li>\r\n \t<li>\r\n<p><strong>neuwertiger Gesamteindruck</strong></p>\r\n</li>\r\n \t<li>\r\n<p>geeignet für sichtbare Standorte und langfristige Nutzung</p>\r\n</li>\r\n</ul>\r\n<p>Der Container ist vollständig funktionsfähig und sofort einsatzbereit.</p>\r\n<hr>\r\n<h3>Konstruktion und Material</h3>\r\n<p>Gefertigt aus robustem <strong>COR-TEN-Stahl</strong>, ist der Container für den dauerhaften Außeneinsatz ausgelegt. Gewellte Stahlwände und ein stabiles Dach sorgen für hohe strukturelle Festigkeit und Langlebigkeit. Der <strong>Marine-Sperrholzboden</strong> ist neuwertig, eben und hoch belastbar – ideal für Paletten, Maschinen, Werkzeuge oder großvolumige Lagergüter. Nutzer schätzen insbesondere die saubere Ausführung und die vielseitigen Nutzungsmöglichkeiten.</p>\r\n<hr>\r\n<h3>Türen, Zugang und Sicherheit</h3>\r\n<p>Ausgestattet mit <strong>Doppelflügeltüren an der Stirnseite</strong>, lässt sich der Container vollständig öffnen und komfortabel be- und entladen – auch mit Gabelstapler oder Hubwagen. Stabile Verriegelungsstangen, hochwertige Scharniere und intakte Dichtungen gewährleisten <strong>Wind- und Wasserdichtigkeit</strong>. Für zusätzliche Sicherheit können handelsübliche Schlösser oder Sicherungssysteme ergänzt werden.</p>\r\n<hr>\r\n<h3>Farbe Kobaltblau – professionell und langlebig</h3>\r\n<p>Die Lackierung in <strong>Kobaltblau</strong> verleiht dem Container ein klassisches, professionelles Erscheinungsbild. Die Farbe ist pflegeleicht, robust und im Industrie- und Logistikumfeld weit verbreitet. In Bewertungen wird Kobaltblau häufig als unempfindlich gegenüber Verschmutzungen und optisch zeitlos beschrieben.</p>\r\n<hr>\r\n<h3>Typische Einsatzbereiche</h3>\r\n<ul>\r\n \t<li>\r\n<p>Großvolumige Lagerung von Waren und Materialien</p>\r\n</li>\r\n \t<li>\r\n<p>Industrie- und Gewerbelager</p>\r\n</li>\r\n \t<li>\r\n<p>Baustellen- und Projektlager</p>\r\n</li>\r\n \t<li>\r\n<p>Logistik und Zwischenlagerung</p>\r\n</li>\r\n \t<li>\r\n<p>Landwirtschaftliche Anwendungen</p>\r\n</li>\r\n \t<li>\r\n<p>Kommunale Einrichtungen</p>\r\n</li>\r\n</ul>\r\n<p>Dank genormter ISO-Abmessungen ist der Container einfach zu transportieren und flexibel einsetzbar.</p>"
+        }
+      ],
+      "reviews": []
+    },
+    "11814": {
+      "tabs": [],
+      "reviews": [
+        {
+          "name": "Marksen Thomp",
+          "date": "2026-03-29",
+          "text": "Vielen Dank, alles ist genau wie beschrieben angekommen.",
+          "rating": 5
+        }
+      ]
+    }
+  },
+  "templates": {
+    "datenschutzrichtlinie": {
+      "titleHidden": false,
+      "fullWidth": false
+    },
+    "warenkorb": {
+      "titleHidden": false,
+      "fullWidth": true
+    },
+    "kasse": {
+      "titleHidden": false,
+      "fullWidth": true
+    },
+    "mein-konto": {
+      "titleHidden": false,
+      "fullWidth": true
+    },
+    "der-blog": {
+      "titleHidden": false,
+      "fullWidth": false
+    },
+    "wunschliste": {
+      "titleHidden": false,
+      "fullWidth": false
+    },
+    "geschaft": {
+      "titleHidden": true,
+      "fullWidth": false
+    },
+    "startseite": {
+      "titleHidden": true,
+      "fullWidth": true
+    },
+    "uber-uns": {
+      "titleHidden": true,
+      "fullWidth": true
+    },
+    "kontaktieren-sie-uns": {
+      "titleHidden": true,
+      "fullWidth": true
+    },
+    "bedingungen-fur-die-nutzung": {
+      "titleHidden": false,
+      "fullWidth": false
+    },
+    "modifizierte-container": {
+      "titleHidden": false,
+      "fullWidth": false
+    },
+    "burocontainer": {
+      "titleHidden": false,
+      "fullWidth": false
+    },
+    "grundlegender-container": {
+      "titleHidden": false,
+      "fullWidth": false
+    },
+    "see-und-lagercontainer": {
+      "titleHidden": false,
+      "fullWidth": false
+    },
+    "angebotsanfrage": {
+      "titleHidden": false,
+      "fullWidth": false
+    },
+    "reparaturen-und-wartung": {
+      "titleHidden": false,
+      "fullWidth": false
+    },
+    "richtlinien-fur-ruckerstattungen-und-rucksendungen": {
+      "titleHidden": false,
+      "fullWidth": false
+    },
+    "anfragekorb": {
+      "titleHidden": false,
+      "fullWidth": false
+    },
+    "allgemeine-geschaftsbedingungen": {
+      "titleHidden": false,
+      "fullWidth": false
+    },
+    "garantiebedingungen": {
+      "titleHidden": false,
+      "fullWidth": false
+    },
+    "geistiges-eigentum-und-urheberrechte": {
+      "titleHidden": false,
+      "fullWidth": false
+    },
+    "sicherheitspolitik": {
+      "titleHidden": false,
+      "fullWidth": false
+    },
+    "mehrwertsteuer-und-abgaben": {
+      "titleHidden": false,
+      "fullWidth": false
+    },
+    "zahlungsbedingungen": {
+      "titleHidden": false,
+      "fullWidth": false
+    },
+    "faqs": {
+      "titleHidden": false,
+      "fullWidth": false
+    },
+    "versandbedingungen": {
+      "titleHidden": false,
+      "fullWidth": false
+    },
+    "vielen-dank-fur-ihre-anfrage": {
+      "titleHidden": false,
+      "fullWidth": false
+    },
+    "impressum": {
+      "titleHidden": false,
+      "fullWidth": false
+    },
+    "obchod": {
+      "titleHidden": false,
+      "fullWidth": false
+    },
+    "kosik": {
+      "titleHidden": false,
+      "fullWidth": false
+    },
+    "pokladna": {
+      "titleHidden": false,
+      "fullWidth": false
+    },
+    "muj-ucet": {
+      "titleHidden": false,
+      "fullWidth": false
+    }
+  }
+}

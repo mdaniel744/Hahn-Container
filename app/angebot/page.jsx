@@ -1,0 +1,1 @@
+import CommercePage from '../../components/CommercePage';export const dynamic='force-dynamic';export const metadata={title:'Angebot anfordern',alternates:{canonical:'/angebot/'}};export default async function Page({searchParams}){return <CommercePage mode="quote" initial={await searchParams}/>}

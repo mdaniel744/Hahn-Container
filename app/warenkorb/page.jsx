@@ -1,0 +1,1 @@
+import CommercePage from '../../components/CommercePage';export const dynamic='force-dynamic';export const metadata={title:'Warenkorb',alternates:{canonical:'/warenkorb/'}};export default async function Page({searchParams}){return <CommercePage mode="cart" initial={await searchParams}/>}

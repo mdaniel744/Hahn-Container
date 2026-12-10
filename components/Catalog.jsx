@@ -1,0 +1,31 @@
+import { products } from '../lib/db.mjs';
+import { normalize, contact } from '../lib/shared.mjs';
+import { tileData } from '../lib/tile.mjs';
+import TitleBand from './TitleBand';
+import CatalogBrowser from './CatalogBrowser';
+import {productAttributes,tokens} from '../lib/facets.mjs';
+import ContactForm from './ContactForm';
+import Link from 'next/link';
+import design from '../data/design.json';
+
+export default function Catalog({query,category}) {
+  const all = products();
+  const base = category ? all.filter(p=>p.categories.some(c=>c.slug===category.slug)) : all;
+  const path = category ? '/product-category/'+category.slug+'/' : '/geschaft/';
+  const entries = base.map(p=>{
+    const attrs = productAttributes(p);
+    return {...tileData(p,design.products[p.id]), offer:p.regular>p.price,
+      attributes:Object.fromEntries(Object.entries(attrs).map(([key,v])=>[key,tokens(v)])),
+      search:normalize([p.name,p.sku,...p.variants.map(v=>v.sku),...Object.values(attrs),...p.categories.map(c=>c.name)].join(' '))};
+  });
+  const name = category?.name || 'Geschäft';
+  const top = all.filter(p=>design.products[p.id]?.reviews?.length);
+  return <><TitleBand catalog title={name} displayTitle={category?name:'Verfügbare Versandcontainer'} href={path} shop={!!category}/>
+    <div className="wp-catalog"><div className="wp-wrap">
+      {category?.description&&<p className="catalog-description">{category.description}</p>}
+      <CatalogBrowser entries={entries} path={path} query={query} category={category?.slug}
+        sizes={design.home.categories.filter(c=>/^\d+ft-container$/.test(c.slug)).map(c=>c.slug).sort((a,b)=>parseInt(a)-parseInt(b))}>
+          {top.length>0&&<div className="wp-top-rated"><h3>Bestbewertete Produkte</h3>{top.map(p=><Link key={p.id} href={'/product/'+p.slug+'/'}>{p.name} · ★ 5/5</Link>)}</div>}
+      </CatalogBrowser><div className="wp-shop-contact"><ContactForm title="Senden Sie uns eine E-Mail"/><section><h2>Hahn Container</h2><p>Langlebig, vielseitig, robust, wirtschaftlich und langlebig: Dies sind nur einige der Eigenschaften, die Schiffscontainer in nahezu jeder Situation so attraktiv machen.</p><h3>Kontaktieren Sie uns</h3><p><a href="tel:+4915215260636">{contact.phone}</a><br/><a href={'mailto:'+contact.email}>{contact.email}</a><br/>{contact.address}</p><Link href="/kontakt/">Haben Sie Fragen dazu, wie wir Ihrem Unternehmen helfen können?</Link></section></div>
+    </div></div></>;
+}

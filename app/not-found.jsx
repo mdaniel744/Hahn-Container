@@ -1,0 +1,1 @@
+import Link from 'next/link';export default function Missing(){return <div className="shell section"><h1>Seite nicht gefunden</h1><Link className="btn navy" href="/geschaft/">Zum Containersortiment</Link></div>}

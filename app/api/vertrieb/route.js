@@ -1,0 +1,2 @@
+import {cookies} from 'next/headers';import {same,secret,sessionValue} from '../../../lib/staff.mjs';
+export async function POST(req){const body=await req.formData();const good=same(body.get('key'),secret());if(good)(await cookies()).set('hahn_staff',sessionValue(),{httpOnly:true,sameSite:'strict',path:'/vertrieb/',maxAge:3600});return new Response(null,{status:303,headers:{Location:good?'/vertrieb/':'/vertrieb/?fehler=1'}})}

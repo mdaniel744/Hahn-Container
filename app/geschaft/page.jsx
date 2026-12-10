@@ -1,0 +1,1 @@
+import Catalog from '../../components/Catalog';export const metadata={title:'Container kaufen',alternates:{canonical:'/geschaft/'}};export default async function Page({searchParams}){return <Catalog query={await searchParams}/>}
