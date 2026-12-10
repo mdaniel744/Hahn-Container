@@ -1,4 +1,4 @@
 import Link from 'next/link';
-const origin='https://hahncontainer.de';
+import {siteUrl as origin} from '../lib/site.mjs';
 export function Structured({data}){return <script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(data).replaceAll('<','\\u003c')}}/>}
 export default function Crumbs({items}){const list=[['Startseite','/'],...items];return <><nav className="crumbs" aria-label="Brotkrumen">{list.map(([n,href],i)=><span key={href}>{i>0&&<b aria-hidden="true">/</b>}{i===list.length-1?n:<Link href={href}>{n}</Link>}</span>)}</nav><Structured data={{'@context':'https://schema.org','@type':'BreadcrumbList',itemListElement:list.map(([name,href],i)=>({'@type':'ListItem',position:i+1,name,item:origin+href}))}}/></>}

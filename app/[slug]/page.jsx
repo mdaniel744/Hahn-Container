@@ -3,11 +3,11 @@ import BuilderContent from '../../components/BuilderContent';
 import TitleBand from '../../components/TitleBand';
 import design from '../../data/design.json';
 import Link from 'next/link';import {notFound} from 'next/navigation';
-import {products,pages,findPage} from '../../lib/db.mjs';import {url} from '../../lib/shared.mjs';import {aliases} from '../../lib/paths.mjs';import Wishes from '../../components/Wishes';
+import {pages,findPage} from '../../lib/db.mjs';import {products} from '../../lib/catalog.mjs';import {url} from '../../lib/shared.mjs';import {aliases} from '../../lib/paths.mjs';import Wishes from '../../components/Wishes';
 export const dynamic='force-dynamic';
 const extra={kontakt:'Kontakt',informationen:'Informationen & Service','container-masse':'Containermaße vergleichen'};
 export async function generateMetadata({params}){const {slug}=await params,p=findPage(slug);return {title:extra[slug]||p?.seo.title||p?.name,description:p?.seo.description||undefined,alternates:{canonical:'/'+slug+'/'}}}
-function Dimensions(){let list=products().filter(p=>p.dimensions['Länge']&&p.dimensions.Breite&&p.dimensions['Höhe']).sort((a,b)=>Number(a.dimensions['Länge'])-Number(b.dimensions['Länge']));return <><p>Außenmaße der Modelle mit hinterlegten Maßangaben. Für die Anlieferung zählt zusätzlich der Platz für Lkw und Entladung.</p><div className="table-scroll"><table><thead><tr>{['Modell','Länge (cm)','Breite (cm)','Höhe (cm)'].map(n=><th key={n}>{n}</th>)}</tr></thead><tbody>{list.map(p=><tr key={p.id}><td><Link href={url(p)}>{p.name}</Link></td>{['Länge','Breite','Höhe'].map(k=><td key={k}>{p.dimensions[k]}</td>)}</tr>)}</tbody></table></div><p><Link href="/versandbedingungen/">Lieferung und Entladung planen</Link></p></>}
+async function Dimensions(){let list=(await products()).filter(p=>p.dimensions['Länge']&&p.dimensions.Breite&&p.dimensions['Höhe']).sort((a,b)=>Number(a.dimensions['Länge'])-Number(b.dimensions['Länge']));return <><p>Außenmaße der Modelle mit hinterlegten Maßangaben. Für die Anlieferung zählt zusätzlich der Platz für Lkw und Entladung.</p><div className="table-scroll"><table><thead><tr>{['Modell','Länge (cm)','Breite (cm)','Höhe (cm)'].map(n=><th key={n}>{n}</th>)}</tr></thead><tbody>{list.map(p=><tr key={p.id}><td><Link href={url(p)}>{p.name}</Link></td>{['Länge','Breite','Höhe'].map(k=><td key={k}>{p.dimensions[k]}</td>)}</tr>)}</tbody></table></div><p><Link href="/versandbedingungen/">Lieferung und Entladung planen</Link></p></>}
 const excluded=new Set(['mein-konto','der-blog','wunschliste','warenkorb','kasse','geschaft']);
 function Directory(){return <div className="directory">{pages().filter(p=>!excluded.has(p.slug)&&!aliases['/'+p.slug+'/']).map(p=><Link key={p.id} href={'/'+p.slug+'/'}>{p.name} </Link>)}<Link href="/container-masse/">Containermaße vergleichen </Link><Link href="/kontakt/">Kontakt </Link></div>}
 export default async function Page({params}){const {slug}=await params,p=findPage(slug),title=extra[slug]||p?.name;if(!title)notFound();let body;
@@ -18,7 +18,7 @@ export default async function Page({params}){const {slug}=await params,p=findPag
  case 'container-masse':body=<Dimensions/>;break;
  case 'versandbedingungen':body=<><BuilderContent blocks={design.pages[slug]}/><p><Link href="/container-masse/">Containermaße für die Anlieferung vergleichen</Link> · <Link href="/angebot/">Sonderentladung anfragen</Link></p></>;break;
  case 'mehrwertsteuer-und-abgaben':body=<><BuilderContent blocks={design.pages[slug]}/><aside className="builder-callout"><h2>Beispiel für die Standardlieferung</h2><p>1.100,00 € Warenwert netto + 370,00 € Lieferung und Entladung netto + 279,30 € MwSt. = 1.749,30 € brutto.</p></aside></>;break;
- case 'wunschliste':body=<Wishes catalog={products()}/>;break;
+ case 'wunschliste':body=<Wishes catalog={await products()}/>;break;
  case 'der-blog':body=<><h2>Nichts gefunden</h2><p>Es wurden keine Beiträge gefunden. Vielleicht hilft eine Suche, einen verwandten Beitrag zu finden.</p><form className="wp-search" action="/der-blog/"><input aria-label="Nach Beiträgen suchen" type="search" name="s" placeholder="Nach Beiträgen suchen"/><button className="wp-button">Suchen</button></form></>;break;
  default:body=design.pages[slug]?<BuilderContent blocks={design.pages[slug]}/>:<div className="prose" dangerouslySetInnerHTML={{__html:p.body}}/>
  }

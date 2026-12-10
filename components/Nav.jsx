@@ -49,7 +49,7 @@ export default function Nav({categories, catalogue}) {
     return () => {window.removeEventListener('keydown',onKey);window.removeEventListener('pointerdown',onPointer);};
   }, [panel]);
   const words = normalize(query).trim().split(/\s+/).filter(Boolean);
-  const matches = words.length ? catalogue.filter(p => words.every(w=>normalize(p.name+' '+(p.sku||'')).includes(w))).slice(0,4) : [];
+  const matches = words.length ? catalogue.filter(p => p.search && words.every(w=>normalize(p.name+' '+(p.sku||'')).includes(w))).slice(0,4) : [];
   const productPage = catalogue.some(p=>path==='/product/'+p.slug+'/' || path==='/product/'+p.slug);
   function quoteControl(className, children, label) {
     return productPage
@@ -77,9 +77,9 @@ export default function Nav({categories, catalogue}) {
     </div>
     {panel==='search'&&<section className="head-pop search-pop" aria-label="Produktsuche"><div className="wp-wrap"><Form action="/geschaft/" className="instant-search" onSubmit={close}><Search size={22}/>
       <input ref={input} name="q" type="search" autoComplete="off" value={query} onChange={e=>setQuery(e.target.value)} aria-label="Nach Produkten suchen" placeholder="Typ, Größe oder Artikelnummer suchen"/><button className="wp-button">Suchen </button></Form>
-      {words.length>0&&<div className="search-hits" aria-live="polite">{matches.length?matches.map(p=><Link key={p.id} onClick={close} href={'/product/'+p.slug+'/'}><img src={p.photo} alt=""/><span>{p.name}<small>{p.variants.length?'ab ':''}{euro(p.price)} netto</small></span></Link>):<p>Keine passenden Produkte. Versuchen Sie eine andere Größe oder Bezeichnung.</p>}</div>}</div></section>}
+      {words.length>0&&<div className="search-hits" aria-live="polite">{matches.length?matches.map(p=><Link key={p.id} onClick={close} href={'/product/'+p.slug+'/'}><img src={p.photo} alt=""/><span>{p.name}<small>{p.from!=null?'ab '+euro(p.from):euro(p.price)} netto</small></span></Link>):<p>Keine passenden Produkte. Versuchen Sie eine andere Größe oder Bezeichnung.</p>}</div>}</div></section>}
     {panel==='cart'&&<aside className="wp-mini-cart" aria-label="Warenkorbübersicht"><div className="wp-drawer-heading"><h2>Warenkorb</h2><button className="head-icon" aria-label="Schließen" onClick={close}><X/></button></div>
-      {cart.length?cart.map(line=>{const p=catalogue.find(x=>x.id===line.id);if(!p)return null;const v=p.variants.find(x=>x.id===line.variant);return <div className="wp-cart-row" key={line.id+'-'+line.variant}><img src={p.photo} alt=""/><div><Link onClick={close} href={'/product/'+p.slug+'/'}>{p.name}</Link>{v&&<small>{v.label}</small>}<small>{line.qty} × {euro(v?.price??p.price)} netto</small></div></div>}):<p>Es befinden sich keine Produkte im Warenkorb.</p>}
+      {cart.length?cart.map(line=>{const p=catalogue.find(x=>x.id===line.id);if(!p)return null;return <div className="wp-cart-row" key={line.id}><img src={p.photo} alt=""/><div><Link onClick={close} href={'/product/'+p.slug+'/'}>{p.name}</Link><small>{line.qty} × {euro(p.price)} netto</small></div></div>}):<p>Es befinden sich keine Produkte im Warenkorb.</p>}
       <Link onClick={close} className="wp-button" href={cart.length?'/warenkorb/':'/geschaft/'}>{cart.length?'Warenkorb ansehen':'Zurück zum Shop'}</Link>{cart.length>0&&<Link onClick={close} href="/kasse/">Zur Kasse</Link>}<Link onClick={close} href="/wunschliste/"><Heart size={15}/> Wunschliste</Link><Link onClick={close} href="/mein-konto/">Mein Konto</Link></aside>}
     {!['/angebot/','/kasse/','/vertrieb/'].includes(path)&&quoteControl('wp-quote-float',<><ClipboardList size={20}/>{!productPage&&enquiry.length>0&&<b>{enquiry.reduce((n,l)=>n+l.qty,0)}</b>}</>,productPage?'Angebot für diesen Container anfordern':'Anfragekorb, '+enquiry.reduce((n,l)=>n+l.qty,0)+' Stück')}
   </header>;

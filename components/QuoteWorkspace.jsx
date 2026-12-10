@@ -6,14 +6,13 @@ import Crumbs from './Crumbs';
 import {readEnquiry} from '../lib/enquiry';
 import QuotePicker from './QuotePicker';
 import {itemKey,quoteOptions,quoteSelection} from '../lib/quote-options.mjs';
-import {thumbSrc} from '../lib/pictures.mjs';
 
 export default function QuoteWorkspace({ catalog, rows, lines, change, initialDetails, children, onSubmit, busy, error }) {
   const [step, setStep] = useState(initialDetails ? 2 : 1);
   const options=useMemo(()=>quoteOptions(catalog),[catalog]);
   const optionMap=useMemo(()=>new Map(options.map(o=>[o.key,o])),[options]);
   const [draftEdits,setDraftEdits]=useState(null);
-  const draft=draftEdits ?? (rows.length ? rows.map((r,i)=>({slot:'line-'+i,choice:itemKey(r.id,r.variant),quantity:r.qty})) : [{slot:'first',choice:'',quantity:1}]);
+  const draft=draftEdits ?? (rows.length ? rows.map((r,i)=>({slot:'line-'+i,choice:itemKey(r.id),quantity:r.qty})) : [{slot:'first',choice:'',quantity:1}]);
   const selection=quoteSelection(draft,optionMap);
   function updateDraft(next) {
     setDraftEdits(next);
@@ -41,14 +40,6 @@ export default function QuoteWorkspace({ catalog, rows, lines, change, initialDe
   }
   function edit(i,patch) {
     const next=rows.map((r,j)=>j===i?{...r,...patch}:r);
-    if(patch.variant!==undefined) {
-      const other=next.findIndex((r,j)=>j!==i&&r.id===next[i].id&&r.variant===patch.variant);
-      if(other>=0) {
-        const combined=next[i].qty+next[other].qty;
-        if(combined>99)return;
-        next[other]={...next[other],qty:combined};next.splice(i,1);
-      }
-    }
     change(next);
   }
   function remove(i){
@@ -67,17 +58,17 @@ export default function QuoteWorkspace({ catalog, rows, lines, change, initialDe
         <div className="quote-section-head"><h2>Ihre Auswahl</h2>{!selection.error && total>0 && <span>{total} Stück</span>}</div>
         {current===1 && !selection.error ? <>
           {!lines.length && <p className="request-empty">Wählen Sie einen Container für Ihr Angebot.</p>}
-          <ul className="quote-lines request-preview" aria-live="polite">{lines.map(({id,variant,qty,p,v,price})=>{
-            const item=optionMap.get(itemKey(id,variant));
-            return <li key={itemKey(id,variant)}><div className="quote-line-info">
-              {p?.thumb && <img width="56" height="46" src={v?.image?thumbSrc({src:v.image}):p.thumb} alt=""/>}
+          <ul className="quote-lines request-preview" aria-live="polite">{lines.map(({id,qty,p,price})=>{
+            const item=optionMap.get(itemKey(id));
+            return <li key={itemKey(id)}><div className="quote-line-info">
+              {p?.thumb && <img width="56" height="46" src={p.thumb} alt=""/>}
               <div><strong>{qty} × {p?.name}</strong><small>{item?.color} · {euro(price)} netto / Stück</small>{item && !item.available && <small>Verfügbarkeit auf Anfrage</small>}</div>
             </div></li>;
           })}</ul>
         </> : current===1 ? <p className="request-empty">Bitte prüfen Sie Ihre Containerauswahl.</p> :
-          <ul className="quote-lines">{lines.map(({i,id,p,qty,variant,price})=><li key={id+'-'+variant+'-'+i}>
+          <ul className="quote-lines">{lines.map(({i,id,p,qty,price})=><li key={id+'-'+i}>
             <div className="quote-line-info">{p?.thumb&&<img src={p.thumb} width="56" height="46" alt=""/>}<div><strong>{p?.name||'Artikel nicht mehr im Sortiment'}</strong><small>{euro(price)} netto / Stück</small></div></div>
-            {p?.variants.length>0&&<label className="quote-variant">Ausführung<select aria-label="Variante" value={variant} onChange={e=>edit(i,{variant:Number(e.target.value)})}>{p.variants.map(u=><option key={u.id} value={u.id} disabled={rows.some((r,j)=>j!==i&&r.id===id&&r.variant===u.id&&qty+r.qty>99)}>{u.label}</option>)}</select></label>}
+            
             <div className="quantity-row"><div className="quantity-step"><button type="button" disabled={qty<=1} onClick={()=>edit(i,{qty:qty-1})} aria-label="Menge verringern"><Minus size={14}/></button><input type="number" aria-label="Menge" min={1} max={99} value={qty} onChange={e=>{const q=Number(e.target.value);if(Number.isInteger(q)&&q>=1&&q<=99)edit(i,{qty:q});}}/><button type="button" disabled={qty>=99} aria-label="Menge erhöhen" onClick={()=>edit(i,{qty:qty+1})}><Plus size={14}/></button></div><button type="button" className="remove-line" aria-label={'Artikel entfernen: '+(p?.name||'Container')} onClick={()=>remove(i)}><Trash2 size={15}/></button></div>
           </li>)}</ul>}
           {total>0 && !selection.error && <><div className="quote-estimate"><span>Warenwert netto</span><strong>{euro(net)}</strong></div><p className="quote-freight">Lieferung, Entladung und MwSt. werden im Angebot ausgewiesen.</p></>}

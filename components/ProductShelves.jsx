@@ -13,8 +13,9 @@ const selections=[
 ];
 const labels=['New','Featured','Top Sellers'];
 function ordered(catalog,ids) {
-  const orderedIds=[...new Set([...ids,...catalog.map(p=>p.id)])];
-  return orderedIds.map(id=>catalog.find(p=>p.id===id)).filter(Boolean);
+  // Curated WordPress ids, matched on the dashboard reference number; the rest follow.
+  const picked=ids.map(ref=>catalog.find(p=>p.ref===ref)).filter(Boolean);
+  return [...picked,...catalog.filter(p=>!picked.includes(p))];
 }
 
 export function ShopTile({p, wide=false}) {
@@ -33,11 +34,11 @@ export function ShopTile({p, wide=false}) {
   }
   function buy(){
     if(p.variable){router.push(url(p));return}
-    try{addItem({id:p.id,variant:0,qty:1});router.push('/kasse/')}catch(e){setError(e.message)}
+    try{addItem({id:p.id,qty:1});router.push('/kasse/')}catch(e){setError(e.message)}
   }
   const discount=p.regular>p.price?Math.round(100*(1-p.price/p.regular)):0;
   return <article className="wp-tile"><Link className="wp-tile-picture" href={url(p)} aria-label={p.name}><img src={p.photo} srcSet={p.thumb ? p.thumb+' 240w, '+p.photo+' 620w' : undefined} sizes={(wide?'(max-width:720px) 94vw, ':'(max-width:720px) 47vw, ')+'(max-width:1100px) 30vw, 355px'} alt={p.alt} loading="lazy" decoding="async"/>{discount>0&&<em>−{discount}%</em>}</Link>
-    <div className="wp-tile-info">{p.size && <small className="tile-facts">{p.size} Fuß{p.condition && " · "+p.condition.replace("Neuer (One Trip)","Neu (One Trip)").replace("Gebrauchte","Gebraucht")}</small>}<Link href={url(p)} className="wp-tile-name">{p.name}</Link>
+    <div className="wp-tile-info">{p.size && <small className="tile-facts">{p.size} Fuß{p.condition && " · "+p.condition.replace("Neuer (One Trip)","Neu (One Trip)").replace("Gebrauchte","Gebraucht")}</small>}{p.badge&&<span className="chip">{p.badge}</span>}<Link href={url(p)} className="wp-tile-name">{p.name}</Link>
       <div className="wp-tile-price">{discount>0&&<del>{euro(p.regular)}</del>} <strong>{p.variable?'ab ':''}{euro(p.price)}</strong> <small>netto</small>{p.rating>0&&<span aria-label={p.rating+' von 5 Sternen'}> ★ {p.rating}/5</span>}</div>
       <div className="wp-tile-actions"><Link href={p.variable?url(p):'/angebot/?id='+p.id+'&qty=1'}>Angebot anfordern</Link>
       <button disabled={!p.available} onClick={buy} aria-label={p.variable?'Ausführung auswählen':'In den Warenkorb'} title={p.variable?'Ausführung auswählen':'In den Warenkorb'}><ShoppingCart size={16}/></button><button onClick={wish} aria-pressed={saved} aria-label="Zur Wunschliste hinzufügen" title="Wunschliste"><Heart size={16} fill={saved?'currentColor':'none'}/></button></div>{error&&<small role="alert">{error}</small>}

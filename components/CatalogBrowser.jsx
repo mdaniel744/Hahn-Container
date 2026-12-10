@@ -34,7 +34,7 @@ export default function CatalogBrowser({entries,path,query,category,sizes,childr
   const rows=primary.filter(p=>matchesFilters(p,filters));
   if(q.sort==='asc' || q.sort==='desc') rows.sort((a,b)=>(a.price-b.price)*(q.sort==='desc'?-1:1));
   else if(q.sort==='name') rows.sort((a,b)=>a.name.localeCompare(b.name,'de'));
-  else if(!q.sort) rows.sort((a,b)=>(priority.get(a.id)??999)-(priority.get(b.id)??999));
+  else if(!q.sort) rows.sort((a,b)=>(priority.get(a.ref)??999)-(priority.get(b.ref)??999));
   const limit=[9,12,18,24].includes(Number(q.limit)) ? Number(q.limit) : 12;
   const pages=Math.max(1,Math.ceil(rows.length/limit));
   const page=Math.min(pages,Math.max(1,parseInt(q.page)||1));
