@@ -41,7 +41,7 @@ export async function POST(request) {
 <html lang="de"><head><meta charset="utf-8"><script id="hahn-consent-default">${defaultConsent}</script>
 <script type="module" id="hahn-cmp" data-cbid="${cookiebotId}" data-gtm="${gtmId}" src="/confirmation-consent.mjs"></script><meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow"><title>${heading} | Hahn Container</title>
-<link rel="icon" href="/media/brand.png"><link rel="stylesheet" href="/confirmation.css">
+<link rel="icon" href="/media/brand.png"><link rel="stylesheet" href="/confirmation.css"><link rel="stylesheet" href="/cookiebot-mobile.css">
 <script type="application/json" id="hahn-confirmation">${event}</script>
 <script>
 window.addEventListener('pageshow', function (page) {

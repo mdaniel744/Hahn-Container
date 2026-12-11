@@ -19,7 +19,8 @@ export default async function Layout({children}) {
   const listed=new Map(listings(products).map(p=>[p.id,p]));
   const catalogue=products.map(p=>{const l=listed.get(p.id);return {id:p.id,sku:p.sku,name:l?.name||p.name,slug:p.slug,price:p.price,photo:thumbSrc(p.images[0]),search:!!l,from:l?.variable?l.price:null}});
   return <html lang="de">
-    <head><script id="hahn-consent-default" dangerouslySetInnerHTML={{__html:defaultConsent}}/></head>
+    <head><script id="hahn-consent-default" dangerouslySetInnerHTML={{__html:defaultConsent}}/>
+      <link rel="stylesheet" href="/cookiebot-mobile.css"/></head>
     <body><ConsentManager/><a className="skip" href="#main">Zum Inhalt</a>
       <Nav categories={categories.map(c=>({name:c.name,slug:c.slug,thumb:thumbSrc(c.image)}))} catalogue={catalogue}/>
       <main id="main">{children}</main><StoreFooter/>
