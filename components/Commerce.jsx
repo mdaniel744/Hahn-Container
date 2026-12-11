@@ -1,5 +1,6 @@
 'use client';
-import {useEffect,useState,useRef} from 'react';import Link from 'next/link';import {useRouter} from 'next/navigation';import {Trash2} from 'lucide-react';
+import {useEffect,useState,useRef} from 'react';import Link from 'next/link';import {Trash2} from 'lucide-react';
+import {showConfirmation} from '../lib/confirmation-path.mjs';
 import {readEnquiry,saveEnquiry} from '../lib/enquiry';
 import {readCart,saveCart} from '../lib/cart';import {amounts,euro,url} from '../lib/shared.mjs';
 import QuoteWorkspace from './QuoteWorkspace';
@@ -9,7 +10,7 @@ function Address({a,set}){function field(key,title,auto,required=true,type='text
  return <><section className="address-block"><h2>Kontaktdaten</h2><div className="fields">{field('first','Vorname','given-name')}{field('last','Nachname','family-name')}{field('company','Firma (optional)','organization',false)}{field('phone','Telefon','tel',true,'tel')}{field('email','E-Mail','email',true,'email')}</div></section><section className="address-block"><h2>Lieferadresse</h2><div className="fields">{field('street','Straße','address-line1')}{field('number','Hausnummer','address-line2')}{field('postcode','Postleitzahl','postal-code')}{field('city','Ort','address-level2')}<label>Land *<select value={a.country} name="country" onChange={e=>set({...a,country:e.target.value})}><option value="DE">Deutschland</option><option value="AT">Österreich</option><option value="CH">Schweiz</option><option value="NL">Niederlande</option><option value="BE">Belgien</option><option value="FR">Frankreich</option><option value="LU">Luxemburg</option><option value="other">Anderes Land (bitte unten angeben)</option></select></label>{a.country==='other'&&field('otherCountry','Lieferland','country-name')}</div></section><section className="address-block"><h2>Zufahrt und Entladung</h2>
  <label>Lieferstelle *<select name="access" value={a.access} onChange={e=>set({...a,access:e.target.value})}><option value="standard">Festland, frei zugänglich und ebene Stellfläche</option><option value="special">Insel, schwierige Zufahrt oder Sonderentladung</option></select></label><label>Hinweise zur Anlieferung<textarea name="notes" rows="3" maxLength="1600" placeholder="Zufahrtsbreite, Stellfläche oder gewünschter Termin" value={a.notes} onChange={e=>set({...a,notes:e.target.value})}/></label></section></>}
 export default function Commerce({mode,catalog,initial={}}){
- const quote=mode==='quote',cart=mode==='cart',router=useRouter();
+ const quote=mode==='quote',cart=mode==='cart';
  const sourceId=typeof initial.id==='string'?initial.id:'';
  const sourceQty=Math.max(1,Math.min(99,Math.trunc(Number(initial.qty)||1)));
  const fromCart=initial.cart==='1';
@@ -44,8 +45,12 @@ export default function Commerce({mode,catalog,initial={}}){
  const intent=JSON.stringify(form),scope='hahn-intent-'+mode;let previous=JSON.parse(sessionStorage.getItem(scope)||'null');
  if(previous?.intent!==intent){previous={intent,key:crypto.randomUUID()};sessionStorage.setItem(scope,JSON.stringify(previous))}
  const response=await fetch('/api/vorgang/',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({...form,approval:payment==='invoice'?approval:undefined,key:previous.key})});const result=await response.json();if(!response.ok)throw Error(result.error);
- sessionStorage.setItem('hahn-last','/bestaetigung/'+result.token+'/');
- if(quote){saveEnquiry([]);sessionStorage.removeItem('hahn-quote-step')}else saveCart([]);sessionStorage.removeItem('hahn-address');sessionStorage.removeItem(scope);router.replace('/bestaetigung/'+result.token+'/');
+ try {
+   sessionStorage.setItem('hahn-last','/bestaetigung/'+result.token+'/');
+   if(quote){saveEnquiry([]);sessionStorage.removeItem('hahn-quote-step')}else saveCart([]);
+   sessionStorage.removeItem('hahn-address');sessionStorage.removeItem(scope);
+ } catch { /* Storage cleanup must not prevent confirmation of an accepted submission. */ }
+ showConfirmation(result.ref,previous.key);
  }catch(e){setError(e.message||'Bitte versuchen Sie es erneut.');setBusy(false);lock.current=false}}
  if(quote)return <QuoteWorkspace catalog={catalog} rows={rows} lines={decorated} change={change} initialDetails={Boolean(sourceId||fromCart)} busy={busy} error={error} onSubmit={send}><Address a={a} set={address}/></QuoteWorkspace>;
  if(!ready)return <p>Wird geladen …</p>;

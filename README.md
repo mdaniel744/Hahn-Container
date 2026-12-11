@@ -83,3 +83,9 @@ The extractor reads WPBakery rows and widgets, Woodmart slides and product tabs,
 The migration report lists 47 attachment IDs and five background filenames referenced by legacy page-builder content but absent from the supplied media. These include office-container gallery images. Recovering those exact images requires the originals. All 242 product gallery entries resolve.
 
 For a local test customer run `npm run customer -- create kunde@example.test` and use the generated password at `/mein-konto/`. Password reset links are delivered to the local test mailbox, available through `npm run customer -- inbox`. The production build, commerce checks and presentation checks can be run independently. Presentation checks use a separate database and port 4394 and exercise the homepage, page templates, fonts, controls and customer-account flow at desktop and mobile sizes. To save browser screenshots, set `HAHN_SCREEN_DIR` to a local directory.
+
+## Google Ads conversion destination
+
+Use the Google Ads website conversion trigger **Page load** with **URL equals** `https://hahncontainer.de/vielen-dank-fur-ihre-anfrage/` for a single combined goal. The storefront loads the Hahn Google tag `AW-16455826929` after the visitor agrees to ad measurement. Choosing this URL as an action in Google Ads is an account setting.
+
+The quote, order and contact flows post to this exact URL only after the dashboard accepts the submission. The confirmation matches the submission reference and original request key for 15 minutes. A unique SQLite record permits one conversion page per submission. Direct GET and HEAD requests redirect home. A repeated valid handoff redirects to the private receipt. The page and receipt are excluded from indexing. The confirmation queues `generate_lead` for contact and quote submissions and `purchase` for a placed order. Configuring a second primary goal for the same event would count it twice.
