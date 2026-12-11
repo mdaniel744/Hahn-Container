@@ -70,6 +70,16 @@ try {
     await choose(true,false);
     await page.waitForFunction(() => window.testGtmLoaded);
     assert.deepEqual(await updates(),consent('granted','denied'));
+    const blocked = await page.evaluate(async () => {
+      const endpoint = 'https://pagead2.googlesyndication.com/measurement/conversion';
+      const violation = new Promise(resolve => document.addEventListener('securitypolicyviolation',
+        event => resolve([event.effectiveDirective, event.blockedURI]), {once:true}));
+      await fetch(endpoint, {mode:'no-cors'}).catch(() => {});
+      return violation;
+    });
+    assert.equal(blocked[0], 'connect-src');
+    assert.equal(new URL(blocked[1]).hostname, 'pagead2.googlesyndication.com');
+    assert.ok(external.every(url => !url.includes('googlesyndication.com')));
     await choose(true,true);
     await choose(true,true);
     assert.deepEqual(await updates(),consent('granted','granted'));

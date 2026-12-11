@@ -118,10 +118,28 @@ export function watchConsent(cbid, onChoice) {
 }
 
 let activated = {statistics:false, marketing:false};
+function restrictToStatistics() {
+  if (document.getElementById('hahn-statistics-policy')) return;
+  // A linked GA4 property can attempt advertising beacons even when ad_storage is denied.
+  // Keep first-party forms, product photos, the CMP and the separately approved map usable.
+  const policy = document.createElement('meta');
+  policy.id = 'hahn-statistics-policy';
+  policy.httpEquiv = 'Content-Security-Policy';
+  const cmp = 'https://*.cookiebot.com https://*.cookiebot.eu';
+  const analytics = 'https://*.google-analytics.com https://*.analytics.google.com';
+  policy.content = [
+    `connect-src 'self' ${cmp} ${analytics}`,
+    `img-src 'self' data: blob: https://wizrktgdocaemfkzlkxp.supabase.co ${cmp} ${analytics}`,
+    `frame-src 'self' ${cmp} https://maps.google.com/maps https://www.google.com/maps/`,
+  ].join('; ');
+  document.head.append(policy);
+}
+
 export function applyConsent(gtm, choice) {
   if (restarting || !gtm || privatePath(location.pathname)) return;
   const now = currentChoice();
   if (!(choice.statistics || choice.marketing) || categories.some(k => choice[k] !== now[k])) return;
+  if (choice.statistics && !choice.marketing) restrictToStatistics();
   if (!document.getElementById('hahn-gtm')) {
     window.dataLayer.push({'gtm.start':Date.now(), event:'gtm.js'});
     const script = document.createElement('script');
