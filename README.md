@@ -86,7 +86,9 @@ For a local test customer run `npm run customer -- create kunde@example.test` an
 
 ## Cookiebot, Google Tag Manager and conversions
 
-Copy the two public variable names from `.env.example` into the existing `.env.local`. Set `NEXT_PUBLIC_COOKIEBOT_ID` to the domain group's UUID and `NEXT_PUBLIC_GTM_ID` to the published web container's `GTM-…` ID. Next.js embeds these values during the build. Rebuild and restart after changing either value. The Google Ads destination `AW-16455826929` belongs inside GTM. An empty Cookiebot ID keeps optional tracking off. An empty GTM ID keeps the measurement container off.
+Copy the two public variable names from `.env.example` into the existing `.env.local`. Set `NEXT_PUBLIC_COOKIEBOT_ID` to Hahn’s domain group UUID and `NEXT_PUBLIC_GTM_ID` to its web container `GTM-K5RJ8NVC`. Next.js embeds these values during the build. Rebuild and restart after changing either value. An empty Cookiebot ID keeps optional tracking off. An empty GTM ID keeps the measurement container off.
+
+Use a Hahn-owned Analytics web stream for `hahncontainer.de`. Before publishing any Google tag, inspect every linked destination in Tag Manager. The previously considered Ads tag routes to a separate shop’s Analytics property, so it must be excluded from this storefront. Confirm ownership of the Ads conversion destination and the Meta Pixel before enabling either in Hahn’s container.
 
 Register the production domain in Cookiebot. Configure explicit opt-in, an accessible German first layer with equally prominent accept and reject choices, and unchecked optional categories. Publish the banner, scan the public site, and review the cookie descriptions and vendors. The app loads Cookiebot manually after hydration. It initializes all four Google Consent Mode v2 signals as denied before React starts. The footer opens the same settings for withdrawal.
 
