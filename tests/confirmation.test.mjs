@@ -37,7 +37,8 @@ test('a verified order, quote or contact opens the clean destination once per sa
     assert.match(success.headers.get('x-robots-tag'), /noindex/);
     const html = await success.text();
     const event = JSON.parse(html.match(/id="hahn-confirmation">([^<]+)<\/script>/)[1]);
-    assert.ok(!html.includes('dataLayer.push('));
+    assert.ok(html.indexOf('hahn-consent-default') < html.indexOf('confirmation-consent.mjs'));
+    assert.ok(!html.includes('dataLayer.push({"event"'));
     if (kind === 'order') {
       assert.deepEqual(event, {event: 'purchase', ecommerce: {transaction_id: record.reference, value: 1749.3, currency: 'EUR'}});
     } else {

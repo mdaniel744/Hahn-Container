@@ -1,5 +1,6 @@
 import AboutPage from '../../components/AboutPage';
 import BuilderContent from '../../components/BuilderContent';
+import DepotMap from '../../components/DepotMap';
 import TitleBand from '../../components/TitleBand';
 import design from '../../data/design.json';
 import Link from 'next/link';import {notFound} from 'next/navigation';
@@ -14,7 +15,7 @@ export default async function Page({params}){const {slug}=await params,p=findPag
  if(slug==='uber-uns')return <AboutPage blocks={design.pages[slug]}/>;
  switch(slug){
  case 'informationen':body=<Directory/>;break;
- case 'kontakt':body=<BuilderContent blocks={design.pages['kontaktieren-sie-uns']}/>;break;
+ case 'kontakt':body=<><BuilderContent blocks={design.pages['kontaktieren-sie-uns']}/><DepotMap/></>;break;
  case 'container-masse':body=<Dimensions/>;break;
  case 'versandbedingungen':body=<><BuilderContent blocks={design.pages[slug]}/><p><Link href="/container-masse/">Containermaße für die Anlieferung vergleichen</Link> · <Link href="/angebot/">Sonderentladung anfragen</Link></p></>;break;
  case 'mehrwertsteuer-und-abgaben':body=<><BuilderContent blocks={design.pages[slug]}/><aside className="builder-callout"><h2>Beispiel für die Standardlieferung</h2><p>1.100,00 € Warenwert netto + 370,00 € Lieferung und Entladung netto + 279,30 € MwSt. = 1.749,30 € brutto.</p></aside></>;break;

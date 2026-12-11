@@ -1,4 +1,6 @@
 import TitleBand from '../../components/TitleBand';
+import {CookieSettings} from '../../components/ConsentManager';
+import {cookiebotId, gtmId} from '../../lib/consent-config.mjs';
 import {contact} from '../../lib/shared.mjs';
 
 export const metadata = {
@@ -13,7 +15,7 @@ export default function PrivacyPage() {
     <div className="wp-wrap wp-page-columns is-full"><article className="wp-resource">
       <p>Stand: 11. Dezember 2026</p>
       <p>Sie können unseren Katalog durchsuchen, ein Angebot anfordern, Kontakt aufnehmen und bestellen, auch wenn Sie die Anzeigenmessung ablehnen. Ihre Wahl können Sie hier und am Ende jeder Seite ändern.</p>
-      <button type="button" className="wp-button" data-hahn-privacy="">Datenschutzeinstellungen öffnen</button>
+      <CookieSettings className="wp-button"/>
 
       <h2>Wer Ihre Daten verarbeitet</h2>
       <p>Verantwortlich ist die NWO Hahn Container GmbH, {contact.address}, Deutschland. Für Datenschutzanfragen erreichen Sie uns unter <a href={'mailto:' + contact.email}>{contact.email}</a> oder telefonisch unter {contact.phone}.</p>
@@ -30,20 +32,25 @@ export default function PrivacyPage() {
         <li><strong>Warenkorb, Angebotsliste und Wunschliste.</strong> Wenn Sie Artikel hinzufügen, speichert Ihr Browser Artikelnummern und gegebenenfalls Mengen unter <code>hahn-cart</code>, <code>hahn-enquiry</code> und <code>hahn-wishes</code>. Die Listen bleiben bis zum Entfernen der Einträge oder Löschen der Websitedaten erhalten. Abgeschlossene Warenkörbe und Angebotslisten werden geleert.</li>
         <li><strong>Formulare.</strong> Lieferangaben, der Bearbeitungsschritt, ein Schutz gegen doppelte Übermittlung und der Verweis auf Ihre Bestätigung werden je nach Vorgang im Tab gespeichert. Entwürfe zu Adresse und Übermittlung werden nach erfolgreichem Abschluss entfernt. Der Sitzungsspeicher endet mit der Browsersitzung des Tabs.</li>
         <li><strong>Anmeldung.</strong> Das Cookie <code>hahn_customer</code> hält die von Ihnen gestartete Kundensitzung aufrecht. Regulär läuft die Berechtigung spätestens nach zwölf Stunden ab, bei „Angemeldet bleiben“ nach 30 Tagen. Beim Abmelden endet die Sitzung. Das separate Cookie <code>hahn_staff</code> dient nur dem internen Vertriebszugang und gilt eine Stunde.</li>
-        <li><strong>Datenschutzauswahl.</strong> Unter <code>hahn-ads-consent</code> merkt sich dieser Browser Ihre Entscheidung, die Fassung des Hinweises und den Zeitpunkt für 180 Tage. Bei Zustimmung kommt eine zufällige Nachweisnummer hinzu. Nach Ablauf oder einer wesentlichen Änderung fragen wir erneut. Sie können die Wahl auch vorher ändern.</li>
+        <li><strong>Cookie-Einstellungen.</strong> Bei aktivem Cookiebot speichert das notwendige Cookie <code>CookieConsent</code> die gewählten Kategorien. Im Dialog finden Sie die aktuelle Cookie-Liste mit Anbieter, Zweck und Laufzeit.</li>
       </ul>
 
-      <h2 id="anzeigenmessung">Freiwillige Erfolgsmessung mit Google Ads</h2>
-      <p>Wenn Sie „Messung erlauben“ wählen, laden wir das Google-Tag von Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland. Wir möchten wissen, ob Anzeigen zu Angebotsanfragen, Kontaktnachrichten oder Bestellungen führen. Das Speichern und Auslesen von Anzeigenkennungen beruht auf § 25 Abs. 1 TDDDG. Die personenbezogene Verarbeitung beruht auf Ihrer Einwilligung nach Art. 6 Abs. 1 Buchst. a DSGVO.</p>
-      <p>Google erhält bei der Messung technische Daten wie IP-Adresse, Browserdaten, Seitenaufrufe und gegebenenfalls die Kennung eines Anzeigenklicks. Eine erfolgreiche Übermittlung kann zusätzlich die Art des Vorgangs und eine Vorgangsreferenz liefern, bei einer Bestellung auch den Betrag und die Währung. Google kann Messsignale in mit dem Tag verknüpften Messdiensten verarbeiten. Die Freigabe im Shop umfasst die Speicherung zur Anzeigenmessung. Analyse-Cookies, personalisierte Werbung und die Freigabe von Kundendaten für erweiterte Conversions bleiben in den Einwilligungssignalen deaktiviert.</p>
-      <p>Für die Zuordnung eines Anzeigenklicks kann Google eigene Kennungen wie <code>_gcl_aw</code> oder <code>_gcl_au</code> auf unserer Domain verwenden. Die typische Laufzeit beträgt 90 Tage. Sie hängt von der Kennung und Ihren Browsereinstellungen ab. <a href="https://policies.google.com/technologies/cookies?hl=de">Google erklärt die einzelnen Cookie-Laufzeiten.</a></p>
-      <p>Google kann Daten auch in den USA verarbeiten. Google LLC ist nach Angaben von Google unter dem EU-US Data Privacy Framework zertifiziert. Für davon erfasste Übermittlungen gilt der Angemessenheitsbeschluss nach Art. 45 DSGVO. Google beschreibt außerdem den Einsatz von Standardvertragsklauseln für andere Übermittlungen. Auskunft über die für Ihre Daten geltenden Garantien erhalten Sie auch bei uns. <a href="https://policies.google.com/privacy/frameworks?hl=de">Googles Übermittlungsgrundlagen</a> · <a href="https://business.safety.google/privacy/?hl=de">Datennutzung durch Google bei Partnern</a></p>
-
-      <h2>Einwilligung nachweisen und widerrufen</h2>
-      <p>Zum Nachweis einer Zustimmung speichern wir nach Art. 6 Abs. 1 Buchst. c in Verbindung mit Art. 7 Abs. 1 DSGVO die zufällige Nachweisnummer, die Fassung des Hinweises und den Zeitpunkt. Bei einem mitgeteilten Widerruf vermerken wir auch dessen Zeitpunkt. Der Nachweis enthält weder Ihre Kontaktdaten noch Ihre Bestellung oder IP-Adresse. Abgelaufene Nachweise werden nach 180 Tagen beim täglichen Bereinigungslauf gelöscht.</p>
-      <p>Über „Datenschutzeinstellungen“ können Sie „Einwilligung widerrufen“ wählen. Die Messung endet für diesen Browser. Wir entfernen erreichbare Google-Messkennungen unserer Domain. Auf Speicher anderer Anbieter haben wir keinen Löschzugriff. Der Widerruf wirkt für die Zukunft. Bis dahin rechtmäßig erfolgte Verarbeitungen bleiben rechtmäßig. Wenn Sie die Websitedaten löschen oder einen anderen Browser verwenden, treffen Sie dort eine neue Wahl.</p>
-      <button type="button" className="privacy-settings" data-hahn-privacy="">Einwilligung verwalten</button>
-      <noscript><p>JavaScript ist deaktiviert. Die optionale Anzeigenmessung ist ausgeschaltet.</p></noscript>
+      <h2 id="anzeigenmessung">Einwilligung, Statistik und Marketing</h2>
+      {cookiebotId ? <p>Wir verwenden Cookiebot von Usercentrics, um Ihre Entscheidung einzuholen und nachzuweisen. Der Dienst erhält dafür Verbindungsdaten. Für den Nachweis protokolliert er nach eigenen Angaben eine gekürzte IP-Adresse, Browserkennung, Domain, Zeitpunkt und eine Kennung der Einwilligung. Nach zwölf Monaten löscht der Anbieter den individuellen Protokolleintrag. Rechtsgrundlagen sind § 25 Abs. 2 Nr. 2 TDDDG und Art. 6 Abs. 1 Buchst. c in Verbindung mit Art. 7 Abs. 1 DSGVO. <a href="https://www.cookiebot.com/en/terms-of-service/">Angaben von Cookiebot zum Einwilligungsnachweis</a></p>
+        : <p>Die optionale Statistik und das Werbetracking sind derzeit ausgeschaltet. Sie können alle Shopfunktionen nutzen.</p>}
+      {cookiebotId && gtmId && <>
+        <p>Nur wenn Sie Statistik oder Marketing erlauben, laden wir den Google Tag Manager von Google Ireland Limited (Dublin, Irland). Er steuert die für Ihre Auswahl vorgesehenen Messdienste. Die Speicherung und das Auslesen optionaler Kennungen erfolgen mit Ihrer Einwilligung nach § 25 Abs. 1 TDDDG, die Verarbeitung personenbezogener Daten nach Art. 6 Abs. 1 Buchst. a DSGVO.</p>
+        <ul>
+          <li><strong>Statistik.</strong> Google Analytics 4 kann Seitenaufrufe, technische Browserdaten und Ereignisse wie abgeschlossene Anfragen auswerten. Dabei können pseudonyme Kennungen wie <code>_ga</code> gespeichert werden. Damit sehen wir, wie Besucher den Shop nutzen. <a href="https://policies.google.com/privacy?hl=de">Datenschutz bei Google</a></li>
+          <li><strong>Marketing.</strong> Google Ads und das Meta Pixel von Meta Platforms Ireland Limited (Dublin, Irland) können Anzeigenklicks und Besuche Anfragen oder Bestellungen zuordnen und für personalisierte Werbung verwenden. Dabei können Kennungen wie <code>_gcl_aw</code> oder <code>_fbp</code>, IP-Adresse, Geräteinformationen, aufgerufene Seiten und Abschlussereignisse verarbeitet werden. Bestellereignisse können Vorgangsreferenz, Betrag und Währung enthalten. <a href="https://business.safety.google/privacy/">Datennutzung durch Google</a> · <a href="https://www.facebook.com/privacy/policy/">Datenschutz bei Meta</a></li>
+        </ul>
+        <p>Google und Meta können Daten auch in den USA verarbeiten. Informationen zu Angemessenheitsbeschlüssen und weiteren Garantien finden Sie bei den jeweiligen Anbietern. Sie können sich für Auskünfte auch an uns wenden. <a href="https://policies.google.com/privacy/frameworks?hl=de">Googles Übermittlungsgrundlagen</a> · <a href="https://www.facebook.com/legal/EU_data_transfer_addendum">Metas Datenübermittlungsbedingungen</a></p>
+      </>}
+      <p>Über „Cookie-Einstellungen“ können Sie Ihre Entscheidung jederzeit mit Wirkung für die Zukunft ändern. Eine Ablehnung oder ein Widerruf beeinträchtigt weder Angebotsanfragen noch Bestellungen. Bereits rechtmäßig erfolgte Verarbeitungen bleiben rechtmäßig.</p>
+      <CookieSettings/>
+      <noscript><p>JavaScript ist deaktiviert. Die optionalen Dienste bleiben ausgeschaltet.</p></noscript>
+      <h2 id="standortkarte">Google Maps auf der Kontaktseite</h2>
+      <p>Die Adresse können Sie unmittelbar lesen. Erst wenn Sie „Google Maps laden“ wählen, wird eine Verbindung zu Google Ireland Limited hergestellt. Google erhält unter anderem die IP-Adresse und Gerätedaten, kann Cookies nutzen und Daten in den USA verarbeiten. Diese Einwilligung für die Kartenansicht ist unabhängig von Statistik und Marketing. Rechtsgrundlagen sind § 25 Abs. 1 TDDDG und Art. 6 Abs. 1 Buchst. a DSGVO. Mit „Karte schließen“ beenden Sie die Einbindung. <a href="https://policies.google.com/privacy?hl=de">Datenschutz bei Google</a></p>
 
       <h2>Ihre Rechte und Kontakt zur Aufsicht</h2>
       <p>Sie können nach Maßgabe der Art. 15 bis 20 DSGVO Auskunft, Berichtigung, Löschung, Einschränkung und Datenübertragbarkeit verlangen. Bei einer Verarbeitung auf Grundlage berechtigter Interessen können Sie aus Gründen Ihrer besonderen Situation widersprechen (Art. 21 DSGVO). Schreiben Sie uns dafür an <a href={'mailto:' + contact.email}>{contact.email}</a>.</p>

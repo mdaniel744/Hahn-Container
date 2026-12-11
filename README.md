@@ -84,8 +84,21 @@ The migration report lists 47 attachment IDs and five background filenames refer
 
 For a local test customer run `npm run customer -- create kunde@example.test` and use the generated password at `/mein-konto/`. Password reset links are delivered to the local test mailbox, available through `npm run customer -- inbox`. The production build, commerce checks and presentation checks can be run independently. Presentation checks use a separate database and port 4394 and exercise the homepage, page templates, fonts, controls and customer-account flow at desktop and mobile sizes. To save browser screenshots, set `HAHN_SCREEN_DIR` to a local directory.
 
-## Google Ads conversion destination
+## Cookiebot, Google Tag Manager and conversions
 
-Use the Google Ads website conversion trigger **Page load** with **URL equals** `https://hahncontainer.de/vielen-dank-fur-ihre-anfrage/` for a single combined goal. The storefront loads the Hahn Google tag `AW-16455826929` after the visitor agrees to ad measurement. Choosing this URL as an action in Google Ads is an account setting.
+Copy the two public variable names from `.env.example` into the existing `.env.local`. Set `NEXT_PUBLIC_COOKIEBOT_ID` to the domain group's UUID and `NEXT_PUBLIC_GTM_ID` to the published web container's `GTM-…` ID. Next.js embeds these values during the build. Rebuild and restart after changing either value. The Google Ads destination `AW-16455826929` belongs inside GTM. An empty Cookiebot ID keeps optional tracking off. An empty GTM ID keeps the measurement container off.
+
+Register the production domain in Cookiebot. Configure explicit opt-in, an accessible German first layer with equally prominent accept and reject choices, and unchecked optional categories. Publish the banner, scan the public site, and review the cookie descriptions and vendors. The app loads Cookiebot manually after hydration. It initializes all four Google Consent Mode v2 signals as denied before React starts. The footer opens the same settings for withdrawal.
+
+In GTM, configure **Additional Consent Checks** on each tag, including any custom HTML or Meta template. Google tags can otherwise send cookieless requests. The app emits the following data-layer events after the relevant choice becomes active:
+
+| Service | Trigger for initialization | Required consent on every tag |
+| --- | --- | --- |
+| GA4 | `hahn_statistics_granted` | `analytics_storage` |
+| Google Ads, Conversion Linker and Meta Pixel | `hahn_marketing_granted` | `ad_storage`, `ad_user_data`, `ad_personalization` |
+
+Use the same checks on conversion and SPA page-view triggers. Keep Google Ads and Meta off analytics-only triggers. Keep GA4 off marketing-only triggers. Disable advertising features for analytics-only visits. Avoid unrestricted initialization, all-pages pixels, and duplicate Google or Meta snippets. Use GTM Preview and the browser network panel on a new profile to verify rejection, each category on its own, both categories, and withdrawal. The contact-page map has its own one-view opt-in.
+
+Use one primary Google Ads action per outcome. An existing page-load goal may match the exact URL `https://hahncontainer.de/vielen-dank-fur-ihre-anfrage/`; alternatively configure the corresponding conversion event in GTM. Set its destination and conversion label in the container.
 
 The quote, order and contact flows post to this exact URL only after the dashboard accepts the submission. The confirmation matches the submission reference and original request key for 15 minutes. A unique SQLite record permits one conversion page per submission. Direct GET and HEAD requests redirect home. A repeated valid handoff redirects to the private receipt. The page and receipt are excluded from indexing. The confirmation queues `generate_lead` for contact and quote submissions and `purchase` for a placed order. Configuring a second primary goal for the same event would count it twice.

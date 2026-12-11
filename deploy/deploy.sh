@@ -21,7 +21,7 @@ mkdir -p var && chmod 700 var
 node --input-type=module -e "const {secret}=await import('./lib/staff.mjs');secret()" 2>/dev/null
 
 echo "Installing dependencies..."
-npm ci
+npm ci --include=dev
 
 # Refreshes the content pages only (the SQLite "resources" table).
 # Orders, quotes, contacts, inbox and approvals are left untouched. Products come from Supabase.

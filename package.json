@@ -7,6 +7,8 @@
     "node": ">=24.0.0"
   },
   "scripts": {
+    "typecheck": "tsc --noEmit",
+    "lint": "oxlint components/ConsentManager.tsx components/DepotMap.tsx lib/consent-config.mjs public/consent-runtime.mjs public/confirmation-consent.mjs app/layout.jsx app/datenschutzrichtlinie/page.jsx app/vielen-dank-fur-ihre-anfrage/route.js",
     "dev": "next dev --webpack -H 127.0.0.1 -p 4391",
     "build": "next build --webpack",
     "start": "next start -H 127.0.0.1 -p 4391",
@@ -17,9 +19,16 @@
     "customer": "node scripts/customer.mjs"
   },
   "dependencies": {
+    "lucide-react": "0.475.0",
     "next": "16.4.6",
     "react": "19.2.6",
-    "react-dom": "19.2.6",
-    "lucide-react": "0.475.0"
+    "react-dom": "19.2.6"
+  },
+  "devDependencies": {
+    "@types/node": "20.14.10",
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
+    "oxlint": "1.97.0",
+    "typescript": "5.6.3"
   }
 }

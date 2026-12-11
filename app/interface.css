@@ -312,3 +312,6 @@ html { scroll-padding-top: 80px; }
   .wp-product-page .detail { grid-template-columns: minmax(0,1fr); }
   .form input,.form select,.form textarea,.buy input,.buy select,.catalog-query input,.dock-field input,.dock-field select,.instant-search input { font-size: 16px; }
 }
+.privacy-settings { cursor: pointer; font: inherit; color: inherit; background: transparent; border: 0; padding: .3rem; text-decoration: underline; }
+.depot-map { max-width: 48rem; margin: 2rem 0; padding: clamp(1rem, 3vw, 2rem); border: 1px solid #d9e1e6; background: #f1f4f4; }
+.depot-map iframe { display: block; border: 0; width: 100%; height: clamp(15rem, 45vh, 26rem); margin: 1rem 0; }
