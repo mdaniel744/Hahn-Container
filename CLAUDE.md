@@ -3,8 +3,7 @@
 - Source language: German only (`<html lang="de">`; `stores.enabled_locales = []`, `google_content_language = "de"`). No locale routes.
 - Catalog: read only from the Ecom King dashboard (Supabase). `lib/catalog.mjs` is the only catalog source; `data/snapshot.json` products and the SQLite `products` table are no longer used at runtime.
 - Supabase connection: `.env.local` (gitignored) holds `NEXT_PUBLIC_SUPABASE_URL`, `NEXT_PUBLIC_SUPABASE_ANON_KEY`, `NEXT_PUBLIC_STORE_ID` and `SITE_URL`. The site does not start without them. Never use a service-role key.
-- Deployment: still local (port 3208 in development); hosting on the Namecheap VPS comes next.
-- Indexing stays OFF (app/robots.js, layout `robots`, X-Robots-Tag in next.config.mjs) until the owner says to go live.
+- Production runs on the Namecheap VPS. The deployment script enables public indexing for https://hahncontainer.de at build time. Preview builds and private customer and staff routes return noindex.
 
 ## Data access
 - `lib/supabase.mjs`: `readTable(table, query)` always adds `store_id=eq.<STORE_ID>` (the anon key is shared by every store); `insertInquiry(row)` posts with `Prefer: return=minimal` and never reads back.

@@ -8,9 +8,9 @@ import {thumbSrc} from '../lib/pictures.mjs';
 import Nav from '../components/Nav';
 import StoreFooter from '../components/StoreFooter';
 import {catalog,listings} from '../lib/catalog.mjs';
-import {siteUrl} from '../lib/site.mjs';
+import {publicIndexing, siteUrl} from '../lib/site.mjs';
 
-export const metadata={metadataBase:new URL(siteUrl),title:{default:'Hahn Container | Seecontainer kaufen',template:'%s | Hahn Container'},description:'Neue und gebrauchte Seecontainer in Deutschland. Größen, Ausstattung und Preise vergleichen und passende Container anfragen.',robots:{index:false,follow:false},icons:{icon:'/media/brand.png'}};
+export const metadata={metadataBase:new URL(siteUrl),title:{default:'Hahn Container | Seecontainer kaufen',template:'%s | Hahn Container'},description:'Neue und gebrauchte Seecontainer in Deutschland. Größen, Ausstattung und Preise vergleichen und passende Container anfragen.',robots:publicIndexing ? undefined : {index:false,follow:false},icons:{icon:'/media/brand.png'}};
 export default async function Layout({children}) {
   const {products,categories}=await catalog();
   // Search hits list each family once; the mini cart needs every product a line can point to.

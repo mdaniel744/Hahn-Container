@@ -28,7 +28,7 @@ Server-side checkout reloads the selected product and variant, checks availabili
 
 SEPA test orders use the order number as the payment reference and start in awaiting-payment status. The legacy site supplies bank coordinates with a pro forma invoice. This local build uses a sandbox payment workflow. Staff can record test receipt with `npm run staff -- payment-received HC-B-...`. To test the legacy approved-business invoice option, issue a one-use approval with `npm run staff -- approve-invoice buyer@example.test`, then use that email and code at checkout. The invoice term is seven days.
 
-SQLite stores local records in `var/store.sqlite`. The local staff credential lives in `var/staff.key`. These files are generated per installation. Customers can use confirmation links without staff access. For production, Hahn must provide the bank/pro forma instructions and the sending mailbox or email provider. The existing local-only inbox captures all development notifications. Search indexing is disabled on this build.
+SQLite stores local records in `var/store.sqlite`. The local staff credential lives in `var/staff.key`. These files are generated per installation. Customers can use confirmation links without staff access. For production, Hahn must provide the bank/pro forma instructions and the sending mailbox or email provider. The existing local-only inbox captures all development notifications. Preview builds block search indexing. The VPS deployment enables indexing for the public storefront by building with SITE_URL=https://hahncontainer.de and SITE_INDEXING=true.
 
 ## Migration inventory
 

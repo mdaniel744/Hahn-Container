@@ -29,6 +29,8 @@ echo "Importing content pages..."
 npm run import
 
 echo "Building..."
+export SITE_URL=https://hahncontainer.de
+export SITE_INDEXING=true
 npm run build
 
 echo "Restarting pm2 process..."
