@@ -40,9 +40,8 @@ export async function POST(request) {
 <html lang="de"><head><meta charset="utf-8"><script defer src="/google-tag.js"></script><link rel="stylesheet" href="/google-tag.css"><meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow"><title>${heading} | Hahn Container</title>
 <link rel="icon" href="/media/brand.png"><link rel="stylesheet" href="/confirmation.css">
+<script type="application/json" id="hahn-confirmation">${event}</script>
 <script>
-window.dataLayer = window.dataLayer || [];
-window.dataLayer.push(${event});
 window.addEventListener('pageshow', function (page) {
   if (page.persisted) location.replace(${JSON.stringify(confirmation.receiptPath)});
 });
@@ -51,6 +50,6 @@ window.addEventListener('pageshow', function (page) {
 <header><a href="/" aria-label="Hahn Container – Startseite"><img src="/media/wordmark.webp" width="145" height="55" alt="Hahn Container"></a></header>
 <main><h1>${heading}</h1><p>${message}</p><p>Ihre Referenz <strong>${confirmation.reference}</strong></p>
 <nav aria-label="Nächste Schritte"><a class="receipt" href="${confirmation.receiptPath}">${receiptLabel}</a><a href="/geschaft/">Weiter zum Sortiment</a></nav></main>
-<footer><button class="privacy-settings" type="button" data-hahn-privacy>Datenschutzeinstellungen</button></footer>
+<footer><a href="/datenschutzrichtlinie/">Datenschutzerklärung</a> · <button class="privacy-settings" type="button" data-hahn-privacy>Datenschutzeinstellungen</button></footer>
 </body></html>`, {headers: {...headers, 'Content-Type': 'text/html; charset=utf-8'}});
 }
