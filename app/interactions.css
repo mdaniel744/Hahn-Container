@@ -81,7 +81,7 @@
 /* Company profile */
 .about-page { background:white; }.about-page figure { margin:0; overflow:hidden; border-radius:10px; }.about-page figure img { width:100%; height:100%; object-fit:cover; display:block; }
 .about-hero { background:#142f41; color:#fff; }.about-hero-inner { display:grid; grid-template-columns:1fr 1.12fr; gap:clamp(24px,5vw,85px); align-items:center; padding-block:clamp(24px,3.5vw,52px); }
-.about-hero nav { color:#d9e5ec; }.about-company { font:700 12px Lato,var(--body); text-transform:uppercase; letter-spacing:.08em; color:#f2bba4; margin:28px 0 5px; }
+.about-hero nav { color:#d9e5ec; }.about-company { font:700 12px Lato,var(--body); text-transform:uppercase; letter-spacing:.08em; color:var(--accent-hover); margin:28px 0 5px; }
 .about-hero h1 { color:white; font-size:clamp(40px,5vw,72px); margin:0 0 12px; }
 .about-lead { font-size:clamp(16px,1.45vw,20px); line-height:1.55; margin:0; color:#f0f4f6; }.about-hero figure { height:clamp(245px,26vw,372px); }
 .about-actions { display:flex; align-items:center; gap:17px; flex-wrap:wrap; margin-top:20px; }.about-actions a { color:white; font-weight:700; font-size:14px; }.about-actions .wp-button { background:white; color:var(--navy); border-color:white; }

@@ -74,7 +74,7 @@ export default function QuoteWorkspace({ catalog, rows, lines, change, initialDe
           {total>0 && !selection.error && <><div className="quote-estimate"><span>Warenwert netto</span><strong>{euro(net)}</strong></div><p className="quote-freight">Lieferung, Entladung und MwSt. werden im Angebot ausgewiesen.</p></>}
         {current===2 && selection.error && <p role="alert" className="error">{selection.error}</p>}
         {error&&<p role="alert" className="error">{error}</p>}
-        {current===1?<button type="button" className="btn red full" disabled={!selection.complete} onClick={()=>go(2)}>Weiter zur Lieferadresse</button>:<><button type="submit" form="angebot-details" className="btn red full" disabled={busy||!selection.complete}>{busy?'Anfrage wird gespeichert …':'Anfrage absenden'}</button><button className="edit-selection" type="button" onClick={()=>go(1)}>Containerauswahl bearbeiten</button></>}
+        {current===1?<button type="button" className="btn accent full" disabled={!selection.complete} onClick={()=>go(2)}>Weiter zur Lieferadresse</button>:<><button type="submit" form="angebot-details" className="btn accent full" disabled={busy||!selection.complete}>{busy?'Anfrage wird gespeichert …':'Anfrage absenden'}</button><button className="edit-selection" type="button" onClick={()=>go(1)}>Containerauswahl bearbeiten</button></>}
       </aside>}
     </div>
 

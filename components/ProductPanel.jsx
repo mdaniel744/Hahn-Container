@@ -2,7 +2,7 @@
 import ProductGallery from './ProductGallery';
 import Link from 'next/link';
 import Form from 'next/form';
-import {useState,useEffect} from 'react';import {useRouter} from 'next/navigation';import {ShoppingCart, Heart, Check} from 'lucide-react';import {addItem} from '../lib/cart';import {euro,url} from '../lib/shared.mjs';
+import {useState,useEffect} from 'react';import {useRouter} from 'next/navigation';import {ClipboardList, ShoppingCart, Heart, Check} from 'lucide-react';import {addItem} from '../lib/cart';import {euro,url} from '../lib/shared.mjs';
 export default function ProductPanel({p}){
  const router=useRouter();const [index,select]=useState(0),[qty,setQty]=useState(1),[error,setError]=useState(''),[saved,save]=useState(false);
  useEffect(()=>{try{save(JSON.parse(localStorage.getItem('hahn-wishes')||'[]').includes(p.id))}catch{}},[p.id]);
@@ -16,6 +16,9 @@ export default function ProductPanel({p}){
  {family&&<label>{family.axis.length===1?family.axis[0]:'Ausführung'}<select value={p.slug} onChange={e=>router.push(url({slug:e.target.value}))}>{family.options.map(o=><option key={o.slug} value={o.slug}>{o.label}</option>)}</select></label>}
  <div className="price"><strong>{euro(p.price)}</strong> netto {p.regular>p.price&&<del>{euro(p.regular)}</del>}<small>{euro(Math.round(p.price*1.19))} inkl. 19 % MwSt., zzgl. Lieferung</small></div>
  <label className="qty">Menge<input name="qty" type="number" min="1" max="99" required value={qty} onChange={e=>setQty(e.target.value===''?'':Number(e.target.value))}/></label>
- <div className="actions"><button type="submit" className="btn red">Angebot anfordern </button><button type="button" className="btn white" disabled={!p.available} onClick={buy}>In den Warenkorb <ShoppingCart size={16}/></button></div>{error&&<p role="alert">{error}</p>}
+ <div className="product-actions">
+   <button type="submit" className="btn accent"><ClipboardList size={20} aria-hidden="true"/>Angebot anfordern</button>
+   <button type="button" className="btn navy" disabled={!p.available} onClick={buy}><ShoppingCart size={20} aria-hidden="true"/>In den Warenkorb</button>
+ </div>{error&&<p role="alert">{error}</p>}
  <p className="deliveryline"><Check size={16}/> Standardlieferung in Deutschland mit Entladung</p><Link href="/versandbedingungen/">Lieferbedingungen ansehen</Link><button type="button" className="wish" onClick={wish}><Heart size={16} fill={saved?'currentColor':'none'}/>{saved?'Auf der Wunschliste':'Auf die Wunschliste'}</button></Form></div>
 }

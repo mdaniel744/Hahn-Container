@@ -2,11 +2,11 @@
 body { margin: 0; color: #122c45; background: #f1f4f4; font: 1rem/1.6 "Segoe UI", Arial, sans-serif; }
 header { background: white; border-bottom: 1px solid #d9e1e6; padding: 1rem max(1.25rem, calc((100% - 74rem) / 2)); }
 header img { display: block; object-fit: contain; }
-main { width: min(44rem, calc(100% - 2rem)); margin: clamp(2rem, 8vw, 6rem) auto; background: white; padding: clamp(1.5rem, 5vw, 3.5rem); border-top: 4px solid #bc312f; }
+main { width: min(44rem, calc(100% - 2rem)); margin: clamp(2rem, 8vw, 6rem) auto; background: white; padding: clamp(1.5rem, 5vw, 3.5rem); border-top: 4px solid #d4a72c; }
 h1 { margin: 0 0 1.25rem; font-size: clamp(1.85rem, 5vw, 2.75rem); line-height: 1.12; }
 nav { display: flex; flex-wrap: wrap; gap: 1rem 1.5rem; align-items: center; margin-top: 2rem; }
 a { color: #0e4b79; }
 .receipt { padding: .7rem 1.1rem; background: #122c45; color: white; font-weight: 600; text-decoration: none; }
-a:focus-visible { outline: 3px solid #bc312f; outline-offset: 4px; }
+a:focus-visible { outline: 3px solid #765600; outline-offset: 4px; }
 footer { margin: 1rem; text-align: center; }
 .privacy-settings { cursor: pointer; font: inherit; color: inherit; background: transparent; border: 0; text-decoration: underline; }

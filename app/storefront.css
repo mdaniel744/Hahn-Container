@@ -4,7 +4,7 @@
 @font-face{font-family:"Open Sans";src:url("/fonts/OpenSans-Italic.woff") format("woff");font-style:italic;font-display:swap}
 @font-face{font-family:Nunito;src:url("/fonts/Nunito.woff2") format("woff2");font-weight:200 900;font-display:swap}
 @font-face{font-family:Lato;src:url("/fonts/Lato-Bold.woff") format("woff");font-weight:700;font-display:swap}
-:root{--brand:#1e5080;--navy:#1e5080;--blue:#1e5080;--red:#c73b2c;--ink:#333;--muted:#606060;--pale:#fafafa;--line:#dedede;--heading:Nunito,Arial,sans-serif;--body:"Open Sans",Arial,sans-serif}
+:root{--brand:#1e5080;--navy:#1e5080;--blue:#1e5080;--ink:#333;--muted:#606060;--pale:#fafafa;--line:#dedede;--heading:Nunito,Arial,sans-serif;--body:"Open Sans",Arial,sans-serif}
 body{font:14px/1.65 var(--body);color:#545454;background:#fff}
 h1,h2,h3,h4,h5,.wp-tile-name{font-family:var(--heading);letter-spacing:normal}
 h1,h2,h3,h4{color:var(--brand)}h1,h2{font-weight:800}p{line-height:1.65}
@@ -12,9 +12,9 @@ button,input,textarea,select{font-family:inherit}a{color:var(--brand)}
 .wp-wrap,.shell{width:min(100%,1250px);margin-inline:auto;padding-inline:clamp(16px,2.8vw,36px)}
 .wp-button,.btn{border-radius:0;min-height:42px;font:700 12px/1.4 var(--body);text-transform:uppercase;text-decoration:none;padding:12px 19px}
 .wp-button{display:inline-flex;align-items:center;justify-content:center;background:var(--brand);color:white;border:1px solid var(--brand);cursor:pointer}
-.wp-button:hover,.btn.navy:hover{background:#163f65;color:white}.btn.white{color:var(--brand);border:1px solid var(--brand)}.btn.red{background:var(--red)}
+.wp-button:hover,.btn.navy:hover{background:#163f65;color:white}.btn.white{color:var(--brand);border:1px solid var(--brand)}
 .wp-header{z-index:5;background:white;border:0}
-.wp-announcement{border-bottom:1px solid #eee;min-height:40px;color:#c42729;font-size:12px;font-weight:600}
+.wp-announcement{border-bottom:1px solid #eee;min-height:40px;color:var(--accent-ink);font-size:12px;font-weight:600}
 .wp-announcement>div{padding-block:9px}
 .wp-mast{height:80px;display:grid;grid-template-columns:1fr auto 1fr;align-items:center}
 .wp-mast>.header-offer{justify-self:start}.wp-logo{display:block}.wp-logo img{display:block;object-fit:contain;width:70px;height:70px}
@@ -71,7 +71,7 @@ button,input,textarea,select{font-family:inherit}a{color:var(--brand)}
 .wp-tile{position:relative;min-width:0;background:white}.wp-tile-picture{display:block;position:relative;aspect-ratio:1.02;overflow:hidden}.wp-tile-picture img{display:block;width:100%;height:100%;object-fit:cover}.wp-tile-picture em,.wp-discount{position:absolute;top:12px;left:0;background:var(--brand);color:white;padding:3px 10px;font:700 12px/1.6 var(--body)}
 .wp-tile-info{text-align:left;padding:12px}.wp-tile-name{display:block;color:#243e55;text-decoration:none;font-size:15px;font-weight:750;line-height:1.33}
 .wp-tile-price{margin-top:5px;color:var(--brand)}.wp-tile-price small,.wp-tile-price del{color:#636363;font-size:11px}
-.wp-tile-actions{display:flex;align-items:center;gap:5px;margin-top:6px}.wp-tile-actions a{color:#973626;font-size:11px;font-weight:700}.wp-tile-actions button{display:grid;place-items:center;background:transparent;color:var(--brand);width:27px;height:30px;padding:2px}
+.wp-tile-actions{display:flex;align-items:center;gap:5px;margin-top:6px}.wp-tile-actions a{color:var(--accent-ink);font-size:11px;font-weight:700}.wp-tile-actions button{display:grid;place-items:center;background:transparent;color:var(--brand);width:27px;height:30px;padding:2px}
 .wp-sales{background:#ededed;padding-top:15px}.wp-slide-row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}.wp-slide-row .wp-tile-picture{aspect-ratio:4/3}.wp-featured>.wp-arrows{justify-content:center;gap:6px;margin-top:12px}
 .wp-sustainable>.wp-wrap{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:42px}.wp-sustainable>.wp-wrap>img{width:100%;max-width:500px;justify-self:center}
 .wp-principles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px;margin:25px 0}.wp-principles svg{width:34px;height:34px;color:var(--brand)}.wp-principles h3{font-size:18px}.wp-principles p{font-size:13px}
