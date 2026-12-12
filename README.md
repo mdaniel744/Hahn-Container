@@ -67,6 +67,12 @@ The extractor depends on the SQL table layout of this backup format. Review the 
 
 ## Verification
 
+The December 9 WordPress backup contains 34 published parent products, 198 assigned product tags and 238 distinct gallery photographs. The storefront matches tags by product or variation ID and image text by attachment identity. Dashboard products and variant prices continue to come from ECOM. Historical upload paths, including registered thumbnail sizes, redirect to the corresponding photograph. The sitemap lists full-size photos and tag archives with active products.
+
+To regenerate just the WordPress product and media metadata, run `python scripts/product_seo.py "C:\path\to\hahn-backup"`. The source text is preserved in `data/product-seo.json`. The gallery substitutes descriptive labels for filename-only titles and omits obsolete delivery and pricing boilerplate from five media descriptions.
+
+After deployment, run `python scripts/check-product-seo.py https://hahncontainer.de --check-image-files` to verify published products, canonical URLs, tag archives, structured image data, photo responses and historical redirects.
+
 ```powershell
 npm.cmd test
 node tests/links.mjs

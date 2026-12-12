@@ -139,6 +139,8 @@ for i in ('10686','10687'):
     if f in copied:shutil.copyfile(public/copied[f][1:],public/'media'/'brand.png');break
 def save(name,obj):(data/name).write_text(json.dumps(obj,ensure_ascii=False,indent=2),encoding='utf-8')
 from pagebuilder import build_design, missing_page_assets
+from product_seo import extract_product_seo
+save('product-seo.json',extract_product_seo(db,catalog))
 save('design.json',build_design(posts,pages,catalog,meta,db,asset,clean,safe_link,attachments))
 save('snapshot.json',dict(products=catalog,pages=resources))
 save('redirects.json',redirects)

@@ -114,7 +114,7 @@ function SwipePhotos({images,name,position,step,onZoom}) {
       const slot=position+offset;
       const image=images[wrap(slot,images.length)];
       return <img key={slot} className="swipe-photo" src={!onZoom && !offset ? image.src : (image.preview||image.src)}
-        alt={offset?'':image.alt||name} aria-hidden={offset?true:undefined}
+        alt={offset?'':image.alt||name} title={offset?undefined:image.title} aria-hidden={offset?true:undefined}
         draggable={false} fetchPriority={offset?'low':'high'} decoding="async" style={{'--slide-offset':(offset*100)+'%'}}/>;
     })}
     {onZoom && <span className="gallery-zoom" aria-hidden="true"><Expand size={17}/></span>}
@@ -169,10 +169,14 @@ export default function ProductGallery({images,name,index:position,select,discou
         onZoom={()=>{setZoom(true);dialog.current?.showModal();}}/>
     </div>
     {multiple && <div className="thumbs" ref={rail} role="group" aria-label="Bildauswahl">
-      {images.map((im,i)=><button type="button" key={im.id+'-'+i} onClick={()=>jump(i)} aria-label={'Bild '+(i+1)+' anzeigen'} aria-pressed={i===index}>
-        <img src={thumbSrc(im)} alt="" decoding="async" loading="lazy"/>
+      {images.map((im,i)=><button type="button" key={im.src+'-'+i} onClick={()=>jump(i)} aria-label={'Bild '+(i+1)+' anzeigen: '+(im.alt||name)} aria-pressed={i===index}>
+        <img src={thumbSrc(im)} alt="" title={im.title} decoding="async" loading="lazy"/>
       </button>)}
     </div>}
+    <details className="product-originals"><summary>{multiple?'Originalbilder und Bilddetails':'Originalbild und Bilddetails'}</summary>
+      <ol>{images.map((im,i)=><li key={im.src+'-'+i}><a href={im.src} title={im.title}>{im.alt||name}</a>
+        {im.caption&&<p>{im.caption}</p>}{im.description&&<p>{im.description}</p>}</li>)}</ol>
+    </details>
     <dialog className="gallery-dialog" ref={dialog} onClose={()=>setZoom(false)} aria-label="Produktgalerie"
       onClick={e=>{if(e.target===dialog.current)dialog.current.close();}}>
       <header><strong>{name}</strong><button type="button" aria-label="Galerie schließen" onClick={()=>dialog.current.close()}><X size={20}/></button></header>

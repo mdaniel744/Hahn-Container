@@ -189,3 +189,10 @@
 .payment-choices label:has(:checked) { border-color:var(--navy); }
 .payment .payment-choices input { width:18px; height:18px; min-height:0; flex:none; margin:0; padding:0; accent-color:var(--navy); }
 .payment-choices img { width:clamp(64px,7vw,92px); height:auto; flex:none; margin-left:auto; }
+.product-originals { grid-column: 1 / -1; font-size: .9rem; }
+.product-originals summary, .product-keywords summary { cursor: pointer; }
+.product-originals li { margin-block: .4rem; }
+.product-originals li p { margin: .25rem 0 .65rem; white-space: pre-line; }
+.product-originals a, .product-keywords a { text-decoration: underline; }
+.product-keywords { margin: 1rem 0; }
+.product-keywords ul { display: flex; flex-wrap: wrap; gap: .4rem 1rem; padding: 0; list-style: none; }
