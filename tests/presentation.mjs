@@ -44,7 +44,7 @@ try{
     assert.equal(await footer.locator('.wp-footer-logo').evaluate(el=>getComputedStyle(el).backgroundColor),'rgba(0, 0, 0, 0)');
     assert.ok(await footer.getByRole('heading',{name:'Hahn Container',exact:true}).isVisible());
     assert.ok(await footer.locator('.wp-footer-logo').evaluate(el=>el.getBoundingClientRect().width>=140));
-    assert.deepEqual(fontResults,[true,true,true,true]);assert.equal(await page.locator('.wp-mosaic a').count(),5);
+    assert.deepEqual(fontResults,[true,true,true,true]);assert.equal(await page.locator('.wp-mosaic').getByRole('link').count(),5);
     await page.locator('.port-photo img').evaluate(img=>img.decode());
     assert.ok(await page.locator('.port-photo img').evaluate(img=>img.naturalWidth>0));
     const logoWidth=await homeLogo.locator('img').evaluate(img=>img.offsetWidth);
@@ -192,13 +192,21 @@ try{
     assert.equal(await summary.getByLabel('Menge',{exact:true}).first().inputValue(),'5');
     await page.evaluate(()=>{localStorage.removeItem('hahn-enquiry');sessionStorage.removeItem('hahn-address')});
     await page.goto(base);
-    await page.getByLabel('Containergröße').selectOption('20 Fuß');
-    await page.getByLabel('Container suchen',{exact:true}).fill('IICL5');
-    const firstLoad=await page.evaluate(()=>performance.timeOrigin);
-    await page.getByRole('button',{name:'Container finden'}).click();
+    if (width === 390) {
+      assert.ok(await page.locator('.search-dock').isHidden());
+      await page.locator('.port-actions').getByRole('link', {name:'Angebot anfordern'}).click();
+      await page.waitForURL(base+'/angebot/');
+      await page.goto(base+'/geschaft/?q=IICL5&size=20+Fu%C3%9F');
+    } else {
+      await page.getByLabel('Containergröße').selectOption('20 Fuß');
+      await page.getByLabel('Container suchen',{exact:true}).fill('IICL5');
+      const firstLoad=await page.evaluate(()=>performance.timeOrigin);
+      await page.getByRole('button',{name:'Container finden'}).click();
+      await page.waitForURL(u=>u.pathname==='/geschaft/');
+      assert.equal(await page.evaluate(()=>performance.timeOrigin),firstLoad,'finder should keep the current document');
+    }
     await page.locator('.catalog-results .wp-tile').first().waitFor();
     assert.equal(await page.locator('.catalog-results .wp-tile').count(),1);
-    assert.equal(await page.evaluate(()=>performance.timeOrigin),firstLoad,'finder should keep the current document');
     await page.getByRole('link',{name:'Suche entfernen'}).click();
     await page.waitForURL(u=>!u.searchParams.get('q')&&u.searchParams.get('size')==='20 Fuß');
     assert.ok(await page.locator('.catalog-results .wp-tile').count()>1);
@@ -291,7 +299,7 @@ try{
     await page.emulateMedia({reducedMotion:'reduce'});
     await feature.getByRole('button', {name:'Diashow starten'}).waitFor();
     if(process.env.HAHN_SCREEN_DIR){fs.mkdirSync(process.env.HAHN_SCREEN_DIR,{recursive:true});await page.evaluate(()=>scrollTo(0,0));await page.screenshot({path:path.join(process.env.HAHN_SCREEN_DIR,'home-'+width+'.png')})}
-    await page.locator('.wp-mosaic a').first().click();await page.waitForURL('**/container-mit-offener-seite/');
+    await page.locator('.wp-mosaic').getByRole('link').first().click();await page.waitForURL('**/container-mit-offener-seite/');
     await page.goto(base+darkSlug);
     const surface=page.getByRole('button',{name:'Produktbild vergrößern'});
     const full=page.getByRole('dialog',{name:'Produktgalerie'});
