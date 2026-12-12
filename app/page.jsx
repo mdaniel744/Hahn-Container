@@ -1,7 +1,6 @@
 import Link from 'next/link';
 import Form from 'next/form';
 import HeroPhoto from '../components/HeroPhoto';
-import CategoryCarousel from '../components/CategoryCarousel';
 import Image from 'next/image';
 import {Search, PackageCheck, ShieldCheck, Award, Ruler, Layers3} from 'lucide-react';
 import { catalog, listings, inCategory } from '../lib/catalog.mjs';
@@ -36,9 +35,7 @@ export default async function Home() {
   const tiles = listings(list).map(p => tileData(p, design.products[p.ref]));
   // Featured categories lead the grid; with none featured, all categories show, in dashboard order.
   const featured = categories.filter(c => c.featured);
-  const grid = (featured.length ? featured : categories).map(c => ({
-    slug: c.slug, name: categoryNames[c.name] || c.name,
-    count: listings(list.filter(p => inCategory(p, c.slug))).length,
+  const grid = (featured.length ? featured : categories).map(c => ({...c,
     picture: c.image || h.categories.find(d => d.slug === c.slug)?.picture}));
   const sizes = [...new Set(list.map(p => p.size).filter(Boolean))].sort((a,b) => Number(a)-Number(b));
   const conditions = [...new Set(list.flatMap(p => (p.condition || '').split(', ')).filter(Boolean))];
@@ -65,7 +62,10 @@ export default async function Home() {
     <section className="wp-wrap wp-categories">
       <div className="category-head"><div className="wp-section-title"><h2>{title.title === 'VERSANDKONTAINER-KATEGORIEN' ? 'Versandcontainer-Kategorien' : title.title}</h2><div>{title.after_title}</div></div>
         <Link className="inline-route" href="/geschaft/">Alle Container </Link></div>
-      <CategoryCarousel categories={grid}/>
+      <div className="wp-mosaic">{grid.map(c=><Link key={c.slug} href={'/product-category/'+c.slug+'/'}>
+        <div className="category-photo">{c.picture&&<Image src={c.picture.src} alt={c.picture.alt||c.name} fill sizes="(max-width: 700px) 62vw, (max-width: 950px) 29vw, 225px"/>}</div>
+        <div className="category-label"><span>{listings(list.filter(p=>inCategory(p,c.slug))).length} Produkte</span><h3>{categoryNames[c.name] || c.name}</h3></div>
+      </Link>)}</div>
     </section>
     <section className="wp-wrap field-guide"><div><h2>{h.finder.title}</h2></div><div><p>{h.finder.body.replace('in der Suchleiste unten', 'in der Containersuche')}</p><Link href="/container-masse/" className="inline-route">Containermaße vergleichen </Link></div></section>
     <section className="home-consult"><div className="wp-wrap"><SectionTitle data={h.titles[1]}/><Link href="/angebot/" className="wp-button">Angebot anfordern </Link></div></section>
