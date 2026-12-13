@@ -20,13 +20,30 @@ test('each WordPress gallery original and registered size resolves by its exact 
   assert.equal(legacyImageFile('2025/06/unknown-10x10.jpg'), undefined);
 });
 
-test('the exact published tag relationships extend to the correct variations only', () => {
+test('existing WordPress tag relationships are preserved and missing links use real archives', () => {
   for (const [id, source] of Object.entries(archive.products)) {
     const expected = source.tags.map(slug => ({slug, name:archive.tags[slug]}));
-    assert.deepEqual(productTags(id, source.slug), expected);
+    const actual = productTags(id, source.slug);
+    if (expected.length) assert.deepEqual(actual, expected);
+    assert.ok(actual.length);
+    for (const tag of actual) assert.ok(tag.name && tag.name === archive.tags[tag.slug]);
     for (const variant of source.variations) assert.deepEqual(productTags(variant,'new-variant-slug'),expected);
   }
+  assert.deepEqual(productTags(null,'20-fu-container-kobaltblau').map(t=>t.slug),
+    ['seecontainer-20-fus','container-ral-5013','kobaltblauer-container']);
   assert.deepEqual(productTags(null,'unrelated-new-product'),[]);
+});
+
+test('ECOM image fields override legacy copy independently and retain photo details', () => {
+  const original = archive.images['10806'];
+  const src = '/media/'+original.file;
+  const fields = {title:'Blaue Containergarage', description:'Das weiße Tor sitzt im blauen Rahmen.'};
+  const image = productPhoto(src,'Weißes Tor','Garage',0,fields);
+  assert.deepEqual([image.title,image.alt,image.description],[fields.title,'Weißes Tor',fields.description]);
+  assert.deepEqual([image.width,image.caption],[original.width,original.caption]);
+  assert.deepEqual(productPhoto(src,'','Garage',0,{title:'img_1.jpg',description:'  '}),
+    productPhoto(src,'','Garage',0));
+  assert.equal(productPhoto('/new.jpg','','Garage',2,fields).description,fields.description);
 });
 
 test('media metadata follows the image identity and excludes outdated delivery terms', () => {
