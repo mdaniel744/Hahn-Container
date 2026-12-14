@@ -1,12 +1,22 @@
+@font-face { font-family: "Open Sans"; src: url(/fonts/OpenSans-Regular.woff2) format("woff2"); font-display: swap; }
+@font-face { font-family: Poppins; src: url(/fonts/Poppins-SemiBold.woff) format("woff"); font-weight: 600; font-display: swap; }
 * { box-sizing: border-box; }
-body { margin: 0; color: #122c45; background: #f1f4f4; font: 1rem/1.6 "Segoe UI", Arial, sans-serif; }
-header { background: white; border-bottom: 1px solid #d9e1e6; padding: 1rem max(1.25rem, calc((100% - 74rem) / 2)); }
+body { margin: 0; color: #122c45; background: #f1f4f4; font: 1rem/1.6 "Open Sans", Arial, sans-serif; }
+header { display: flex; justify-content: space-between; align-items: center; background: white; border-bottom: 1px solid #d9e1e6; padding: 1rem max(1.25rem, calc((100% - 74rem) / 2)); }
 header img { display: block; object-fit: contain; }
-main { width: min(44rem, calc(100% - 2rem)); margin: clamp(2rem, 8vw, 6rem) auto; background: white; padding: clamp(1.5rem, 5vw, 3.5rem); border-top: 4px solid #ffda00; }
-h1 { margin: 0 0 1.25rem; font-size: clamp(1.85rem, 5vw, 2.75rem); line-height: 1.12; }
+main { width: min(44rem, calc(100% - 2rem)); margin: clamp(1.5rem, 6vw, 4.5rem) auto; background: white; padding: clamp(1.25rem, 5vw, 3.5rem); border-top: 4px solid #ffda00; overflow-wrap: anywhere; }
+.status { display: flex; gap: .6rem; align-items: center; margin-bottom: 1.25rem; font-weight: bold; font-size: .9rem; }
+.status svg { background: #ffda00; border-radius: 50%; }
+h1 { margin: 0 0 1.25rem; font: 600 clamp(1.5rem, 6.3vw, 2.5rem)/1.2 Poppins, Arial, sans-serif; text-wrap: balance; hyphens: auto; }
+.reference { display: flex; flex-wrap: wrap; gap: .25rem 1rem; padding-block: .9rem; border-block: 1px solid #d9e1e6; }
 nav { display: flex; flex-wrap: wrap; gap: 1rem 1.5rem; align-items: center; margin-top: 2rem; }
 a { color: #0e4b79; }
-.receipt { padding: .7rem 1.1rem; background: #122c45; color: white; font-weight: 600; text-decoration: none; }
-a:focus-visible { outline: 3px solid #695900; outline-offset: 4px; }
+.receipt { padding: .8rem 1.1rem; background: #ffda00; color: #122c45; font-weight: bold; text-decoration: none; }
+.receipt:hover { background: #ffe65c; }
+:focus-visible { outline: 3px solid #695900; outline-offset: 4px; }
+@media (max-width: 34rem) {
+  nav { flex-direction: column; text-align: center; margin-top: 1.25rem; }
+  .receipt { width: 100%; }
+}
 footer { margin: 1rem; text-align: center; }
 .privacy-settings { cursor: pointer; font: inherit; color: inherit; background: transparent; border: 0; text-decoration: underline; }

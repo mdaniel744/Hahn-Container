@@ -36,6 +36,13 @@ test('a verified order, quote or contact opens the clean destination once per sa
     assert.match(success.headers.get('cache-control'), /no-store/);
     assert.match(success.headers.get('x-robots-tag'), /noindex/);
     const html = await success.text();
+    const cookie = success.headers.get('set-cookie');
+    assert.match(cookie, /Path=\/vielen-dank-fur-ihre-anfrage\/; Max-Age=900; HttpOnly; SameSite=Strict; Secure/);
+    assert.match(html, /history\.replaceState\(null, '', "\/vielen-dank-fur-ihre-anfrage\/"\)/);
+    const refreshed = GET(new Request(origin + confirmationPath, {headers:{cookie:cookie.split(';')[0]}}));
+    assert.equal(refreshed.status, 303);
+    assert.equal(refreshed.headers.get('location'), '/bestaetigung/' + record.token + '/');
+    assert.equal(await refreshed.text(), '');
     const event = JSON.parse(html.match(/id="hahn-confirmation">([^<]+)<\/script>/)[1]);
     assert.ok(html.indexOf('hahn-consent-default') < html.indexOf('confirmation-consent.mjs'));
     assert.ok(!html.includes('dataLayer.push({"event"'));
@@ -52,7 +59,10 @@ test('a verified order, quote or contact opens the clean destination once per sa
 
 test('direct visits, preflight lookups, forged, expired and unconfirmed submissions cannot count', async () => {
   const valid = saved('quote');
-  const rejected = [GET(), HEAD(), await visit({...valid, requestKey: randomUUID()}),
+  const rejected = [GET(), HEAD(),
+    GET(new Request(origin + confirmationPath, {headers:{cookie:'hahn_receipt=../../'}})),
+    GET(new Request(origin + confirmationPath, {headers:{cookie:'hahn_receipt='+valid.token,'sec-fetch-site':'cross-site'}})),
+    await visit({...valid, requestKey: randomUUID()}),
     await visit(valid, 'https://elsewhere.example'), await visit(saved('order', 'syncing')),
     await visit(saved('contact', 'received', new Date(Date.now() - 16 * 60 * 1000)))];
   for (const response of rejected) {

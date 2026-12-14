@@ -13,7 +13,7 @@ export default function PrivacyPage() {
   return <div className="wp-page-surface">
     <TitleBand title="Datenschutzerklärung" href="/datenschutzrichtlinie/"/>
     <div className="wp-wrap wp-page-columns is-full"><article className="wp-resource">
-      <p>Stand: 11. Dezember 2026</p>
+      <p>Stand: 14. Dezember 2026</p>
       <p>Sie können unseren Katalog durchsuchen, ein Angebot anfordern, Kontakt aufnehmen und bestellen, auch wenn Sie die Anzeigenmessung ablehnen. Ihre Wahl können Sie hier und am Ende jeder Seite ändern.</p>
       <CookieSettings className="wp-button"/>
 
@@ -30,7 +30,7 @@ export default function PrivacyPage() {
       <p>Für ausdrücklich gewünschte Shopfunktionen gilt § 25 Abs. 2 Nr. 2 TDDDG. Je nach Funktion nutzen wir Cookies, den dauerhaften Browserspeicher (Local Storage) und den Speicher des geöffneten Tabs (Session Storage).</p>
       <ul>
         <li><strong>Warenkorb, Angebotsliste und Wunschliste.</strong> Wenn Sie Artikel hinzufügen, speichert Ihr Browser Artikelnummern und gegebenenfalls Mengen unter <code>hahn-cart</code>, <code>hahn-enquiry</code> und <code>hahn-wishes</code>. Die Listen bleiben bis zum Entfernen der Einträge oder Löschen der Websitedaten erhalten. Abgeschlossene Warenkörbe und Angebotslisten werden geleert.</li>
-        <li><strong>Formulare.</strong> Lieferangaben, der Bearbeitungsschritt, ein Schutz gegen doppelte Übermittlung und der Verweis auf Ihre Bestätigung werden je nach Vorgang im Tab gespeichert. Entwürfe zu Adresse und Übermittlung werden nach erfolgreichem Abschluss entfernt. Der Sitzungsspeicher endet mit der Browsersitzung des Tabs.</li>
+        <li><strong>Formulare.</strong> Lieferangaben, der Bearbeitungsschritt, ein Schutz gegen doppelte Übermittlung und der Verweis auf Ihre Bestätigung werden je nach Vorgang im Tab gespeichert. Entwürfe zu Adresse und Übermittlung werden nach erfolgreichem Abschluss entfernt. Der Sitzungsspeicher endet mit der Browsersitzung des Tabs. Damit Sie beim Neuladen der Dankeseite Ihre letzte Bestätigung aufrufen können, speichern wir dort für 15 Minuten das Cookie <code>hahn_receipt</code>.</li>
         <li><strong>Anmeldung.</strong> Das Cookie <code>hahn_customer</code> hält die von Ihnen gestartete Kundensitzung aufrecht. Regulär läuft die Berechtigung spätestens nach zwölf Stunden ab, bei „Angemeldet bleiben“ nach 30 Tagen. Beim Abmelden endet die Sitzung. Das separate Cookie <code>hahn_staff</code> dient nur dem internen Vertriebszugang und gilt eine Stunde.</li>
         <li><strong>Cookie-Einstellungen.</strong> Bei aktivem Cookiebot speichert das notwendige Cookie <code>CookieConsent</code> die gewählten Kategorien. Im Dialog finden Sie die aktuelle Cookie-Liste mit Anbieter, Zweck und Laufzeit.</li>
       </ul>
@@ -42,7 +42,7 @@ export default function PrivacyPage() {
         <p>Nur wenn Sie Statistik oder Marketing erlauben, laden wir den Google Tag Manager von Google Ireland Limited (Dublin, Irland). Er steuert die für Ihre Auswahl vorgesehenen Messdienste. Die Speicherung und das Auslesen optionaler Kennungen erfolgen mit Ihrer Einwilligung nach § 25 Abs. 1 TDDDG, die Verarbeitung personenbezogener Daten nach Art. 6 Abs. 1 Buchst. a DSGVO.</p>
         <ul>
           <li><strong>Statistik.</strong> Google Analytics 4 kann Seitenaufrufe, technische Browserdaten und Ereignisse wie abgeschlossene Anfragen auswerten. Dabei können pseudonyme Kennungen wie <code>_ga</code> gespeichert werden. Damit sehen wir, wie Besucher den Shop nutzen. <a href="https://policies.google.com/privacy?hl=de">Datenschutz bei Google</a></li>
-          <li><strong>Marketing.</strong> Wenn Sie Statistik und Marketing erlauben, messen wir mit Google Analytics und Google Ads, ob ein Anzeigenklick zu einer Anfrage oder Bestellung führt. Bei einer Anfrage erfassen wir, welches Formular erfolgreich abgesendet wurde. Bei einer Bestellung erfassen wir die Vorgangsreferenz, den Betrag und die Währung. Google kann dabei Klickkennungen, IP-Adresse, Geräteinformationen und die aufgerufene Seite verarbeiten. Die Anzeigenpersonalisierung über die Verknüpfung mit Google Analytics ist ausgeschaltet. <a href="https://business.safety.google/privacy/">Datennutzung durch Google</a></li>
+          <li><strong>Marketing.</strong> Wenn Sie Marketing erlauben, messen wir mit Google Ads, ob ein Anzeigenklick zu einer erfolgreichen Kontaktaufnahme, Angebotsanfrage oder Bestellung führt. Dazu erfassen wir den Aufruf der Dankeseite. Google kann Klickkennungen, IP-Adresse, Geräteinformationen und die aufgerufene Seite verarbeiten und Kennungen in Cookies wie <code>_gcl_au</code> speichern. Wenn Sie zusätzlich Statistik erlauben, übermitteln wir über Google Analytics auch die Art der Anfrage oder bei Bestellungen die Vorgangsreferenz, den Betrag und die Währung. Die Anzeigenpersonalisierung über die Verknüpfung mit Google Analytics ist ausgeschaltet. <a href="https://business.safety.google/privacy/">Datennutzung durch Google</a></li>
         </ul>
         <p>Google kann Daten auch in den USA verarbeiten. Informationen zu den Grundlagen für internationale Datenübermittlungen und den eingesetzten Garantien finden Sie bei Google. Sie können sich für Auskünfte auch an uns wenden. <a href="https://policies.google.com/privacy/frameworks?hl=de">Googles Übermittlungsgrundlagen</a></p>
       </>}

@@ -118,6 +118,20 @@ export function watchConsent(cbid, onChoice) {
 }
 
 let activated = {statistics:false, marketing:false};
+// The Ads account also has a Google tag linked to another shop. Route only
+// this page view to Ads through Hahn's GTM, never initialize the shared tag.
+function sendAdsPageView(gtm, confirmation) {
+  if (gtm !== 'GTM-K5RJ8NVC' || location.origin !== 'https://hahncontainer.de') return;
+  const thanks = '/vielen-dank-fur-ihre-anfrage/';
+  if (location.pathname.startsWith(thanks) && (location.pathname !== thanks || !confirmation)) return;
+  window.gtag('event', 'page_view', {
+    send_to:'AW-16455826929',
+    allow_enhanced_conversions:false,
+    allow_google_signals:false,
+    allow_ad_personalization_signals:false,
+  });
+}
+
 function restrictToStatistics() {
   if (document.getElementById('hahn-statistics-policy')) return;
   // A linked GA4 property can attempt advertising beacons even when ad_storage is denied.
@@ -151,8 +165,9 @@ export function applyConsent(gtm, choice) {
   for (const category of categories) {
     if (choice[category] && !activated[category]) window.dataLayer.push({event:'hahn_' + category + '_granted'});
   }
-  activated = choice;
   const confirmation = document.getElementById('hahn-confirmation');
+  if (choice.marketing && !activated.marketing) sendAdsPageView(gtm, confirmation);
+  activated = choice;
   if (confirmation) {
     window.dataLayer.push(JSON.parse(confirmation.textContent));
     confirmation.remove();
