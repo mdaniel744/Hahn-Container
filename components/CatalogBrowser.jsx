@@ -10,7 +10,7 @@ import FilterPanel from './FilterPanel';
 
 const popular = [10420,11156,10743,10724,10711,11819,11814,11810,11804,11794,11789,11779];
 const priority = new Map(popular.map((id,i)=>[id,i]));
-const labels = {q:'Suche',min:'Netto ab',max:'Netto bis',stock:'Auf Lager',offer:'Nur Angebote',...Object.fromEntries(facets)};
+const labels = {q:'Suche',min:'Netto ab',max:'Netto bis',stock:'Online bestellbar',offer:'Nur Angebote',...Object.fromEntries(facets)};
 
 function subscribe(listener) {
   window.addEventListener('popstate',listener);
@@ -42,7 +42,10 @@ export default function CatalogBrowser({entries,path,query,category,sizes,childr
   function href(changes,source=q) {
     const url=new URLSearchParams(source);
     if(!('page' in changes))url.delete('page');
-    for(const [key,value] of Object.entries(changes)) value ? url.set(key,value) : url.delete(key);
+    for(const [key,value] of Object.entries(changes)) {
+      if(value) url.set(key,value);
+      else url.delete(key);
+    }
     return path+(url.size?'?'+url:'');
   }
   function navigate(url) {
@@ -82,7 +85,7 @@ export default function CatalogBrowser({entries,path,query,category,sizes,childr
       {facets.slice(0,4).map(([k,l])=>facet(k,l))}
       {otherFacets.length>0 && <details className="facet-more" open={q.height||q.floor||q.cert?true:undefined}><summary>Weitere Merkmale</summary><div>{otherFacets}</div></details>}
       <details className="facet-more" open={q.min||q.max?true:undefined}><summary>Nettopreis</summary><div className="facet-prices">{[['min','Von (€)'],['max','Bis (€)']].map(([k,l])=><label key={k}>{l}<input key={q[k]||''} type="number" step=".01" min="0" name={k} defaultValue={q[k]}/></label>)}<button type="submit">Preis anwenden</button></div></details>
-      <div className="facet-flags">{[['stock','Auf Lager'],['offer','Nur Angebote']].map(([k,l])=><label key={k}><input type="checkbox" name={k} value="1" checked={!!q[k]} onChange={e=>change(k,e.target.checked?'1':'')}/>{l}</label>)}</div>
+      <div className="facet-flags">{[['stock','Online bestellbar'],['offer','Nur Angebote']].map(([k,l])=><label key={k}><input type="checkbox" name={k} value="1" checked={!!q[k]} onChange={e=>change(k,e.target.checked?'1':'')}/>{l}</label>)}</div>
       <label className="facet-select">Sortieren<select name="sort" value={q.sort||''} onChange={e=>change('sort',e.target.value)}><option value="">Nach Beliebtheit</option><option value="new">Neueste zuerst</option><option value="asc">Preis aufsteigend</option><option value="desc">Preis absteigend</option><option value="name">Name A–Z</option></select></label>
       <label className="facet-select">Anzeigen<select name="limit" value={limit} onChange={e=>change('limit',e.target.value)}>{[9,12,18,24].map(n=><option key={n}>{n}</option>)}</select></label>
       <noscript><button type="submit">Filter anwenden</button></noscript>

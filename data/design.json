@@ -7,22 +7,22 @@
     },
     "titles": [
       {
-        "title": "VERSANDKONTAINER-KATEGORIEN",
-        "after_title": "Durchsuchen Sie unsere Liste der verfügbaren Versandcontainer-Kategorien."
+        "title": "Container nach Typ",
+        "after_title": "Vergleichen Sie Modelle für Transport, Lagerung und Arbeit."
       },
       {
-        "title": "Kaufen Sie neue und gebrauchte Container in Deutschland.",
-        "subtitle": "Alle Ihre Containerbedürfnisse an einem Ort",
-        "after_title": "Innerhalb weniger Wochen bauen wir Ihre maßgeschneiderte Immobilie - funktional, architektonisch und perfekt auf Ihre Bedürfnisse zugeschnitten. Ob prestigeträchtige Modulbauweise oder effizient geplante Hallenlösung: Wir verbinden Qualität, Schnelligkeit und modernes Design zu einem stimmigen Gesamtkonzept."
+        "title": "Neue und gebrauchte Container online kaufen",
+        "subtitle": "Hahn Container",
+        "after_title": "Sie bestellen bei Hahn Container. Wir beschaffen das gewünschte Modell über unsere Lieferpartner und stimmen die Lieferung mit Ihnen ab. Wir betreiben kein eigenes Lager oder Depot."
       },
       {
-        "title": "Container zum Verkaufen",
-        "subtitle": "Containeranwendungen nach Branchen",
-        "after_title": "Der Versandcontainer, der ursprünglich für den weltweiten Transport entwickelt wurde, hat sich zu einer der vielseitigsten Erfindungen der Neuzeit entwickelt. Hier finden Sie einige der beliebtesten gekauften Container..."
+        "title": "Container im Überblick",
+        "subtitle": "Modelle für Ihren Einsatz",
+        "after_title": "Vergleichen Sie Größe, Ausstattung und Zustand. Für ein individuelles Angebot geben Sie bitte auch den Lieferort an."
       },
       {
-        "title": "Treffen Sie eine wirtschaftliche und nachhaltige Wahl: Kaufen Sie einen zuverlässigen, einsatzbereiten Gebrauchtcontainer.",
-        "after_title": "Wir kümmern uns nicht nur um unsere Kunden, sondern auch um den Planeten. Bei Hahn Container ist es unsere Hauptaufgabe, unseren Kunden eine reibungslose Containerbestellung zu ermöglichen. Dabei legen wir großen Wert auf Nachhaltigkeit. Deshalb haben wir folgende Nachhaltigkeitsprinzipien entwickelt, die wir gerne mit Ihnen teilen möchten. Im Folgenden finden Sie die Maßnahmen, die wir ergreifen, um sicherzustellen, dass Sie bekommen, was Sie suchen."
+        "title": "So kommt der Container zu Ihnen",
+        "after_title": "Hahn Container ist Ihr Ansprechpartner für die Auswahl, die Bestellung und die Lieferung."
       }
     ],
     "categories": [
@@ -74,8 +74,8 @@
     ],
     "finder": {
       "label": "Finden Sie den richtigen Container!",
-      "title": "Seecontainer, Kühlcontainer oder Bürocontainer – finden Sie die optimale Lösung, schnell und deutschlandweit geliefert",
-      "body": "Suchen Sie die ideale Lagerlösung für Ihr Unternehmen oder Ihren Privatbedarf? Wir bieten Ihnen die perfekte Auswahl an Versandcontainern, Bürocontainern und Kühlcontainern aller Größen und Typen. Wir legen Wert auf transparente Preise und schnelle Lieferung. Suchen Sie einfach in der Suchleiste unten nach dem gewünschten Containertyp."
+      "title": "Seecontainer, Kühlcontainer oder Bürocontainer finden",
+      "body": "Suchen Sie nach Bauart oder Größe. Die Verfügbarkeit der gewünschten Ausführung prüfen wir bei unseren Lieferpartnern."
     },
     "banners": [
       {
@@ -103,16 +103,16 @@
     ],
     "principles": [
       {
-        "title": "1.Eine Lösung bereitstellen",
-        "body": "Lösungen für Logistikausrüstung bereitstellen, Werte schaffen."
+        "title": "1. Modell auswählen",
+        "body": "Wählen Sie Größe und Ausführung im Shop oder fragen Sie ein Angebot an."
       },
       {
-        "title": "2. Kontrolle der Qualität",
-        "body": "Doppelte Qualitätskontrolle durch die Fabrik und durch Dritte"
+        "title": "2. Container beschaffen",
+        "body": "Nach Ihrer Bestellung beziehen wir den Container von einem unserer Lieferpartner."
       },
       {
-        "title": "3. Ein Zertifikat bereitstellen",
-        "body": "Versandcontainer mit den Zertifikaten CCS, BV, LR, DNVGL bereitstellen."
+        "title": "3. Lieferung abstimmen",
+        "body": "Wir klären mit Ihnen den Termin, die Zufahrt und die Entladung am Zielort."
       }
     ],
     "sustainabilityPhoto": {
@@ -167,7 +167,7 @@
                 "children": [
                   {
                     "kind": "text",
-                    "html": "Bei Fragen oder Anliegen zu diesen Versandbedingungen kontaktieren Sie uns bitte:\n<ul>\n \t<li><strong>E-Mail</strong>: contact@hahncontainer.de</li>\n \t<li><strong>Telefon</strong>: +49 152 152 60636</li>\n \t<li><strong>Adresse</strong>: Tappenstr. 18, 38640 Goslar</li>\n</ul>\nÖffnungszeiten:\nMo – Do: 6:00-19:00 Uhr,\nFreitag: von 6 bis 18:00 Uhr,\nSamstag : 10h-15h,"
+                    "html": "So erreichen Sie uns\n<ul>\n \t<li><strong>E-Mail</strong>: contact@hahncontainer.de</li>\n \t<li><strong>Telefon</strong>: +49 152 152 60636</li>\n \t<li><strong>Kontaktadresse</strong>: Tappenstr. 18, 38640 Goslar</li>\n</ul>\nServicezeiten:\nMontag bis Donnerstag 6–19 Uhr\nFreitag 6–18 Uhr\nSamstag 10–15 Uhr"
                   }
                 ]
               }
@@ -187,7 +187,8 @@
               {
                 "kind": "title",
                 "title": "Über uns",
-                "after": "Wir legen Wert auf einen freundlichen, lokalen Service für unsere Kunden und bieten ihnen gleichzeitig Zugang zu Containern im In- und Ausland. Unser Ziel ist es, Ihnen Qualitätscontainer zu möglichst günstigen Preisen anzubieten. Was zeichnet Hahn Container aus? Wir pflegen langjährige Geschäftsbeziehungen zu den weltweit größten Reedereien und Leasinggesellschaften und haben dadurch Zugriff auf Lagerbestände weltweit! Die Kombination aus internationaler Reichweite, lokalem Service und einem bundesweiten Vertriebsnetz sorgt dafür, dass unsere Kunden immer wieder zu uns zurückkehren."
+                "after": "Hahn Container ist ein Onlinehandel für neue und gebrauchte Container. Bei uns können Sie Angebote anfordern und direkt online bestellen. Wir begleiten Sie von der Auswahl bis zur Lieferung.",
+                "story": "Wir beziehen die Container nach Ihrer Bestellung von unseren Lieferpartnern. Diese halten die Container an ihren Standorten bereit. Hahn Container betreibt kein eigenes Lager und kein eigenes Depot. An unserer Kontaktadresse in Goslar sind keine Besichtigungen oder Abholungen möglich."
               }
             ]
           },
@@ -252,14 +253,14 @@
             "children": [
               {
                 "kind": "title",
-                "title": "Unser Hauptziel ist es, den richtigen Container für Ihr Projekt zu bekommen."
+                "title": "Welcher Container passt zu Ihrem Vorhaben?"
               },
               {
                 "kind": "group",
                 "children": [
                   {
                     "kind": "text",
-                    "html": "Unser Geschäft umfasst hauptsächlich fünf Bereiche: Trockenfrachtcontainer, Kühlcontainer, Tankcontainer, modulare Container, Containerteile und Zubehör. Kurz gesagt: Wir liefern alle Arten von Containern und Teilen. Wir fertigen auch maßgeschneiderte Container.\nHahn Container hat über die Jahre stets höchste Integrität bewahrt, um langfristige Kundenbeziehungen aufzubauen und zu stärken – egal ob kleine oder große Unternehmen. Wir setzen alles daran, die Zufriedenheit unserer Kunden mit unseren Produkten und Dienstleistungen zu gewährleisten. Deshalb sind wir stolz darauf, als erstes und einziges Unternehmen eine 3-jährige Reparatur- oder Ersatzgarantie auf alle defekten, nicht wasserdichten Stahlcontainer anbieten zu können, egal ob neu oder gebraucht."
+                    "html": "Für eine Empfehlung brauchen wir den Einsatzzweck, die gewünschte Größe und den Lieferort. Wenn Sie eine bestimmte Farbe, Ausstattung oder einen festen Termin benötigen, geben Sie das bitte schon bei Ihrer Anfrage an. Wir klären die Möglichkeiten mit unseren Lieferpartnern."
                   }
                 ]
               },
@@ -279,11 +280,11 @@
             "children": [
               {
                 "kind": "info",
-                "title": "Containerumzug",
+                "title": "Modell auswählen",
                 "children": [
                   {
                     "kind": "text",
-                    "html": "Vom Kauf bis zur Umsiedlung oder zum Umzug - wir kümmern uns darum."
+                    "html": "Vergleichen Sie Bauarten, Maße und Zustände in unserem Onlineshop."
                   }
                 ]
               }
@@ -295,11 +296,11 @@
             "children": [
               {
                 "kind": "info",
-                "title": "Onsite- und Offsite-Änderungen",
+                "title": "Angebot anfordern",
                 "children": [
                   {
                     "kind": "text",
-                    "html": "Die Qualität der Verarbeitung und der Konstruktion garantiert eine lange Lebensdauer."
+                    "html": "Wir prüfen, welche Ausführungen unsere Lieferpartner anbieten können, und erstellen Ihr Angebot."
                   }
                 ]
               }
@@ -311,11 +312,11 @@
             "children": [
               {
                 "kind": "info",
-                "title": "Wettbewerbsfähige und gleichwertige Preise",
+                "title": "Lieferung abstimmen",
                 "children": [
                   {
                     "kind": "text",
-                    "html": "Direkt kaufen und landesweit vergleichen. Wir richten uns nach den Preisen."
+                    "html": "Nach der Bestellung koordinieren wir den Transport vom Lieferpartner zu Ihrer Lieferadresse."
                   }
                 ]
               }
@@ -331,11 +332,11 @@
             "children": [
               {
                 "kind": "callout",
-                "title": "Haben Sie eine Frage? Kontaktieren Sie unseren Spezialisten",
+                "title": "Kontakt zum Kundenservice",
                 "children": [
                   {
                     "kind": "text",
-                    "html": "<h2>Bei Fragen oder Anliegen zu diesen Versandbedingungen kontaktieren Sie uns bitte:</h2>\n<ul>\n \t<li><strong>E-Mail</strong>: contact@hahncontainer.de</li>\n \t<li><strong>Telefon</strong>: +49 152 152 60636</li>\n \t<li><strong>Adresse</strong>: Tappenstr. 18, 38640 Goslar</li>\n</ul>\nÖffnungszeiten:\nMo – Do: 6:00-19:00 Uhr,\nFreitag: von 6 bis 18:00 Uhr,\nSamstag : 10h-15h,"
+                    "html": "<h2>So erreichen Sie uns</h2>\n<ul>\n \t<li><strong>E-Mail</strong>: contact@hahncontainer.de</li>\n \t<li><strong>Telefon</strong>: +49 152 152 60636</li>\n \t<li><strong>Kontaktadresse</strong>: Tappenstr. 18, 38640 Goslar</li>\n</ul>\nServicezeiten:\nMontag bis Donnerstag 6–19 Uhr\nFreitag 6–18 Uhr\nSamstag 10–15 Uhr"
                   }
                 ]
               }
@@ -356,7 +357,7 @@
                 "children": [
                   {
                     "kind": "text",
-                    "html": "<h3><strong>KONTAKTIEREN SIE UNS</strong></h3>\nWir legen Wert auf optimale Kundenzufriedenheit. Kontaktieren Sie unseren kompetenten Kundenservice gerne über die oben genannten Kontaktdaten oder füllen Sie das untenstehende Kontaktformular aus. Ihr Feedback ist uns sehr wichtig. Wir antworten Ihnen innerhalb von 48 Stunden."
+                    "html": "<h2>Kontaktieren Sie uns</h2><p>Sie haben Fragen zu einem Container oder zu Ihrer Bestellung? Schreiben Sie uns über das Formular oder rufen Sie uns an. Bei Fragen zu einer Lieferung geben Sie bitte die Bestellnummer an.</p>"
                   }
                 ]
               }
@@ -383,8 +384,8 @@
               {
                 "kind": "title",
                 "title": "HAHN CONTAINER",
-                "before": "BESTER PREIS",
-                "after": "Langlebig, vielseitig, robust, wirtschaftlich und langlebig: Dies sind nur einige der Eigenschaften, die Schiffscontainer in nahezu jeder Situation so attraktiv machen."
+                "before": "ONLINEHANDEL",
+                "after": "Wir verkaufen online und beschaffen Container auf Bestellung über unsere Lieferpartner. In Goslar betreiben wir weder ein Lager noch eine Verkaufsfläche."
               },
               {
                 "kind": "row",
@@ -394,14 +395,14 @@
                     "children": [
                       {
                         "kind": "title",
-                        "title": "Goslar"
+                        "title": "Kundenservice"
                       },
                       {
                         "kind": "group",
                         "children": [
                           {
                             "kind": "text",
-                            "html": "<h3><strong>Mo - Do:</strong> 6:00-19:00 Uhr, <strong>Freitag</strong>: von 6 bis 18:00 Uhr,</h3>\n<h3>Samstag : 10h-15h</h3>"
+                            "html": "Montag bis Donnerstag 6–19 Uhr<br>Freitag 6–18 Uhr<br>Samstag 10–15 Uhr"
                           }
                         ]
                       },
@@ -410,7 +411,7 @@
                         "children": [
                           {
                             "kind": "text",
-                            "html": "Telefonnummer: +49 152 152 60636\nEmail Addresse: contact@hahncontainer.de\nAddresse: Tappenstr. 18, 38640 Goslar"
+                            "html": "Telefon +49 152 152 60636<br>E-Mail contact@hahncontainer.de<br>Kontaktadresse Tappenstr. 18, 38640 Goslar"
                           }
                         ]
                       }
@@ -474,7 +475,7 @@
                 "children": [
                   {
                     "kind": "text",
-                    "html": "Bei Fragen oder Anliegen zu diesen Versandbedingungen kontaktieren Sie uns bitte:\n<ul>\n \t<li><strong>E-Mail</strong>: contact@hahncontainer.de</li>\n \t<li><strong>Telefon</strong>: +49 152 152 60636</li>\n \t<li><strong>Adresse</strong>: Tappenstr. 18, 38640 Goslar</li>\n</ul>\nÖffnungszeiten:\nMo – Do: 6:00-19:00 Uhr,\nFreitag: von 6 bis 18:00 Uhr,\nSamstag : 10h-15h,"
+                    "html": "So erreichen Sie uns\n<ul>\n \t<li><strong>E-Mail</strong>: contact@hahncontainer.de</li>\n \t<li><strong>Telefon</strong>: +49 152 152 60636</li>\n \t<li><strong>Kontaktadresse</strong>: Tappenstr. 18, 38640 Goslar</li>\n</ul>\nServicezeiten:\nMontag bis Donnerstag 6–19 Uhr\nFreitag 6–18 Uhr\nSamstag 10–15 Uhr"
                   }
                 ]
               }
@@ -495,7 +496,7 @@
                 "children": [
                   {
                     "kind": "text",
-                    "html": "Es kann gut sein, dass unser aktuelles Containerangebot nicht genau Ihren Anforderungen entspricht. Deshalb ist Hahn Container GmbH auf Containermodifikationen spezialisiert, die stets auf die spezifischen Bedürfnisse jedes Kunden zugeschnitten sind.</p>\n<h2>Personalized Container</h2>\n<p>Durch die Modifizierung von Containern können wir Container herstellen, die genau der Anwendung entsprechen, die Ihnen vorschwebt. Unser Team stellt maßgeschneiderte Versandcontainer für alle möglichen Zwecke her, von einem Sicherheitskäfig bis hin zu einem Pop-up-Restaurant. Unsere Spezialisten modifizieren die Container nach Ihren Wünschen.</p>\n<h2>Häufige Änderungen an Containern</h2>\n<p>Hier sind einige Beispiele für die häufigsten Änderungen an Containern :</p>\n<ul>\n<li>Container mit seitlichen Öffnungen</li>\n<li>Container mit Seitentüren</li>\n<li>Container mit Fenstern oder Läden</li>\n<li>Container mit einer Tür an der Schmalseite</li>\n<li>Container mit Strom, Beleuchtung oder Heizung</li>\n<li>Isolierte Container</li>\n<li>Container mit personalisierten Farben und Signaturen</li>\n</ul>\n<p>Eine seitliche Öffnung in Ihrem Seecontainer ist eine willkommene Änderung, wenn Sie ihn als Lagereinheit verwenden. Eine seitliche Öffnung erleichtert es, sperrige Güter in den Container zu bringen. Ein isolierter Versandcontainer ist eine der am häufigsten gewünschten Modifikationen.</p>\n<p>Bei Hahn Container bauen wir Ihren Container zu einem isolierten Versandcontainer um, was für die zu lagernden Güter von Vorteil ist. Selbstverständlich ist ein isolierter Versandcontainer auch für Containerhäuser sinnvoll. Dies sind gängige Containerumbauten. Wir können den Container auch optisch an Ihren Markenstil anpassen, zum Beispiel durch Lackierung in Ihren Firmenfarben oder Anbringen eines (Firmen-)Logos an der Außenseite."
+                    "html": "Sie benötigen einen Container mit zusätzlichen Türen, Fenstern oder einer bestimmten Lackierung? Beschreiben Sie uns den Einsatzzweck und die gewünschte Ausstattung. Wir fragen bei unseren Lieferpartnern an, welche Ausführungen möglich sind."
                   }
                 ]
               }
@@ -531,7 +532,7 @@
                 "children": [
                   {
                     "kind": "text",
-                    "html": "</p>\n<h2>Interessieren Sie sich für die Änderungen an Versandbehältern?</h2>\n<p>Änderungen an Versandcontainern sind immer das Ergebnis von Maßarbeit. Auf der Grundlage Ihrer Anforderungen macht sich unser Team von Technikern an die Arbeit, um einen Container mit den gewünschten Eigenschaften zu erstellen. Alle Mitarbeiter verfügen über die erforderlichen Qualifikationen und Zertifizierungen, um die Container so zu modifizieren, dass sie alle Wünsche unserer Kunden erfüllen. Sind Sie auf der Suche nach einem Versandcontainer für einen bestimmten Zweck oder nach einem maßgeschneiderten Container? Kontaktieren Sie uns, um die Möglichkeiten zu besprechen."
+                    "html": "<h2>Eine Sonderausführung anfragen</h2><p>Geben Sie Größe, Stückzahl, Lieferort und gewünschten Termin an. Bei einem Umbau sind auch die Maße und die Position von Öffnungen wichtig. Wir klären Ausführung, Preis und Lieferzeit mit unseren Partnern und erstellen Ihnen ein Angebot.</p>"
                   }
                 ]
               }
@@ -795,7 +796,7 @@
                 "children": [
                   {
                     "kind": "text",
-                    "html": "</p>\n<h2>Hochwertige Bürocontainer: Die Vorteile auf einen Blick</h2>\n<p>Unsere hochwertigen Bürocontainer bieten nicht nur eine hervorragende Qualität, sondern auch eine Fülle weiterer Vorteile, die Ihrem Unternehmen helfen, effizient zu arbeiten. Hier sind die wichtigsten Gründe, warum unsere Bürocontainer die ideale Lösung für moderne Arbeitsumgebungen sind.</p>\n<h3>Geschwindigkeit</h3>\n<p>Die kurzfristige Verfügbarkeit und der einfache Aufbau unserer Bürocontainer ermöglichen es Ihnen, in kürzester Zeit produktive Arbeitsbereiche zu schaffen. Sie müssen keine langen Bauzeiten einplanen; Sie können sofort mit der Arbeit beginnen. Unsere Container sind schlüsselfertig und einsatzbereit - und das alles zu einem festen Termin.</p>\n<h3>Flexibilität der Ausstattung</h3>\n<p>Ob für kurzfristige Projekte, temporäre Büros oder eine langfristige Lösung - Sie können die Module je nach Bedarf umgestalten und erweitern. Mit einer Vielzahl von Konfigurationsoptionen, wie verschiedenen Fassaden, Bodenbelägen und Fenstergrößen, bieten Ihnen unsere Bürocontainer maximale Flexibilität und eine individuelle Arbeitsumgebung.</p>\n<h3>Rentabilität</h3>\n<p>Unsere Bürocontainer bieten Ihnen eine kostengünstige Alternative zu herkömmlichen Bürogebäuden, ohne Kompromisse bei der Qualität einzugehen. Durch die modulare Bauweise sparen Sie nicht nur bei den Baukosten, sondern auch bei den Betriebskosten. Denn Containerlösungen sind in der Regel energieeffizienter und wartungsärmer.</p>\n<h3>Skalierbarkeit</h3>\n<p>Unsere Bürocontainer basieren auf einem modularen Bausystem, das jederzeit erweitert werden kann. Wenn Ihr Unternehmen wächst und zusätzliche Arbeitsplätze oder Platz benötigt, können Sie ganz einfach weitere Module hinzufügen. Die Integration zusätzlicher Bürocontainer in Ihre bestehende Struktur ist einfach und direkt, so dass Sie Ihren Büroraum jederzeit erweitern können, ohne den laufenden Betrieb zu stören.</p>\n<p>"
+                    "html": "</p>\n<h2>Hochwertige Bürocontainer: Die Vorteile auf einen Blick</h2>\n<p>Unsere hochwertigen Bürocontainer bieten nicht nur eine hervorragende Qualität, sondern auch eine Fülle weiterer Vorteile, die Ihrem Unternehmen helfen, effizient zu arbeiten. Hier sind die wichtigsten Gründe, warum unsere Bürocontainer die ideale Lösung für moderne Arbeitsumgebungen sind.</p>\n<h3>Lieferung planen</h3>\n<p>Die Lieferzeit richtet sich nach Ausstattung und Verfügbarkeit beim Lieferpartner. Teilen Sie uns Ihren Wunschtermin mit, damit wir die passende Ausführung anfragen können.</p>\n<h3>Flexibilität der Ausstattung</h3>\n<p>Ob für kurzfristige Projekte, temporäre Büros oder eine langfristige Lösung - Sie können die Module je nach Bedarf umgestalten und erweitern. Mit einer Vielzahl von Konfigurationsoptionen, wie verschiedenen Fassaden, Bodenbelägen und Fenstergrößen, bieten Ihnen unsere Bürocontainer maximale Flexibilität und eine individuelle Arbeitsumgebung.</p>\n<h3>Rentabilität</h3>\n<p>Unsere Bürocontainer bieten Ihnen eine kostengünstige Alternative zu herkömmlichen Bürogebäuden, ohne Kompromisse bei der Qualität einzugehen. Durch die modulare Bauweise sparen Sie nicht nur bei den Baukosten, sondern auch bei den Betriebskosten. Denn Containerlösungen sind in der Regel energieeffizienter und wartungsärmer.</p>\n<h3>Skalierbarkeit</h3>\n<p>Unsere Bürocontainer basieren auf einem modularen Bausystem, das jederzeit erweitert werden kann. Wenn Ihr Unternehmen wächst und zusätzliche Arbeitsplätze oder Platz benötigt, können Sie ganz einfach weitere Module hinzufügen. Die Integration zusätzlicher Bürocontainer in Ihre bestehende Struktur ist einfach und direkt, so dass Sie Ihren Büroraum jederzeit erweitern können, ohne den laufenden Betrieb zu stören.</p>\n<p>"
                   }
                 ]
               }
@@ -837,7 +838,7 @@
             "children": [
               {
                 "kind": "button",
-                "title": "Containerlager",
+                "title": "Container online ansehen",
                 "href": "/geschaft/"
               }
             ]
@@ -982,7 +983,7 @@
                 "children": [
                   {
                     "kind": "text",
-                    "html": "Hahn Container GmbH sind in verschiedenen Größen erhältlich und gelten als besonders robust und sicher. Mit Diebstahlsicherungen oder zusätzlichen Elektroanschlüssen lassen sich die Raumlösungen an jeden Einsatzzweck anpassen."
+                    "html": "See- und Lagercontainer gibt es in verschiedenen Größen und Ausführungen. Für die Auswahl sind neben der Stellfläche auch Türbreite, Innenhöhe und der Zugang für die Entladung wichtig. Wir prüfen bei unseren Lieferpartnern, welche Modelle zu Ihren Anforderungen passen."
                   }
                 ]
               }
@@ -1032,7 +1033,7 @@
                 "children": [
                   {
                     "kind": "text",
-                    "html": "</p>\n<h3>Rentabilität</h3>\n<h3>Schnelle Lieferung</h3>\n<p>Unsere Systemmodule überzeugen durch flexible Einsatzmöglichkeiten und kurzfristige Verfügbarkeit. Größen von 7 bis 2.000 m² ermöglichen eine vielseitige Nutzung und vielfältige Gestaltungsmöglichkeiten. Die Flächen lassen sich individuell an Ihre persönlichen Wünsche und Anforderungen anpassen und sind sofort einsatzbereit. Ob Langzeit-, Mittelzeit- oder Kurzzeitmiete – Grundriss, Außengestaltung und Energieeffizienz werden individuell an Ihre Bedürfnisse angepasst."
+                    "html": "<h3>Größe und Lieferung planen</h3><p>Wie viel Platz haben Sie am Zielort? Teilen Sie uns die gewünschte Größe und die Lieferadresse mit. Wir klären die Verfügbarkeit und den Liefertermin mit dem jeweiligen Lieferpartner.</p>"
                   }
                 ]
               }
@@ -1051,7 +1052,7 @@
                 "children": [
                   {
                     "kind": "text",
-                    "html": "</p>\n<h2>Unsere<br>\nREFERENZEN</h2>\n<p>"
+                    "html": "<h2>Beispiele für die Nutzung von Containern</h2>"
                   }
                 ]
               }
@@ -1193,7 +1194,7 @@
                 "children": [
                   {
                     "kind": "text",
-                    "html": "</p>\n<h2>Bei Fragen oder Anliegen zu diesen Versandbedingungen kontaktieren Sie uns bitte:</h2>\n<ul>\n<li><strong>E-Mail</strong>: contact@hahncontainer.de</li>\n<li><strong>Telefon</strong>: +49 152 152 60636</li>\n<li><strong>Adresse</strong>: Tappenstr. 18, 38640 Goslar</li>\n</ul>\n<p>"
+                    "html": "</p>\n<h2>So erreichen Sie uns</h2>\n<ul>\n<li><strong>E-Mail</strong>: contact@hahncontainer.de</li>\n<li><strong>Telefon</strong>: +49 152 152 60636</li>\n<li><strong>Kontaktadresse</strong>: Tappenstr. 18, 38640 Goslar</li>\n</ul>\n<p>"
                   }
                 ]
               }
@@ -1233,17 +1234,17 @@
                 "children": [
                   {
                     "kind": "text",
-                    "html": "Hahn Container GmbH bietet Ihnen umfassende Serviceleistungen rund um die Reparatur und Wartung Ihrer Kühlcontainer. Hochqualifizierte Kältetechniker beheben Defekte und führen fachgerechte Inspektionen Ihrer Kühlcontainer durch.</p>\n<p>Unser Hauptsitz befindet sich im Lager Oudalle, wir bieten unsere Kühlcontainer-Reparaturen jedoch in ganz Deutschland und Europa an. Ersatzteile können sogar weltweit versendet werden."
+                    "html": "Bei Fragen zu einem Kühlcontainer aus unserem Onlineshop wenden Sie sich bitte mit Ihrer Bestellnummer an uns. Wir klären mit Ihnen die nächsten Schritte. Hahn Container betreibt keine eigene Werkstatt. Bitte bringen Sie keine Container oder Teile an unsere Kontaktadresse in Goslar."
                   }
                 ]
               },
               {
                 "kind": "banner",
-                "title": "Reparatur- und Wartungsservice für Ihre Kältemaschinen",
+                "title": "Störung melden",
                 "children": [
                   {
                     "kind": "text",
-                    "html": "Wir prüfen, ob Ihre Kühlcontainer ordnungsgemäß funktionieren. Kontaktieren Sie uns und nutzen Sie den Reefer-Service."
+                    "html": "Nennen Sie uns das Modell, den aktuellen Standort des Containers und die angezeigte Fehlermeldung. Fotos vom Typenschild und der Anzeige helfen uns bei der Zuordnung."
                   }
                 ]
               }
@@ -1266,7 +1267,7 @@
                 "children": [
                   {
                     "kind": "text",
-                    "html": "</p>\n<h2>Reparieren Sie Ihre Kühlcontainer</h2>\nDie Reparatur eines Kühlcontainers kann durch einen Ausfall der Einheit oder z. B. durch einen defekten Kompressor erklärt werden.Wenn es offensichtliche Ausfälle gibt oder ein Alarm mit einem Fehlercode ausgelöst wird, muss Ihr Kühlcontainer möglicherweise repariert werden. Unser Team wird nach der Ursache des Problems suchen und die Reparaturarbeiten schnell und fachgerecht durchführen.\n<p>Reparatur von Kompressoren und Kühlaggregaten</p>\n<p>Wir reparieren Ihre alten Kompressoren und Kühlaggregate, unabhängig von der Marke.<br>\nFalls nötig, tauschen wir die Einheiten in unserem Lager im Hafen oder auf dem Gelände des Kunden aus.</p>\n<h3>Auswechseln der Kühleinheit</h3>\n<p>Wenn Ihre Kühleinheit nicht mehr oder nur mit hohen Kosten repariert werden kann, ist es sinnvoll, sie zu ersetzen.</p>\n<p>Vor allem, wenn Ihr Kühlgerät ansonsten in gutem Zustand ist, lohnt es sich, es durch ein neues zu ersetzen. In einem speziellen Verfahren ersetzen wir Ihr altes Kühlgerät durch ein vollständig überholtes und voll funktionsfähiges Gerät.</p>\n<p>Nous faisons appel à des marques réputées telles que Carrier, Mitsubishi, Daikin et Thermo King. Nous nous chargeons de l&#x27;élimination de l&#x27;ancien appareil."
+                    "html": "<h2>Reparatur und Garantie</h2><p>Arbeiten an der Kühleinheit gehören in die Hände eines Kältefachbetriebs. Bei einem möglichen Garantiefall melden Sie sich bitte zunächst bei uns. Welche Angaben wir dafür benötigen, finden Sie in den <a href=\"/garantiebedingungen/\">Garantiebedingungen</a>.</p>"
                   }
                 ]
               },
@@ -1291,7 +1292,7 @@
                 "children": [
                   {
                     "kind": "text",
-                    "html": "</p>\n<h2>Bei Fragen oder Anliegen zu diesen Versandbedingungen kontaktieren Sie uns bitte:</h2>\n<ul>\n<li><strong>E-Mail</strong>: contact@hahncontainer.de</li>\n<li><strong>Telefon</strong>: +49 152 152 60636</li>\n<li><strong>Adresse</strong>: Tappenstr. 18, 38640 Goslar</li>\n</ul>\n<p>"
+                    "html": "</p>\n<h2>So erreichen Sie uns</h2>\n<ul>\n<li><strong>E-Mail</strong>: contact@hahncontainer.de</li>\n<li><strong>Telefon</strong>: +49 152 152 60636</li>\n<li><strong>Kontaktadresse</strong>: Tappenstr. 18, 38640 Goslar</li>\n</ul>\n<p>"
                   }
                 ]
               }
@@ -1455,7 +1456,7 @@
                 "children": [
                   {
                     "kind": "text",
-                    "html": "Bei Fragen oder Anliegen zu diesen Versandbedingungen kontaktieren Sie uns bitte:\n<ul>\n \t<li><strong>E-Mail</strong>: contact@hahncontainer.de</li>\n \t<li><strong>Telefon</strong>: +49 152 152 60636</li>\n \t<li><strong>Adresse</strong>: Tappenstr. 18, 38640 Goslar</li>\n</ul>\nÖffnungszeiten:\nMo – Do: 6:00-19:00 Uhr,\nFreitag: von 6 bis 18:00 Uhr,\nSamstag : 10h-15h,"
+                    "html": "So erreichen Sie uns\n<ul>\n \t<li><strong>E-Mail</strong>: contact@hahncontainer.de</li>\n \t<li><strong>Telefon</strong>: +49 152 152 60636</li>\n \t<li><strong>Kontaktadresse</strong>: Tappenstr. 18, 38640 Goslar</li>\n</ul>\nServicezeiten:\nMontag bis Donnerstag 6–19 Uhr\nFreitag 6–18 Uhr\nSamstag 10–15 Uhr"
                   }
                 ]
               }
@@ -1525,7 +1526,7 @@
                 "children": [
                   {
                     "kind": "text",
-                    "html": "<h3><b>4. So machen Sie einen Garantieanspruch geltend</b></h3>\n<p>Kontaktieren Sie uns per E-Mail oder Telefon mit folgenden Angaben:</p>\n<ul>\n \t<li>Bestell- oder Rechnungsnummer</li>\n \t<li>Beschreibung des Problems (ggf. mit Fotos/Videos)</li>\n \t<li>Datum des Auftretens</li>\n</ul>\n<p><b>Wir prüfen den Fall und entscheiden:</b><b></b></p>\n<ul>\n \t<li>Reparatur vor Ort</li>\n \t<li>Austausch der Ware</li>\n \t<li>Teilweise Rückerstattung</li>\n</ul>\n<p><b>Umsetzung:</b><b></b></p>\n<ul>\n \t<li>Reparatur durch unser Technikerteam oder Partner</li>\n \t<li>Ersatzteile oder Austausch werden schnellstmöglich geliefert</li>\n \t<li>Bei irreparablen Mängeln: Gutschrift oder Rücknahme nach Absprache</li>\n</ul>"
+                    "html": "<h3><b>4. So machen Sie einen Garantieanspruch geltend</b></h3>\n<p>Kontaktieren Sie uns per E-Mail oder Telefon mit folgenden Angaben:</p>\n<ul>\n \t<li>Bestell- oder Rechnungsnummer</li>\n \t<li>Beschreibung des Problems (ggf. mit Fotos/Videos)</li>\n \t<li>Datum des Auftretens</li>\n</ul>\n<p><b>Wir prüfen den Fall und entscheiden:</b><b></b></p>\n<ul>\n \t<li>Reparatur vor Ort</li>\n \t<li>Austausch der Ware</li>\n \t<li>Teilweise Rückerstattung</li>\n</ul>\n<p><b>Umsetzung:</b><b></b></p>\n<ul>\n \t<li>Abstimmung der Reparatur mit Ihnen und einem Fachbetrieb</li>\n \t<li>Ersatzteile oder Austausch werden schnellstmöglich geliefert</li>\n \t<li>Bei irreparablen Mängeln: Gutschrift oder Rücknahme nach Absprache</li>\n</ul>"
                   }
                 ]
               },
@@ -1571,7 +1572,7 @@
                 "children": [
                   {
                     "kind": "text",
-                    "html": "Bei Fragen oder Anliegen zu diesen Versandbedingungen kontaktieren Sie uns bitte:\n<ul>\n \t<li><strong>E-Mail</strong>: contact@hahncontainer.de</li>\n \t<li><strong>Telefon</strong>: +49 152 152 60636</li>\n \t<li><strong>Adresse</strong>: Tappenstr. 18, 38640 Goslar</li>\n</ul>\nÖffnungszeiten:\nMo – Do: 6:00-19:00 Uhr,\nFreitag: von 6 bis 18:00 Uhr,\nSamstag : 10h-15h,"
+                    "html": "So erreichen Sie uns\n<ul>\n \t<li><strong>E-Mail</strong>: contact@hahncontainer.de</li>\n \t<li><strong>Telefon</strong>: +49 152 152 60636</li>\n \t<li><strong>Kontaktadresse</strong>: Tappenstr. 18, 38640 Goslar</li>\n</ul>\nServicezeiten:\nMontag bis Donnerstag 6–19 Uhr\nFreitag 6–18 Uhr\nSamstag 10–15 Uhr"
                   }
                 ]
               }
@@ -1647,7 +1648,7 @@
                 "children": [
                   {
                     "kind": "text",
-                    "html": "Bei Fragen oder Anliegen zu diesen Versandbedingungen kontaktieren Sie uns bitte:\n<ul>\n \t<li><strong>E-Mail</strong>: contact@hahncontainer.de</li>\n \t<li><strong>Telefon</strong>: +49 152 152 60636</li>\n \t<li><strong>Adresse</strong>: Tappenstr. 18, 38640 Goslar</li>\n</ul>\nÖffnungszeiten:\nMo – Do: 6:00-19:00 Uhr,\nFreitag: von 6 bis 18:00 Uhr,\nSamstag : 10h-15h,"
+                    "html": "So erreichen Sie uns\n<ul>\n \t<li><strong>E-Mail</strong>: contact@hahncontainer.de</li>\n \t<li><strong>Telefon</strong>: +49 152 152 60636</li>\n \t<li><strong>Kontaktadresse</strong>: Tappenstr. 18, 38640 Goslar</li>\n</ul>\nServicezeiten:\nMontag bis Donnerstag 6–19 Uhr\nFreitag 6–18 Uhr\nSamstag 10–15 Uhr"
                   }
                 ]
               }
@@ -1733,7 +1734,7 @@
                 "children": [
                   {
                     "kind": "text",
-                    "html": "Bei Fragen oder Anliegen zu diesen Versandbedingungen kontaktieren Sie uns bitte:\n<ul>\n \t<li><strong>📧 E-Mail</strong>: <a href=\"mailto:contact@hahncontainer.de\">contact@hahncontainer.de</a></li>\n \t<li><strong>📱Telefon</strong>: +49 152 152 60636</li>\n \t<li><strong>📍Adresse</strong>: Tappenstr. 18, 38640 Goslar</li>\n</ul>\nÖffnungszeiten:\nMo – Do: 6:00-19:00 Uhr,\nFreitag: von 6 bis 18:00 Uhr,\nSamstag : 10h-15h,"
+                    "html": "So erreichen Sie uns\n<ul>\n \t<li><strong>📧 E-Mail</strong>: <a href=\"mailto:contact@hahncontainer.de\">contact@hahncontainer.de</a></li>\n \t<li><strong>📱Telefon</strong>: +49 152 152 60636</li>\n \t<li><strong>📍Adresse</strong>: Tappenstr. 18, 38640 Goslar</li>\n</ul>\nServicezeiten:\nMontag bis Donnerstag 6–19 Uhr\nFreitag 6–18 Uhr\nSamstag 10–15 Uhr"
                   }
                 ]
               }
@@ -1829,7 +1830,7 @@
                 "children": [
                   {
                     "kind": "text",
-                    "html": "Bei Fragen oder Anliegen zu diesen Versandbedingungen kontaktieren Sie uns bitte:\n<ul>\n \t<li><strong>E-Mail</strong>: contact@hahncontainer.de</li>\n \t<li><strong>Telefon</strong>: +49 152 152 60636</li>\n \t<li><strong>Adresse</strong>: Tappenstr. 18, 38640 Goslar</li>\n</ul>\nÖffnungszeiten:\nMo – Do: 6:00-19:00 Uhr,\nFreitag: von 6 bis 18:00 Uhr,\nSamstag : 10h-15h,"
+                    "html": "So erreichen Sie uns\n<ul>\n \t<li><strong>E-Mail</strong>: contact@hahncontainer.de</li>\n \t<li><strong>Telefon</strong>: +49 152 152 60636</li>\n \t<li><strong>Kontaktadresse</strong>: Tappenstr. 18, 38640 Goslar</li>\n</ul>\nServicezeiten:\nMontag bis Donnerstag 6–19 Uhr\nFreitag 6–18 Uhr\nSamstag 10–15 Uhr"
                   }
                 ]
               }
@@ -1905,7 +1906,7 @@
                 "children": [
                   {
                     "kind": "text",
-                    "html": "Bei Fragen oder Anliegen zu diesen Versandbedingungen kontaktieren Sie uns bitte:\n<ul>\n \t<li><strong>E-Mail</strong>: contact@hahncontainer.de</li>\n \t<li><strong>Telefon</strong>: +49 152 152 60636</li>\n \t<li><strong>Adresse</strong>: Tappenstr. 18, 38640 Goslar</li>\n</ul>\nÖffnungszeiten:\nMo – Do: 6:00-19:00 Uhr,\nFreitag: von 6 bis 18:00 Uhr,\nSamstag : 10h-15h,"
+                    "html": "So erreichen Sie uns\n<ul>\n \t<li><strong>E-Mail</strong>: contact@hahncontainer.de</li>\n \t<li><strong>Telefon</strong>: +49 152 152 60636</li>\n \t<li><strong>Kontaktadresse</strong>: Tappenstr. 18, 38640 Goslar</li>\n</ul>\nServicezeiten:\nMontag bis Donnerstag 6–19 Uhr\nFreitag 6–18 Uhr\nSamstag 10–15 Uhr"
                   }
                 ]
               }
@@ -1931,11 +1932,11 @@
                 "children": [
                   {
                     "kind": "disclosure",
-                    "title": "Wann kann ich mit der Lieferung meines Containers rechnen?",
+                    "title": "Woher kommt mein Container?",
                     "children": [
                       {
                         "kind": "text",
-                        "html": "Da wir in unseren Lagern über einen großen Bestand an Versandcontainern aller Art verfügen, können wir Ihre Bestellung in der Regel sofort nach Eingang bearbeiten und den Versand in der Regel innerhalb weniger Tage planen. Ausnahmen bilden modifizierte Container, da diese nach Kundenwunsch individuell angefertigt werden und es zu Produktionsverzögerungen kommen kann."
+                        "html": "Sie bestellen im Onlineshop von Hahn Container. Wir beschaffen den Container nach Ihrer Bestellung bei einem Lieferpartner und koordinieren die Lieferung. Wir betreiben kein eigenes Lager oder Depot. Eine Besichtigung oder Abholung an unserer Kontaktadresse in Goslar ist daher nicht möglich."
                       }
                     ]
                   },
@@ -1945,7 +1946,7 @@
                     "children": [
                       {
                         "kind": "text",
-                        "html": "Versandcontainer werden per LKW geliefert. Die Art des Lieferwagens hängt von der Größe des Containers und dem Lieferziel ab. Die meisten Versandcontainer werden auf Kippanhängern geliefert. Diese Anhänger können den Container selbstständig in Position bringen und an den gewünschten Ort kippen. Klicken Sie hier für weitere Informationen zur <a href=\"/versandbedingungen/\">Lieferung</a>."
+                        "html": "Der Container wird vom Standort des Lieferpartners per Lkw zu Ihrer Lieferadresse transportiert. Bitte informieren Sie uns vorab über enge Zufahrten oder andere Hindernisse. Einzelheiten finden Sie in unseren <a href=\"/versandbedingungen/\">Versandbedingungen</a>."
                       }
                     ]
                   },
@@ -2030,7 +2031,7 @@
                     "children": [
                       {
                         "kind": "text",
-                        "html": "<p>Änderungen oder Stornierungen sind <b>möglich, solange der Container noch nicht versendet wurde</b>.</p>\n<p>Bitte kontaktieren Sie uns hierzu <b>so schnell wie möglich per E-Mail oder Telefon</b> und geben Sie Ihre Bestell- oder Rechnungsnummer an.</p>\n<p>Sobald der Container unser Lager verlassen hat oder bereits geliefert wurde, sind Änderungen oder Stornierungen nicht mehr möglich. In Einzelfällen kann eine Wiedereinlagerungs- oder Transportgebühr anfallen.</p>"
+                        "html": "<p>Änderungen oder Stornierungen sind <b>möglich, solange der Container noch nicht versendet wurde</b>.</p>\n<p>Bitte kontaktieren Sie uns hierzu <b>so schnell wie möglich per E-Mail oder Telefon</b> und geben Sie Ihre Bestell- oder Rechnungsnummer an.</p>\n<p>Sobald der Lieferpartner den Container versandt hat, sind Änderungen oder Stornierungen nicht mehr möglich. In Einzelfällen kann eine Wiedereinlagerungs- oder Transportgebühr anfallen.</p>"
                       }
                     ]
                   }
@@ -2052,7 +2053,7 @@
                 "children": [
                   {
                     "kind": "text",
-                    "html": "Bei Fragen oder Anliegen zu diesen Versandbedingungen kontaktieren Sie uns bitte:\n<ul>\n \t<li><strong>E-Mail</strong>: contact@hahncontainer.de</li>\n \t<li><strong>Telefon</strong>: +49 152 152 60636</li>\n \t<li><strong>Adresse</strong>: Tappenstr. 18, 38640 Goslar</li>\n</ul>\nÖffnungszeiten:\nMo – Do: 6:00-19:00 Uhr,\nFreitag: von 6 bis 18:00 Uhr,\nSamstag : 10h-15h,"
+                    "html": "So erreichen Sie uns\n<ul>\n \t<li><strong>E-Mail</strong>: contact@hahncontainer.de</li>\n \t<li><strong>Telefon</strong>: +49 152 152 60636</li>\n \t<li><strong>Kontaktadresse</strong>: Tappenstr. 18, 38640 Goslar</li>\n</ul>\nServicezeiten:\nMontag bis Donnerstag 6–19 Uhr\nFreitag 6–18 Uhr\nSamstag 10–15 Uhr"
                   }
                 ]
               }
@@ -2078,7 +2079,7 @@
                 "children": [
                   {
                     "kind": "text",
-                    "html": "Die Hahn Container ist deutschlandweit tätig. Unser Ziel ist es, einen reibungslosen und transparenten Versandprozess zu Ihrer Zufriedenheit zu gewährleisten. Nachfolgend finden Sie die Details unseres Versandprozesses."
+                    "html": "Hahn Container nimmt Ihre Bestellung online entgegen und beschafft den Container über einen Lieferpartner. Wir organisieren die Lieferung vom Standort des Partners zu Ihrer Lieferadresse in Deutschland. An unserer Kontaktadresse in Goslar ist keine Abholung möglich."
                   }
                 ]
               },
@@ -2202,7 +2203,7 @@
                 "children": [
                   {
                     "kind": "text",
-                    "html": "<ul>\n \t<li>\n<p><b>Reguläre Lieferzeit</b>: 5 bis 8 Werktage nach Auftragsbestätigung</p>\n</li>\n \t<li>\n<p><b>Expresslieferung</b>: Auf Anfrage möglich (abhängig von Lagerbestand und Lieferstrecke)</p>\n</li>\n \t<li>\n<p><b>Terminabstimmung</b>: Nach dem Kauf erhalten Sie einen individuellen Liefertermin</p>\n</li>\n \t<li>\n<p><b>Entladung inklusive</b>: Die Lieferung erfolgt per Kran oder Gabelstapler, je nach örtlichen Gegebenheiten</p>\n</li>\n</ul>"
+                    "html": "<ul>\n \t<li>\n<p><b>Reguläre Lieferzeit</b>: 5 bis 8 Werktage nach Auftragsbestätigung</p>\n</li>\n \t<li>\n<p><b>Expresslieferung</b>: Auf Anfrage möglich (abhängig von der Verfügbarkeit beim Lieferpartner und der Lieferstrecke)</p>\n</li>\n \t<li>\n<p><b>Terminabstimmung</b>: Nach dem Kauf erhalten Sie einen individuellen Liefertermin</p>\n</li>\n \t<li>\n<p><b>Entladung inklusive</b>: Die Lieferung erfolgt per Kran oder Gabelstapler, je nach örtlichen Gegebenheiten</p>\n</li>\n</ul>"
                   }
                 ]
               }
@@ -2222,7 +2223,7 @@
                 "children": [
                   {
                     "kind": "text",
-                    "html": "Bei Fragen oder Anliegen zu diesen Versandbedingungen kontaktieren Sie uns bitte:\n<ul>\n \t<li><strong>E-Mail</strong>: contact@hahncontainer.de</li>\n \t<li><strong>Telefon</strong>: +49 152 152 60636</li>\n \t<li><strong>Adresse</strong>: Tappenstr. 18, 38640 Goslar</li>\n</ul>\nÖffnungszeiten:\nMo – Do: 6:00-19:00 Uhr,\nFreitag: von 6 bis 18:00 Uhr,\nSamstag : 10h-15h,"
+                    "html": "So erreichen Sie uns\n<ul>\n \t<li><strong>E-Mail</strong>: contact@hahncontainer.de</li>\n \t<li><strong>Telefon</strong>: +49 152 152 60636</li>\n \t<li><strong>Kontaktadresse</strong>: Tappenstr. 18, 38640 Goslar</li>\n</ul>\nServicezeiten:\nMontag bis Donnerstag 6–19 Uhr\nFreitag 6–18 Uhr\nSamstag 10–15 Uhr"
                   }
                 ]
               }
@@ -2354,14 +2355,14 @@
             "children": [
               {
                 "kind": "title",
-                "title": "Hahn Container Versandpolitik"
+                "title": "Lieferung über unsere Partner"
               },
               {
                 "kind": "group",
                 "children": [
                   {
                     "kind": "text",
-                    "html": "Bei Hahn Container legen wir Wert auf eine effiziente und zuverlässige Lieferung Ihrer Versandcontainer. Bitte lesen Sie unsere Versandrichtlinien, um die wichtigsten Details und Fristen Ihrer Bestellung zu erfahren."
+                    "html": "Wir beschaffen Ihren Container nach der Bestellung über einen Lieferpartner und koordinieren die Lieferung an Ihre Adresse. In Goslar gibt es keine Abholstelle."
                   }
                 ]
               },
@@ -2374,7 +2375,7 @@
                 "children": [
                   {
                     "kind": "text",
-                    "html": "<p>Ab dem Zeitpunkt Ihrer Bestellbestätigung benötigen wir je nach Art der Bestellung eine Bearbeitungszeit von <strong>2–4 Werktagen</strong>, um Ihren Container für den Versand vorzubereiten. Während dieser Zeit stellen wir sicher, dass der ausgewählte Container die erforderlichen Inspektionen und Vorbereitungen durchläuft, um unseren Qualitätsstandards zu entsprechen.</p>\n<p><strong>Lieferzeit:</strong></p>\n<p>Die Lieferzeit  also der Zeitraum von der Fertigstellung bis zur Auslieferung – beträgt in der Regel 5–8 Werktage.  </p>\n<p><b>Wichtige Informationen:</b><b></b></p>\n<ul>\n \t<li>\n<p><b>Auftragsbestätigung:</b> Nach Abschluss Ihrer Bestellung erhalten Sie eine Bestätigungs-E-Mail. Bitte überprüfen Sie diese sorgfältig und wenden Sie sich umgehend an unseren Kundenservice, wenn Sie Unstimmigkeiten feststellen.</p>\n</li>\n \t<li>\n<p><b>Sendungsverfolgung:</b> Sobald Ihr Container bearbeitet und versandt wurde, erhalten Sie per E-Mail eine Sendungsverfolgungsnummer. Damit können Sie den Versandstatus verfolgen und die Ankunft besser planen.</p>\n</li>\n \t<li>\n<p><b>Versandziele:</b>Wir liefern an Kunden in <em><strong>Deutschland</strong></em>. Bei besonderen Versandwünschen oder Fragen zu internationalen Lieferungen wenden Sie sich bitte an unseren Kundenservice.</p>\n</li>\n \t<li>\n<p><b>Gesamtdauer:</b> Die Gesamtlieferzeit setzt sich aus der Bearbeitungszeit und der Versandzeit zusammen. Bitte berücksichtigen Sie dies bei Ihrer Planung.</p>\n</li>\n \t<li>\n<p><b>Lieferstatus:</b> Während des gesamten Versandprozesses informieren wir Sie regelmäßig über den aktuellen Status Ihrer Bestellung. Unser Ziel ist es, Ihnen maximale Transparenz und Planungssicherheit zu bieten.</p>\n</li>\n \t<li>\n<p><b>Wareneingang:</b> Bitte überprüfen Sie Ihren Container bei Lieferung unverzüglich auf Beschädigungen oder Unstimmigkeiten. Dokumentieren Sie alle festgestellten Mängel und wenden Sie sich umgehend an unseren Kundendienst.\n</p>\n</li>\n \t<li>\n<p><b>Zusätzliche Kosten:</b> Alle zusätzlichen Kosten für Versand, Zoll oder Sonderlieferungen werden Ihnen im Voraus transparent mitgeteilt.</p>\n</li>\n</ul>"
+                    "html": "<p>Ab Bestellbestätigung rechnen wir je nach Bestellung mit einer Bearbeitungszeit von <strong>2–4 Werktagen</strong>. In dieser Zeit stimmen wir mit dem Lieferpartner die Vorbereitung für den Versand ab.</p>\n<p><strong>Lieferzeit:</strong></p>\n<p>Nach der Vorbereitung dauert der Transport in der Regel 5–8 Werktage.</p>\n<p><b>Wichtige Informationen:</b><b></b></p>\n<ul>\n \t<li>\n<p><b>Auftragsbestätigung:</b> Nach Abschluss Ihrer Bestellung erhalten Sie eine Bestätigungs-E-Mail. Bitte überprüfen Sie diese sorgfältig und wenden Sie sich umgehend an unseren Kundenservice, wenn Sie Unstimmigkeiten feststellen.</p>\n</li>\n \t<li>\n<p><b>Sendungsverfolgung:</b> Sobald Ihr Container bearbeitet und versandt wurde, erhalten Sie per E-Mail eine Sendungsverfolgungsnummer. Damit können Sie den Versandstatus verfolgen und die Ankunft besser planen.</p>\n</li>\n \t<li>\n<p><b>Versandziele:</b>Wir liefern an Kunden in <em><strong>Deutschland</strong></em>. Bei besonderen Versandwünschen oder Fragen zu internationalen Lieferungen wenden Sie sich bitte an unseren Kundenservice.</p>\n</li>\n \t<li>\n<p><b>Gesamtdauer:</b> Die Gesamtlieferzeit setzt sich aus der Bearbeitungszeit und der Versandzeit zusammen. Bitte berücksichtigen Sie dies bei Ihrer Planung.</p>\n</li>\n \t<li>\n<p><b>Lieferstatus:</b> Während des gesamten Versandprozesses informieren wir Sie regelmäßig über den aktuellen Status Ihrer Bestellung. Unser Ziel ist es, Ihnen maximale Transparenz und Planungssicherheit zu bieten.</p>\n</li>\n \t<li>\n<p><b>Wareneingang:</b> Bitte überprüfen Sie Ihren Container bei Lieferung unverzüglich auf Beschädigungen oder Unstimmigkeiten. Dokumentieren Sie alle festgestellten Mängel und wenden Sie sich umgehend an unseren Kundendienst.\n</p>\n</li>\n \t<li>\n<p><b>Zusätzliche Kosten:</b> Alle zusätzlichen Kosten für Versand, Zoll oder Sonderlieferungen werden Ihnen im Voraus transparent mitgeteilt.</p>\n</li>\n</ul>"
                   }
                 ]
               }
@@ -2416,7 +2417,7 @@
       "tabs": [
         {
           "title": "20ft high cube",
-          "html": "<p><strong>Gebrauchter 20 Fuß High Cube Seecontainer, blau – ISO-Container mit extra Innenhöhe für Lagerung und Transport, wind- und wasserdicht, sofort verfügbar.</strong></p>\r\n<p>Der <strong>gebrauchte 20 Fuß High Cube Seecontainer in Blau</strong> ist eine bewährte und wirtschaftliche Lösung für alle, die einen <strong>robusten, genormten Container mit erhöhter Innenhöhe</strong> suchen. Diese Ausführung eignet sich besonders für Anwendungen, bei denen mehr vertikaler Stauraum benötigt wird, ohne auf die standardisierte Grundfläche eines 20-Fuß-Containers zu verzichten. Der Container wird häufig für <strong>Lagerung, Logistik, Gewerbe, Baustellen und industrielle Anwendungen</strong> eingesetzt und erfüllt die grundlegenden Anforderungen an Stabilität, Dichtheit und Alltagstauglichkeit.</p>\r\n<p>Die Zielgruppe dieses Produkts sind <strong>B2B-Kunden und erfahrene private Käufer</strong> wie Bau- und Handwerksbetriebe, Industrie- und Logistikunternehmen, landwirtschaftliche Betriebe, Kommunen sowie Selbstständige, die gezielt nach einem <strong>gebrauchten 20 Fuß High Cube Seecontainer kaufen</strong> möchten. Typische Suchanfragen lauten beispielsweise <em>„20 Fuß High Cube Container gebraucht blau“</em>, <em>„High Cube Seecontainer 20ft gebraucht“</em>, <em>„ISO High Cube Container Lagerung“</em> oder <em>„gebrauchter Seecontainer mit extra Höhe“</em>.</p>\r\n<hr>\r\n<h3>Zustand: gebraucht, funktional und einsatzbereit</h3>\r\n<p>Als gebrauchter Seecontainer weist dieser 20 Fuß High Cube Container <strong>übliche Gebrauchsspuren</strong> aus dem internationalen Güterverkehr auf. Dazu zählen Kratzer, Lackabnutzungen, kleinere Dellen oder ausgebesserte Stellen. Diese optischen Merkmale sind charakteristisch für gebrauchte Container und beeinträchtigen weder die Funktion noch die strukturelle Stabilität.</p>\r\n<p>Aus Rückmeldungen und Bewertungen zu gebrauchten High Cube Containern werden besonders häufig folgende Punkte hervorgehoben:</p>\r\n<ul>\r\n \t<li>\r\n<p>zuverlässige <strong>Wind- und Wasserdichtigkeit</strong></p>\r\n</li>\r\n \t<li>\r\n<p>solide Stahlkonstruktion mit hoher Lebensdauer</p>\r\n</li>\r\n \t<li>\r\n<p>gut schließende Türen mit intakten Dichtungen</p>\r\n</li>\r\n \t<li>\r\n<p>praktische zusätzliche Innenhöhe für Lager und Regale</p>\r\n</li>\r\n</ul>\r\n<p>Der Container eignet sich für den dauerhaften Einsatz im Außenbereich und schützt eingelagerte Güter zuverlässig vor Witterungseinflüssen.</p>\r\n<hr>\r\n<h3>Konstruktion und Materialien</h3>\r\n<p>Der 20 Fuß High Cube Seecontainer besteht aus widerstandsfähigem <strong>COR-TEN Stahl</strong>, der speziell für den maritimen Einsatz entwickelt wurde. Die gewellten Stahlwände und das stabile Dach sorgen für hohe strukturelle Festigkeit und Belastbarkeit. Die Bauweise ist auf langfristige Nutzung unter wechselnden Wetterbedingungen ausgelegt.</p>\r\n<p>Der <strong>Marine-Sperrholzboden</strong> ist durchgehend, eben und für hohe Punktlasten geeignet. Er wird häufig für Paletten, Maschinen, Werkzeuge oder sperrige Güter genutzt und gilt als langlebig und belastbar.</p>\r\n<hr>\r\n<h3>High Cube Ausführung – zusätzliche Innenhöhe</h3>\r\n<p>Ein wesentliches Merkmal dieses Containers ist die <strong>High Cube Bauhöhe</strong>. Die erhöhte Innenhöhe erleichtert die Lagerung von höheren Gütern, den Einsatz von Regalsystemen oder das Stapeln von Waren. Dadurch eignet sich der Container besonders für Anwender, die den verfügbaren Raum effizient nutzen möchten.</p>\r\n<p>Die zusätzliche Höhe wird in der Praxis häufig als klarer Vorteil beschrieben, insbesondere bei:</p>\r\n<ul>\r\n \t<li>\r\n<p>gewerblicher Lagerhaltung</p>\r\n</li>\r\n \t<li>\r\n<p>Baustellenlogistik</p>\r\n</li>\r\n \t<li>\r\n<p>Zwischenlagerung von sperrigen Materialien</p>\r\n</li>\r\n \t<li>\r\n<p>Umnutzung als Arbeits- oder Technikraum</p>\r\n</li>\r\n</ul>\r\n<hr>\r\n<h3>Türen, Zugang und Sicherheit</h3>\r\n<p>Der Container ist mit <strong>Doppelflügeltüren an der Stirnseite</strong> ausgestattet. Diese lassen sich vollständig öffnen und ermöglichen ein komfortables Be- und Entladen. Die Türen verfügen über stabile Verriegelungsstangen und robuste Scharniere. Die Türdichtungen sind intakt und unterstützen die Wind- und Wasserdichtigkeit des Containers.</p>\r\n<p>Für zusätzliche Sicherheit kann der Container mit handelsüblichen Vorhängeschlössern oder optionalen Sicherungssystemen ausgestattet werden.</p>\r\n<hr>\r\n<h3>Farbe Blau – bewährt im gewerblichen Einsatz</h3>\r\n<p>Die blaue Lackierung ist eine <strong>klassische Containerfarbe</strong>, die im Industrie- und Logistikumfeld weit verbreitet ist. Sie wirkt sachlich und professionell und eignet sich für Baustellen, Betriebshöfe und Lagerflächen. Farbunterschiede, Nachlackierungen oder Patina sind bei gebrauchten Containern üblich und stellen keinen Qualitätsmangel dar.</p>"
+          "html": "<p><strong>Gebrauchter 20 Fuß High Cube Seecontainer, blau – ISO-Container mit extra Innenhöhe für Lagerung und Transport, wind- und wasserdicht, online bestellbar.</strong></p>\r\n<p>Der <strong>gebrauchte 20 Fuß High Cube Seecontainer in Blau</strong> ist eine bewährte und wirtschaftliche Lösung für alle, die einen <strong>robusten, genormten Container mit erhöhter Innenhöhe</strong> suchen. Diese Ausführung eignet sich besonders für Anwendungen, bei denen mehr vertikaler Stauraum benötigt wird, ohne auf die standardisierte Grundfläche eines 20-Fuß-Containers zu verzichten. Der Container wird häufig für <strong>Lagerung, Logistik, Gewerbe, Baustellen und industrielle Anwendungen</strong> eingesetzt und erfüllt die grundlegenden Anforderungen an Stabilität, Dichtheit und Alltagstauglichkeit.</p>\r\n<p>Die Zielgruppe dieses Produkts sind <strong>B2B-Kunden und erfahrene private Käufer</strong> wie Bau- und Handwerksbetriebe, Industrie- und Logistikunternehmen, landwirtschaftliche Betriebe, Kommunen sowie Selbstständige, die gezielt nach einem <strong>gebrauchten 20 Fuß High Cube Seecontainer kaufen</strong> möchten. Typische Suchanfragen lauten beispielsweise <em>„20 Fuß High Cube Container gebraucht blau“</em>, <em>„High Cube Seecontainer 20ft gebraucht“</em>, <em>„ISO High Cube Container Lagerung“</em> oder <em>„gebrauchter Seecontainer mit extra Höhe“</em>.</p>\r\n<hr>\r\n<h3>Zustand: gebraucht, funktional und einsatzbereit</h3>\r\n<p>Als gebrauchter Seecontainer weist dieser 20 Fuß High Cube Container <strong>übliche Gebrauchsspuren</strong> aus dem internationalen Güterverkehr auf. Dazu zählen Kratzer, Lackabnutzungen, kleinere Dellen oder ausgebesserte Stellen. Diese optischen Merkmale sind charakteristisch für gebrauchte Container und beeinträchtigen weder die Funktion noch die strukturelle Stabilität.</p>\r\n<p>Aus Rückmeldungen und Bewertungen zu gebrauchten High Cube Containern werden besonders häufig folgende Punkte hervorgehoben:</p>\r\n<ul>\r\n \t<li>\r\n<p>zuverlässige <strong>Wind- und Wasserdichtigkeit</strong></p>\r\n</li>\r\n \t<li>\r\n<p>solide Stahlkonstruktion mit hoher Lebensdauer</p>\r\n</li>\r\n \t<li>\r\n<p>gut schließende Türen mit intakten Dichtungen</p>\r\n</li>\r\n \t<li>\r\n<p>praktische zusätzliche Innenhöhe für Lager und Regale</p>\r\n</li>\r\n</ul>\r\n<p>Der Container eignet sich für den dauerhaften Einsatz im Außenbereich und schützt eingelagerte Güter zuverlässig vor Witterungseinflüssen.</p>\r\n<hr>\r\n<h3>Konstruktion und Materialien</h3>\r\n<p>Der 20 Fuß High Cube Seecontainer besteht aus widerstandsfähigem <strong>COR-TEN Stahl</strong>, der speziell für den maritimen Einsatz entwickelt wurde. Die gewellten Stahlwände und das stabile Dach sorgen für hohe strukturelle Festigkeit und Belastbarkeit. Die Bauweise ist auf langfristige Nutzung unter wechselnden Wetterbedingungen ausgelegt.</p>\r\n<p>Der <strong>Marine-Sperrholzboden</strong> ist durchgehend, eben und für hohe Punktlasten geeignet. Er wird häufig für Paletten, Maschinen, Werkzeuge oder sperrige Güter genutzt und gilt als langlebig und belastbar.</p>\r\n<hr>\r\n<h3>High Cube Ausführung – zusätzliche Innenhöhe</h3>\r\n<p>Ein wesentliches Merkmal dieses Containers ist die <strong>High Cube Bauhöhe</strong>. Die erhöhte Innenhöhe erleichtert die Lagerung von höheren Gütern, den Einsatz von Regalsystemen oder das Stapeln von Waren. Dadurch eignet sich der Container besonders für Anwender, die den verfügbaren Raum effizient nutzen möchten.</p>\r\n<p>Die zusätzliche Höhe wird in der Praxis häufig als klarer Vorteil beschrieben, insbesondere bei:</p>\r\n<ul>\r\n \t<li>\r\n<p>gewerblicher Lagerhaltung</p>\r\n</li>\r\n \t<li>\r\n<p>Baustellenlogistik</p>\r\n</li>\r\n \t<li>\r\n<p>Zwischenlagerung von sperrigen Materialien</p>\r\n</li>\r\n \t<li>\r\n<p>Umnutzung als Arbeits- oder Technikraum</p>\r\n</li>\r\n</ul>\r\n<hr>\r\n<h3>Türen, Zugang und Sicherheit</h3>\r\n<p>Der Container ist mit <strong>Doppelflügeltüren an der Stirnseite</strong> ausgestattet. Diese lassen sich vollständig öffnen und ermöglichen ein komfortables Be- und Entladen. Die Türen verfügen über stabile Verriegelungsstangen und robuste Scharniere. Die Türdichtungen sind intakt und unterstützen die Wind- und Wasserdichtigkeit des Containers.</p>\r\n<p>Für zusätzliche Sicherheit kann der Container mit handelsüblichen Vorhängeschlössern oder optionalen Sicherungssystemen ausgestattet werden.</p>\r\n<hr>\r\n<h3>Farbe Blau – bewährt im gewerblichen Einsatz</h3>\r\n<p>Die blaue Lackierung ist eine <strong>klassische Containerfarbe</strong>, die im Industrie- und Logistikumfeld weit verbreitet ist. Sie wirkt sachlich und professionell und eignet sich für Baustellen, Betriebshöfe und Lagerflächen. Farbunterschiede, Nachlackierungen oder Patina sind bei gebrauchten Containern üblich und stellen keinen Qualitätsmangel dar.</p>"
         }
       ],
       "reviews": []

@@ -251,7 +251,7 @@ try{
     await page.getByRole('tab',{name:'Top Sellers',exact:true}).click();
     await page.getByRole('button',{name:'Weitere Angebote'}).click();
     await page.getByRole('button',{name:'Vorherige Angebote'}).click();
-    const feature = page.getByRole('region', {name: 'Container zum Verkaufen'});
+    const feature = page.getByRole('region', {name: 'Container im Überblick'});
     const rail = feature.locator('.wp-slide-row');
     await rail.scrollIntoViewIfNeeded();
     const left = i => rail.locator('.wp-slide').nth(i).evaluate(el => el.getBoundingClientRect().left - el.parentElement.getBoundingClientRect().left);
@@ -419,13 +419,13 @@ try{
         await page.waitForFunction(y=>Math.abs(scrollY-y)<110,depth,{timeout:4500});
         await page.evaluate(()=>scrollTo(0,0));
       }
-      if(slug==='faqs'){assert.equal(await page.locator('main details').count(),9);await page.locator('main details summary').first().click();assert.match(await page.locator('main details[open]').innerText(),/Lager/)}
+      if(slug==='faqs'){assert.equal(await page.locator('main details').count(),9);await page.locator('main details summary').first().click();assert.match(await page.locator('main details[open]').innerText(),/Lieferpartner/)}
       if(slug==='burocontainer'){await page.getByRole('tab',{name:'Fassaden',exact:true}).click();assert.match(await page.getByRole('tabpanel',{name:'Fassaden',exact:true}).innerText(),/Fassadengestaltung/)}
       if(slug==='mehrwertsteuer-und-abgaben')assert.match(await page.locator('main').innerText(),/1\.749,30/);
       if(slug==='versandbedingungen')assert.match(await page.locator('main').innerText(),/Bearbeitungszeit/);
       if(slug==='uber-uns'){
         const main=page.locator('main'),copy=await main.innerText();
-        for(const text of ['freundlichen, lokalen Service','Containerumzug','Onsite- und Offsite-Änderungen','3-jährige Reparatur- oder Ersatzgarantie','Öffnungszeiten'])assert.ok(copy.includes(text),text);
+        for(const text of ['Onlinehandel','Lieferpartner','kein eigenes Lager','Lieferung abstimmen','Servicezeiten'])assert.ok(copy.includes(text),text);
         assert.equal(await main.locator('.about-page figure img').count(),4);
         assert.equal(await main.locator('a[href^="tel:"]').count(),1);
       }

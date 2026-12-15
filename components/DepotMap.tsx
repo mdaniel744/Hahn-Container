@@ -10,10 +10,11 @@ export default function DepotMap({address = contact.address}: {address?: string}
     window.addEventListener('CookiebotOnDecline', close);
     return () => window.removeEventListener('CookiebotOnDecline', close);
   }, []);
-  return <section className="depot-map" aria-label="Standortkarte">
-    <h2>Unser Standort in Goslar</h2><p>{address}, Deutschland</p>
+  return <section className="depot-map" aria-label="Karte der Kontaktadresse">
+    <h2>Kontaktadresse in Goslar</h2><p>{address}, Deutschland</p>
+    <p>An dieser Adresse können Sie keine Container besichtigen oder abholen.</p>
     {visible ? <>
-      <iframe title="Standort von Hahn Container in Google Maps" referrerPolicy="no-referrer"
+      <iframe title="Kontaktadresse von Hahn Container in Google Maps" referrerPolicy="no-referrer"
         src={'https://maps.google.com/maps?output=embed&q=' + encodeURIComponent(address + ', Deutschland')}/>
       <button type="button" className="privacy-settings" onClick={() => setVisible(false)}>Karte schließen</button>
     </> : <>

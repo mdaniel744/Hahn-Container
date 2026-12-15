@@ -20,12 +20,12 @@ export default async function Catalog({query,category}) {
   });
   const name = category?.name || 'Geschäft';
   const top = listings(all).filter(p=>design.products[p.ref]?.reviews?.length);
-  return <><TitleBand catalog title={name} displayTitle={category?name:'Verfügbare Versandcontainer'} href={path} shop={!!category}/>
+  return <><TitleBand catalog title={name} displayTitle={category?name:'Versandcontainer online kaufen'} href={path} shop={!!category}/>
     <div className="wp-catalog"><div className="wp-wrap">
       {category?.description&&<p className="catalog-description">{category.description}</p>}
       <CatalogBrowser entries={entries} path={path} query={query} category={category?.slug}
         sizes={categories.filter(c=>/^\d+ft-container$/.test(c.slug)).map(c=>c.slug).sort((a,b)=>parseInt(a)-parseInt(b))}>
           {top.length>0&&<div className="wp-top-rated"><h3>Bestbewertete Produkte</h3>{top.map(p=><Link key={p.id} href={'/product/'+p.slug+'/'}>{p.name} · ★ 5/5</Link>)}</div>}
-      </CatalogBrowser><div className="wp-shop-contact"><ContactForm title="Senden Sie uns eine E-Mail"/><section><h2>Hahn Container</h2><p>Langlebig, vielseitig, robust, wirtschaftlich und langlebig: Dies sind nur einige der Eigenschaften, die Schiffscontainer in nahezu jeder Situation so attraktiv machen.</p><h3>Kontaktieren Sie uns</h3><p><a href="tel:+4915215260636">{contact.phone}</a><br/><a href={'mailto:'+contact.email}>{contact.email}</a><br/>{contact.address}</p><Link href="/kontakt/">Haben Sie Fragen dazu, wie wir Ihrem Unternehmen helfen können?</Link></section></div>
+      </CatalogBrowser><div className="wp-shop-contact"><ContactForm title="Senden Sie uns eine E-Mail"/><section><h2>Hahn Container</h2><p>Wir beschaffen Container auf Bestellung über unsere Lieferpartner. Teilen Sie uns das gewünschte Modell und die Lieferadresse mit, damit wir Verfügbarkeit und Liefertermin für Sie prüfen können.</p><h3>Kontaktieren Sie uns</h3><p><a href="tel:+4915215260636">{contact.phone}</a><br/><a href={'mailto:'+contact.email}>{contact.email}</a><br/>Kontaktadresse · {contact.address}</p><Link href="/kontakt/">Haben Sie Fragen dazu, wie wir Ihrem Unternehmen helfen können?</Link></section></div>
     </div></div></>;
 }

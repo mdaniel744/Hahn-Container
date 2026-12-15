@@ -7,7 +7,14 @@ import Link from 'next/link';import {notFound} from 'next/navigation';
 import {pages,findPage} from '../../lib/db.mjs';import {products} from '../../lib/catalog.mjs';import {url} from '../../lib/shared.mjs';import {aliases} from '../../lib/paths.mjs';import Wishes from '../../components/Wishes';
 export const dynamic='force-dynamic';
 const extra={kontakt:'Kontakt',informationen:'Informationen & Service','container-masse':'Containermaße vergleichen'};
-export async function generateMetadata({params}){const {slug}=await params,p=findPage(slug);return {title:extra[slug]||p?.seo.title||p?.name,description:p?.seo.description||undefined,alternates:{canonical:'/'+slug+'/'}}}
+const descriptions={
+  'uber-uns':'Wie Hahn Container als Onlinehändler arbeitet. Wir beschaffen Container nach Bestellung über Lieferpartner und koordinieren die Lieferung.',
+  kontakt:'Hahn Container per Telefon, E-Mail oder Kontaktformular erreichen. An der Kontaktadresse in Goslar sind keine Besichtigungen oder Abholungen möglich.',
+  faqs:'Antworten zu Bestellung, Beschaffung über unsere Lieferpartner, Anlieferung und Zahlung bei Hahn Container.',
+  versandbedingungen:'So organisieren wir den Transport vom Lieferpartner zu Ihnen. Informationen zu Lieferzeiten, Zufahrt, Entladung und Kosten.',
+  'reparaturen-und-wartung':'Hinweise zur Wartung von Kühlcontainern. So melden Sie eine Störung oder einen möglichen Garantiefall bei Hahn Container.'
+};
+export async function generateMetadata({params}){const {slug}=await params,p=findPage(slug);return {title:extra[slug]||p?.seo.title||p?.name,description:descriptions[slug]||p?.seo.description||undefined,alternates:{canonical:'/'+slug+'/'}}}
 async function Dimensions(){let list=(await products()).filter(p=>p.dimensions['Länge']&&p.dimensions.Breite&&p.dimensions['Höhe']).sort((a,b)=>Number(a.dimensions['Länge'])-Number(b.dimensions['Länge']));return <><p>Außenmaße der Modelle mit hinterlegten Maßangaben. Für die Anlieferung zählt zusätzlich der Platz für Lkw und Entladung.</p><div className="table-scroll"><table><thead><tr>{['Modell','Länge (cm)','Breite (cm)','Höhe (cm)'].map(n=><th key={n}>{n}</th>)}</tr></thead><tbody>{list.map(p=><tr key={p.id}><td><Link href={url(p)}>{p.name}</Link></td>{['Länge','Breite','Höhe'].map(k=><td key={k}>{p.dimensions[k]}</td>)}</tr>)}</tbody></table></div><p><Link href="/versandbedingungen/">Lieferung und Entladung planen</Link></p></>}
 const excluded=new Set(['mein-konto','der-blog','wunschliste','warenkorb','kasse','geschaft']);
 function Directory(){return <div className="directory">{pages().filter(p=>!excluded.has(p.slug)&&!aliases['/'+p.slug+'/']).map(p=><Link key={p.id} href={'/'+p.slug+'/'}>{p.name} </Link>)}<Link href="/container-masse/">Containermaße vergleichen </Link><Link href="/kontakt/">Kontakt </Link></div>}

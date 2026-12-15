@@ -12,7 +12,7 @@ import {defaultConsent} from '../lib/consent-config.mjs';
 import {catalog,listings} from '../lib/catalog.mjs';
 import {publicIndexing, siteUrl} from '../lib/site.mjs';
 
-export const metadata={metadataBase:new URL(siteUrl),title:{default:'Hahn Container | Seecontainer kaufen',template:'%s | Hahn Container'},description:'Neue und gebrauchte Seecontainer in Deutschland. Größen, Ausstattung und Preise vergleichen und passende Container anfragen.',robots:publicIndexing ? undefined : {index:false,follow:false},icons:{icon:'/media/brand.png'}};
+export const metadata={metadataBase:new URL(siteUrl),title:{default:'Hahn Container | Seecontainer kaufen',template:'%s | Hahn Container'},description:'Neue und gebrauchte Seecontainer online vergleichen und bestellen. Hahn Container beschafft Ihr Modell über Lieferpartner und koordiniert die Lieferung in Deutschland.',robots:publicIndexing ? undefined : {index:false,follow:false},icons:{icon:'/media/brand.png'}};
 export default async function Layout({children}) {
   const {products,categories}=await catalog();
   // Search hits list each family once; the mini cart needs every product a line can point to.

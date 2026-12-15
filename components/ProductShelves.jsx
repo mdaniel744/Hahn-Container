@@ -95,7 +95,7 @@ export function Highlights({catalog}) {
     }
   }
 
-  return <div className="wp-featured" role="region" aria-label="Container zum Verkaufen" aria-roledescription="Karussell">
+  return <div className="wp-featured" role="region" aria-label="Container im Überblick" aria-roledescription="Karussell">
     <div ref={rail} className={'wp-slide-row' + (canLoop ? ' wp-slide-flow' : '')}
       data-moving={running && inView} onFocusCapture={revealFocused}
       style={{'--slide-count': slides.length, '--cycle': slides.length * cardTravelMs + 'ms'}}>

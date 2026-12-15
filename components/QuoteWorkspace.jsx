@@ -47,7 +47,7 @@ export default function QuoteWorkspace({ catalog, rows, lines, change, initialDe
     change(rows.filter((_,j)=>j!==i));
   }
   return <div className={'quote-workspace'+(current===1?' quote-selecting':'')}>
-    <div className="quote-heading"><Crumbs items={[['Angebotsanfrage','/angebot/']]}/><h1>Angebot anfordern</h1><p>Stellen Sie Ihre Container zusammen. Wir erstellen Ihr Angebot für Lieferung und Entladung am gewünschten Standort.</p></div>
+    <div className="quote-heading"><Crumbs items={[['Angebotsanfrage','/angebot/']]}/><h1>Angebot anfordern</h1><p>Wählen Sie Ihre Container aus. Wir prüfen die Verfügbarkeit bei unseren Lieferpartnern und erstellen Ihr Angebot mit Lieferung und Entladung.</p></div>
     <nav className="quote-stepper" aria-label="Anfrageschritte"><button type="button" aria-current={current===1?'step':undefined} onClick={()=>go(1)}><span>{current===2?<Check size={14}/>:1}</span>Container auswählen</button><i aria-hidden="true"/><button type="button" disabled={!selection.complete} aria-current={current===2?'step':undefined} onClick={()=>go(2)}><span>2</span>Lieferung und Kontakt</button></nav>
     <div className="quote-columns">
       <div className="quote-main" ref={focusTarget} tabIndex={-1}>

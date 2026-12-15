@@ -47,7 +47,7 @@ export default async function Page({params}){
     aggregateRating:ratings.length?{'@type':'AggregateRating',ratingValue:ratings.reduce((a,b)=>a+b,0)/ratings.length,reviewCount:ratings.length}:null,
     brand:p.brand?{'@type':'Brand',name:p.brand}:null,
     offers:compact({'@type':'Offer',url:absolute(url(p)),priceCurrency:p.currency,price:(Math.round(p.price*1.19)/100).toFixed(2),
-      availability:'https://schema.org/'+(p.available?'InStock':'OutOfStock'),
+      availability:'https://schema.org/'+(p.available?'OnlineOnly':'OutOfStock'),
       itemCondition:itemCondition[p.conditionCode]?'https://schema.org/'+itemCondition[p.conditionCode]:null})});
   const trail=[['Geschäft','/geschaft/'],...(category?[[category.name,'/product-category/'+category.slug+'/']]:[]),[p.name,url(p)]];
   const imageGraph=p.images.map(i=>compact({'@type':'ImageObject',contentUrl:absolute(i.src),

@@ -59,7 +59,7 @@ export default function Nav({categories, catalogue}) {
   const quantity = cart.reduce((sum,line)=>sum+line.qty,0);
   const link = ([name,href]) => <Link key={href} href={href} aria-current={path===href?'page':undefined} onClick={close}>{name}</Link>;
   return <header className="site-head" ref={header}>
-    <div className="utility"><div className="wp-wrap"><span>Suchen Sie nach Neu- oder Gebrauchtware? Wir haben das Richtige für Sie.</span><div>
+    <div className="utility"><div className="wp-wrap"><span>Neue und gebrauchte Container online bestellen</span><div>
       <Link href="/versandbedingungen/"><Truck size={14}/> Versand &amp; Lieferung</Link><a href="tel:+4915215260636"><Phone size={13}/>{contact.phone}</a></div></div></div>
     <div className="wp-wrap head-row">
       <Link className="brandmark" href="/" aria-label="Hahn Container Startseite" onClick={close}><img className="header-logo" src="/media/wordmark.webp" width="290" height="110" alt=""/></Link>
